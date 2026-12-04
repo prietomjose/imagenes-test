@@ -1,0 +1,240 @@
+*;"<p><strong>Instrucciones:</strong> Calcule el dinero que contiene cada saco (multiplique cada cantidad por su valor y sume) y responda a lo que se pregunta. Elija, entre las opciones a), b), c) y d), la respuesta correcta.</p><p>Indique qué saco (A, B, C o D) contiene una <strong>MAYOR</strong> cantidad de dinero.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/suma-monedas-8/q01.png"" width=""860"" height=""210""></p>";
+;<p>A</p>;
+;<p>B</p>;x
+;<p>C</p>;
+;<p>D</p>;
+@;"<p>Se multiplica cada cantidad por su valor y se suma. A: 5 € + 10 € + 180 € = 195 €; B: 20 € + 60 € + 160 € = 240 €; C: 30 € + 80 € + 20 € = 130 €; D: 45 € + 10 € + 180 € = 235 €. La mayor cantidad está en el saco B (240 €).</p><p>Respuesta correcta: B</p>";
+*;"<p><strong>Instrucciones:</strong> Calcule el dinero que contiene cada saco (multiplique cada cantidad por su valor y sume) y responda a lo que se pregunta. Elija, entre las opciones a), b), c) y d), la respuesta correcta.</p><p>Indique qué saco (A, B, C o D) contiene una <strong>MAYOR</strong> cantidad de dinero.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/suma-monedas-8/q02.png"" width=""860"" height=""209""></p>";
+;<p>A</p>;x
+;<p>B</p>;
+;<p>C</p>;
+;<p>D</p>;
+@;"<p>Se multiplica cada cantidad por su valor y se suma. A: 80 € + 100 € + 1.400 € = 1.580 €; B: 70 € + 350 € + 800 € = 1.220 €; C: 40 € + 0 € + 200 € = 240 €; D: 10 € + 200 € + 1.200 € = 1.410 €. La mayor cantidad está en el saco A (1.580 €).</p><p>Respuesta correcta: A</p>";
+*;"<p><strong>Instrucciones:</strong> Calcule el dinero que contiene cada saco (multiplique cada cantidad por su valor y sume) y responda a lo que se pregunta. Elija, entre las opciones a), b), c) y d), la respuesta correcta.</p><p>Indique qué saco (A, B, C o D) contiene una <strong>MAYOR</strong> cantidad de dinero.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/suma-monedas-8/q03.png"" width=""860"" height=""210""></p>";
+;<p>A</p>;
+;<p>B</p>;
+;<p>C</p>;x
+;<p>D</p>;
+@;"<p>Se multiplica cada cantidad por su valor y se suma. A: 2 € + 80 € + 400 € = 482 €; B: 18 € + 60 € + 300 € = 378 €; C: 16 € + 60 € + 450 € = 526 €; D: 10 € + 0 € + 50 € = 60 €. La mayor cantidad está en el saco C (526 €).</p><p>Respuesta correcta: C</p>";
+*;"<p><strong>Instrucciones:</strong> Calcule el dinero que contiene cada saco (multiplique cada cantidad por su valor y sume) y responda a lo que se pregunta. Elija, entre las opciones a), b), c) y d), la respuesta correcta.</p><p>Indique qué saco (A, B, C o D) contiene una <strong>MAYOR</strong> cantidad de dinero.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/suma-monedas-8/q04.png"" width=""860"" height=""210""></p>";
+;<p>A</p>;x
+;<p>B</p>;
+;<p>C</p>;
+;<p>D</p>;
+@;"<p>Se multiplica cada cantidad por su valor y se suma. A: 90 € + 450 € + 1.600 € = 2.140 €; B: 90 € + 300 € + 0 € = 390 €; C: 0 € + 350 € + 1.600 € = 1.950 €; D: 20 € + 450 € + 600 € = 1.070 €. La mayor cantidad está en el saco A (2.140 €).</p><p>Respuesta correcta: A</p>";
+*;"<p><strong>Instrucciones:</strong> Calcule el dinero que contiene cada saco (multiplique cada cantidad por su valor y sume) y responda a lo que se pregunta. Elija, entre las opciones a), b), c) y d), la respuesta correcta.</p><p>Indique qué saco (A, B, C o D) contiene una <strong>MAYOR</strong> cantidad de dinero.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/suma-monedas-8/q05.png"" width=""860"" height=""210""></p>";
+;<p>A</p>;
+;<p>B</p>;x
+;<p>C</p>;
+;<p>D</p>;
+@;"<p>Se multiplica cada cantidad por su valor y se suma. A: 0 € + 40 € + 80 € = 120 €; B: 45 € + 10 € + 140 € = 195 €; C: 15 € + 50 € + 120 € = 185 €; D: 20 € + 0 € + 140 € = 160 €. La mayor cantidad está en el saco B (195 €).</p><p>Respuesta correcta: B</p>";
+*;"<p><strong>Instrucciones:</strong> Calcule el dinero que contiene cada saco (multiplique cada cantidad por su valor y sume) y responda a lo que se pregunta. Elija, entre las opciones a), b), c) y d), la respuesta correcta.</p><p>Indique qué saco (A, B, C o D) contiene una <strong>MAYOR</strong> cantidad de dinero.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/suma-monedas-8/q06.png"" width=""860"" height=""209""></p>";
+;<p>A</p>;
+;<p>B</p>;
+;<p>C</p>;
+;<p>D</p>;x
+@;"<p>Se multiplica cada cantidad por su valor y se suma. A: 20 € + 30 € + 20 € = 70 €; B: 0 € + 50 € + 140 € = 190 €; C: 45 € + 60 € + 0 € = 105 €; D: 40 € + 50 € + 120 € = 210 €. La mayor cantidad está en el saco D (210 €).</p><p>Respuesta correcta: D</p>";
+*;"<p><strong>Instrucciones:</strong> Calcule el dinero que contiene cada saco (multiplique cada cantidad por su valor y sume) y responda a lo que se pregunta. Elija, entre las opciones a), b), c) y d), la respuesta correcta.</p><p>Indique qué saco (A, B, C o D) contiene una <strong>MAYOR</strong> cantidad de dinero.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/suma-monedas-8/q07.png"" width=""860"" height=""209""></p>";
+;<p>A</p>;
+;<p>B</p>;x
+;<p>C</p>;
+;<p>D</p>;
+@;"<p>Se multiplica cada cantidad por su valor y se suma. A: 35 € + 50 € + 400 € = 485 €; B: 20 € + 100 € + 700 € = 820 €; C: 10 € + 400 € + 0 € = 410 €; D: 10 € + 0 € + 800 € = 810 €. La mayor cantidad está en el saco B (820 €).</p><p>Respuesta correcta: B</p>";
+*;"<p><strong>Instrucciones:</strong> Calcule el dinero que contiene cada saco (multiplique cada cantidad por su valor y sume) y responda a lo que se pregunta. Elija, entre las opciones a), b), c) y d), la respuesta correcta.</p><p>Indique qué saco (A, B, C o D) contiene una <strong>MAYOR</strong> cantidad de dinero.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/suma-monedas-8/q08.png"" width=""860"" height=""210""></p>";
+;<p>A</p>;x
+;<p>B</p>;
+;<p>C</p>;
+;<p>D</p>;
+@;"<p>Se multiplica cada cantidad por su valor y se suma. A: 60 € + 100 € + 1.800 € = 1.960 €; B: 30 € + 300 € + 1.600 € = 1.930 €; C: 70 € + 0 € + 1.400 € = 1.470 €; D: 30 € + 350 € + 1.200 € = 1.580 €. La mayor cantidad está en el saco A (1.960 €).</p><p>Respuesta correcta: A</p>";
+*;"<p><strong>Instrucciones:</strong> Calcule el dinero que contiene cada saco (multiplique cada cantidad por su valor y sume) y responda a lo que se pregunta. Elija, entre las opciones a), b), c) y d), la respuesta correcta.</p><p>Indique qué saco (A, B, C o D) contiene una <strong>MAYOR</strong> cantidad de dinero.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/suma-monedas-8/q09.png"" width=""860"" height=""210""></p>";
+;<p>A</p>;
+;<p>B</p>;x
+;<p>C</p>;
+;<p>D</p>;
+@;"<p>Se multiplica cada cantidad por su valor y se suma. A: 40 € + 100 € + 800 € = 940 €; B: 35 € + 300 € + 700 € = 1.035 €; C: 15 € + 350 € + 100 € = 465 €; D: 5 € + 200 € + 800 € = 1.005 €. La mayor cantidad está en el saco B (1.035 €).</p><p>Respuesta correcta: B</p>";
+*;"<p><strong>Instrucciones:</strong> Calcule el dinero que contiene cada saco (multiplique cada cantidad por su valor y sume) y responda a lo que se pregunta. Elija, entre las opciones a), b), c) y d), la respuesta correcta.</p><p>Indique qué saco (A, B, C o D) contiene una <strong>MAYOR</strong> cantidad de dinero.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/suma-monedas-8/q10.png"" width=""860"" height=""209""></p>";
+;<p>A</p>;
+;<p>B</p>;
+;<p>C</p>;x
+;<p>D</p>;
+@;"<p>Se multiplica cada cantidad por su valor y se suma. A: 25 € + 30 € + 60 € = 115 €; B: 35 € + 30 € + 100 € = 165 €; C: 15 € + 90 € + 80 € = 185 €; D: 30 € + 0 € + 120 € = 150 €. La mayor cantidad está en el saco C (185 €).</p><p>Respuesta correcta: C</p>";
+*;"<p><strong>Instrucciones:</strong> Calcule el dinero que contiene cada saco (multiplique cada cantidad por su valor y sume) y responda a lo que se pregunta. Elija, entre las opciones a), b), c) y d), la respuesta correcta.</p><p>Indique qué saco (A, B, C o D) contiene una <strong>MAYOR</strong> cantidad de dinero.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/suma-monedas-8/q11.png"" width=""860"" height=""209""></p>";
+;<p>A</p>;
+;<p>B</p>;
+;<p>C</p>;
+;<p>D</p>;x
+@;"<p>Se multiplica cada cantidad por su valor y se suma. A: 8 € + 5 € + 50 € = 63 €; B: 14 € + 0 € + 30 € = 44 €; C: 2 € + 15 € + 90 € = 107 €; D: 16 € + 35 € + 60 € = 111 €. La mayor cantidad está en el saco D (111 €).</p><p>Respuesta correcta: D</p>";
+*;"<p><strong>Instrucciones:</strong> Calcule el dinero que contiene cada saco (multiplique cada cantidad por su valor y sume) y responda a lo que se pregunta. Elija, entre las opciones a), b), c) y d), la respuesta correcta.</p><p>Indique qué saco (A, B, C o D) contiene una <strong>MAYOR</strong> cantidad de dinero.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/suma-monedas-8/q12.png"" width=""860"" height=""210""></p>";
+;<p>A</p>;
+;<p>B</p>;
+;<p>C</p>;x
+;<p>D</p>;
+@;"<p>Se multiplica cada cantidad por su valor y se suma. A: 32,5 € + 45 € + 80 € = 157,5 €; B: 40 € + 80 € + 0 € = 120 €; C: 32,5 € + 35 € + 100 € = 167,5 €; D: 42,5 € + 40 € + 80 € = 162,5 €. La mayor cantidad está en el saco C (167,5 €).</p><p>Respuesta correcta: C</p>";
+*;"<p><strong>Instrucciones:</strong> Calcule el dinero que contiene cada saco (multiplique cada cantidad por su valor y sume) y responda a lo que se pregunta. Elija, entre las opciones a), b), c) y d), la respuesta correcta.</p><p>Indique qué saco (A, B, C o D) contiene una <strong>MAYOR</strong> cantidad de dinero.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/suma-monedas-8/q13.png"" width=""860"" height=""210""></p>";
+;<p>A</p>;
+;<p>B</p>;
+;<p>C</p>;
+;<p>D</p>;x
+@;"<p>Se multiplica cada cantidad por su valor y se suma. A: 6 € + 30 € + 250 € = 286 €; B: 4 € + 80 € + 0 € = 84 €; C: 13 € + 90 € + 375 € = 478 €; D: 13 € + 120 € + 350 € = 483 €. La mayor cantidad está en el saco D (483 €).</p><p>Respuesta correcta: D</p>";
+*;"<p><strong>Instrucciones:</strong> Calcule el dinero que contiene cada saco (multiplique cada cantidad por su valor y sume) y responda a lo que se pregunta. Elija, entre las opciones a), b), c) y d), la respuesta correcta.</p><p>Indique qué saco (A, B, C o D) contiene una <strong>MAYOR</strong> cantidad de dinero.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/suma-monedas-8/q14.png"" width=""860"" height=""209""></p>";
+;<p>A</p>;x
+;<p>B</p>;
+;<p>C</p>;
+;<p>D</p>;
+@;"<p>Se multiplica cada cantidad por su valor y se suma. A: 6 € + 180 € + 300 € = 486 €; B: 4 € + 140 € + 250 € = 394 €; C: 2 € + 40 € + 150 € = 192 €; D: 6 € + 120 € + 350 € = 476 €. La mayor cantidad está en el saco A (486 €).</p><p>Respuesta correcta: A</p>";
+*;"<p><strong>Instrucciones:</strong> Calcule el dinero que contiene cada saco (multiplique cada cantidad por su valor y sume) y responda a lo que se pregunta. Elija, entre las opciones a), b), c) y d), la respuesta correcta.</p><p>Indique qué saco (A, B, C o D) contiene una <strong>MAYOR</strong> cantidad de dinero.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/suma-monedas-8/q15.png"" width=""860"" height=""209""></p>";
+;<p>A</p>;
+;<p>B</p>;
+;<p>C</p>;x
+;<p>D</p>;
+@;"<p>Se multiplica cada cantidad por su valor y se suma. A: 7 € + 18 € + 20 € = 45 €; B: 8 € + 16 € + 100 € = 124 €; C: 6 € + 2 € + 120 € = 128 €; D: 4 € + 4 € + 60 € = 68 €. La mayor cantidad está en el saco C (128 €).</p><p>Respuesta correcta: C</p>";
+*;"<p><strong>Instrucciones:</strong> Calcule el dinero que contiene cada saco (multiplique cada cantidad por su valor y sume) y responda a lo que se pregunta. Elija, entre las opciones a), b), c) y d), la respuesta correcta.</p><p>Indique qué saco (A, B, C o D) contiene una <strong>MAYOR</strong> cantidad de dinero.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/suma-monedas-8/q16.png"" width=""860"" height=""210""></p>";
+;<p>A</p>;
+;<p>B</p>;
+;<p>C</p>;
+;<p>D</p>;x
+@;"<p>Se multiplica cada cantidad por su valor y se suma. A: 8 € + 0 € + 50 € = 58 €; B: 12 € + 10 € + 90 € = 112 €; C: 6 € + 0 € + 60 € = 66 €; D: 2 € + 25 € + 90 € = 117 €. La mayor cantidad está en el saco D (117 €).</p><p>Respuesta correcta: D</p>";
+*;"<p><strong>Instrucciones:</strong> Calcule el dinero que contiene cada saco (multiplique cada cantidad por su valor y sume) y responda a lo que se pregunta. Elija, entre las opciones a), b), c) y d), la respuesta correcta.</p><p>Indique qué saco (A, B, C o D) contiene una <strong>MAYOR</strong> cantidad de dinero.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/suma-monedas-8/q17.png"" width=""860"" height=""210""></p>";
+;<p>A</p>;x
+;<p>B</p>;
+;<p>C</p>;
+;<p>D</p>;
+@;"<p>Se multiplica cada cantidad por su valor y se suma. A: 10 € + 375 € + 850 € = 1.235 €; B: 5 € + 400 € + 150 € = 555 €; C: 0 € + 300 € + 250 € = 550 €; D: 12,5 € + 300 € + 900 € = 1.212,5 €. La mayor cantidad está en el saco A (1.235 €).</p><p>Respuesta correcta: A</p>";
+*;"<p><strong>Instrucciones:</strong> Calcule el dinero que contiene cada saco (multiplique cada cantidad por su valor y sume) y responda a lo que se pregunta. Elija, entre las opciones a), b), c) y d), la respuesta correcta.</p><p>Indique qué saco (A, B, C o D) contiene una <strong>MAYOR</strong> cantidad de dinero.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/suma-monedas-8/q18.png"" width=""860"" height=""209""></p>";
+;<p>A</p>;
+;<p>B</p>;x
+;<p>C</p>;
+;<p>D</p>;
+@;"<p>Se multiplica cada cantidad por su valor y se suma. A: 20 € + 0 € + 1.200 € = 1.220 €; B: 10 € + 450 € + 1.400 € = 1.860 €; C: 90 € + 50 € + 1.400 € = 1.540 €; D: 50 € + 0 € + 1.800 € = 1.850 €. La mayor cantidad está en el saco B (1.860 €).</p><p>Respuesta correcta: B</p>";
+*;"<p><strong>Instrucciones:</strong> Calcule el dinero que contiene cada saco (multiplique cada cantidad por su valor y sume) y responda a lo que se pregunta. Elija, entre las opciones a), b), c) y d), la respuesta correcta.</p><p>Indique qué saco (A, B, C o D) contiene una <strong>MAYOR</strong> cantidad de dinero.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/suma-monedas-8/q19.png"" width=""860"" height=""209""></p>";
+;<p>A</p>;
+;<p>B</p>;
+;<p>C</p>;x
+;<p>D</p>;
+@;"<p>Se multiplica cada cantidad por su valor y se suma. A: 5 € + 300 € + 500 € = 805 €; B: 40 € + 0 € + 600 € = 640 €; C: 15 € + 0 € + 800 € = 815 €; D: 40 € + 200 € + 400 € = 640 €. La mayor cantidad está en el saco C (815 €).</p><p>Respuesta correcta: C</p>";
+*;"<p><strong>Instrucciones:</strong> Calcule el dinero que contiene cada saco (multiplique cada cantidad por su valor y sume) y responda a lo que se pregunta. Elija, entre las opciones a), b), c) y d), la respuesta correcta.</p><p>Indique qué saco (A, B, C o D) contiene una <strong>MAYOR</strong> cantidad de dinero.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/suma-monedas-8/q20.png"" width=""860"" height=""210""></p>";
+;<p>A</p>;
+;<p>B</p>;x
+;<p>C</p>;
+;<p>D</p>;
+@;"<p>Se multiplica cada cantidad por su valor y se suma. A: 25 € + 350 € + 400 € = 775 €; B: 30 € + 450 € + 300 € = 780 €; C: 30 € + 150 € + 500 € = 680 €; D: 5 € + 0 € + 100 € = 105 €. La mayor cantidad está en el saco B (780 €).</p><p>Respuesta correcta: B</p>";
+*;"<p><strong>Instrucciones:</strong> Calcule el dinero que contiene cada saco (multiplique cada cantidad por su valor y sume) y responda a lo que se pregunta. Elija, entre las opciones a), b), c) y d), la respuesta correcta.</p><p>Indique qué saco (A, B, C o D) contiene una <strong>MAYOR</strong> cantidad de dinero.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/suma-monedas-8/q21.png"" width=""860"" height=""210""></p>";
+;<p>A</p>;x
+;<p>B</p>;
+;<p>C</p>;
+;<p>D</p>;
+@;"<p>Se multiplica cada cantidad por su valor y se suma. A: 32,5 € + 300 € + 350 € = 682,5 €; B: 35 € + 0 € + 450 € = 485 €; C: 37,5 € + 100 € + 50 € = 187,5 €; D: 0 € + 25 € + 650 € = 675 €. La mayor cantidad está en el saco A (682,5 €).</p><p>Respuesta correcta: A</p>";
+*;"<p><strong>Instrucciones:</strong> Calcule el dinero que contiene cada saco (multiplique cada cantidad por su valor y sume) y responda a lo que se pregunta. Elija, entre las opciones a), b), c) y d), la respuesta correcta.</p><p>Indique qué saco (A, B, C o D) contiene una <strong>MAYOR</strong> cantidad de dinero.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/suma-monedas-8/q22.png"" width=""860"" height=""209""></p>";
+;<p>A</p>;
+;<p>B</p>;
+;<p>C</p>;x
+;<p>D</p>;
+@;"<p>Se multiplica cada cantidad por su valor y se suma. A: 4 € + 15 € + 35 € = 54 €; B: 5 € + 40 € + 10 € = 55 €; C: 5 € + 30 € + 90 € = 125 €; D: 15 € + 37,5 € + 65 € = 117,5 €. La mayor cantidad está en el saco C (125 €).</p><p>Respuesta correcta: C</p>";
+*;"<p><strong>Instrucciones:</strong> Calcule el dinero que contiene cada saco (multiplique cada cantidad por su valor y sume) y responda a lo que se pregunta. Elija, entre las opciones a), b), c) y d), la respuesta correcta.</p><p>Indique qué saco (A, B, C o D) contiene una <strong>MAYOR</strong> cantidad de dinero.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/suma-monedas-8/q23.png"" width=""860"" height=""209""></p>";
+;<p>A</p>;
+;<p>B</p>;x
+;<p>C</p>;
+;<p>D</p>;
+@;"<p>Se multiplica cada cantidad por su valor y se suma. A: 7 € + 2 € + 40 € = 49 €; B: 2 € + 18 € + 140 € = 160 €; C: 2 € + 12 € + 120 € = 134 €; D: 6 € + 10 € + 140 € = 156 €. La mayor cantidad está en el saco B (160 €).</p><p>Respuesta correcta: B</p>";
+*;"<p><strong>Instrucciones:</strong> Calcule el dinero que contiene cada saco (multiplique cada cantidad por su valor y sume) y responda a lo que se pregunta. Elija, entre las opciones a), b), c) y d), la respuesta correcta.</p><p>Indique qué saco (A, B, C o D) contiene una <strong>MENOR</strong> cantidad de dinero.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/suma-monedas-8/q24.png"" width=""860"" height=""210""></p>";
+;<p>A</p>;
+;<p>B</p>;
+;<p>C</p>;x
+;<p>D</p>;
+@;"<p>Se multiplica cada cantidad por su valor y se suma. A: 4 € + 10 € + 70 € = 84 €; B: 5,5 € + 15 € + 180 € = 200,5 €; C: 7,5 € + 6 € + 20 € = 33,5 €; D: 1,5 € + 7 € + 30 € = 38,5 €. La menor cantidad está en el saco C (33,5 €).</p><p>Respuesta correcta: C</p>";
+*;"<p><strong>Instrucciones:</strong> Calcule el dinero que contiene cada saco (multiplique cada cantidad por su valor y sume) y responda a lo que se pregunta. Elija, entre las opciones a), b), c) y d), la respuesta correcta.</p><p>Indique qué saco (A, B, C o D) contiene una <strong>MENOR</strong> cantidad de dinero.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/suma-monedas-8/q25.png"" width=""860"" height=""210""></p>";
+;<p>A</p>;
+;<p>B</p>;
+;<p>C</p>;
+;<p>D</p>;x
+@;"<p>Se multiplica cada cantidad por su valor y se suma. A: 3 € + 15 € + 100 € = 118 €; B: 7 € + 0 € + 170 € = 177 €; C: 8,5 € + 10 € + 180 € = 198,5 €; D: 6 € + 12 € + 90 € = 108 €. La menor cantidad está en el saco D (108 €).</p><p>Respuesta correcta: D</p>";
+*;"<p><strong>Instrucciones:</strong> Calcule el dinero que contiene cada saco (multiplique cada cantidad por su valor y sume) y responda a lo que se pregunta. Elija, entre las opciones a), b), c) y d), la respuesta correcta.</p><p>Indique qué saco (A, B, C o D) contiene una <strong>MENOR</strong> cantidad de dinero.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/suma-monedas-8/q26.png"" width=""860"" height=""209""></p>";
+;<p>A</p>;x
+;<p>B</p>;
+;<p>C</p>;
+;<p>D</p>;
+@;"<p>Se multiplica cada cantidad por su valor y se suma. A: 30 € + 350 € + 200 € = 580 €; B: 25 € + 200 € + 500 € = 725 €; C: 20 € + 450 € + 700 € = 1.170 €; D: 0 € + 100 € + 500 € = 600 €. La menor cantidad está en el saco A (580 €).</p><p>Respuesta correcta: A</p>";
+*;"<p><strong>Instrucciones:</strong> Calcule el dinero que contiene cada saco (multiplique cada cantidad por su valor y sume) y responda a lo que se pregunta. Elija, entre las opciones a), b), c) y d), la respuesta correcta.</p><p>Indique qué saco (A, B, C o D) contiene una <strong>MENOR</strong> cantidad de dinero.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/suma-monedas-8/q27.png"" width=""860"" height=""209""></p>";
+;<p>A</p>;
+;<p>B</p>;
+;<p>C</p>;
+;<p>D</p>;x
+@;"<p>Se multiplica cada cantidad por su valor y se suma. A: 2 € + 15 € + 70 € = 87 €; B: 6 € + 15 € + 10 € = 31 €; C: 14 € + 25 € + 0 € = 39 €; D: 0 € + 10 € + 20 € = 30 €. La menor cantidad está en el saco D (30 €).</p><p>Respuesta correcta: D</p>";
+*;"<p><strong>Instrucciones:</strong> Calcule el dinero que contiene cada saco (multiplique cada cantidad por su valor y sume) y responda a lo que se pregunta. Elija, entre las opciones a), b), c) y d), la respuesta correcta.</p><p>Indique qué saco (A, B, C o D) contiene una <strong>MENOR</strong> cantidad de dinero.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/suma-monedas-8/q28.png"" width=""860"" height=""210""></p>";
+;<p>A</p>;
+;<p>B</p>;
+;<p>C</p>;x
+;<p>D</p>;
+@;"<p>Se multiplica cada cantidad por su valor y se suma. A: 5 € + 2 € + 90 € = 97 €; B: 3 € + 11 € + 90 € = 104 €; C: 4 € + 12 € + 80 € = 96 €; D: 5 € + 0 € + 120 € = 125 €. La menor cantidad está en el saco C (96 €).</p><p>Respuesta correcta: C</p>";
+*;"<p><strong>Instrucciones:</strong> Calcule el dinero que contiene cada saco (multiplique cada cantidad por su valor y sume) y responda a lo que se pregunta. Elija, entre las opciones a), b), c) y d), la respuesta correcta.</p><p>Indique qué saco (A, B, C o D) contiene una <strong>MENOR</strong> cantidad de dinero.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/suma-monedas-8/q29.png"" width=""860"" height=""210""></p>";
+;<p>A</p>;
+;<p>B</p>;
+;<p>C</p>;
+;<p>D</p>;x
+@;"<p>Se multiplica cada cantidad por su valor y se suma. A: 12 € + 100 € + 75 € = 187 €; B: 13 € + 10 € + 375 € = 398 €; C: 7 € + 80 € + 225 € = 312 €; D: 7 € + 110 € + 50 € = 167 €. La menor cantidad está en el saco D (167 €).</p><p>Respuesta correcta: D</p>";
+*;"<p><strong>Instrucciones:</strong> Calcule el dinero que contiene cada saco (multiplique cada cantidad por su valor y sume) y responda a lo que se pregunta. Elija, entre las opciones a), b), c) y d), la respuesta correcta.</p><p>Indique qué saco (A, B, C o D) contiene una <strong>MENOR</strong> cantidad de dinero.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/suma-monedas-8/q30.png"" width=""860"" height=""209""></p>";
+;<p>A</p>;x
+;<p>B</p>;
+;<p>C</p>;
+;<p>D</p>;
+@;"<p>Se multiplica cada cantidad por su valor y se suma. A: 9 € + 16 € + 80 € = 105 €; B: 2 € + 6 € + 100 € = 108 €; C: 0 € + 10 € + 100 € = 110 €; D: 9 € + 6 € + 160 € = 175 €. La menor cantidad está en el saco A (105 €).</p><p>Respuesta correcta: A</p>";
+*;"<p><strong>Instrucciones:</strong> Calcule el dinero que contiene cada saco (multiplique cada cantidad por su valor y sume) y responda a lo que se pregunta. Elija, entre las opciones a), b), c) y d), la respuesta correcta.</p><p>Indique qué saco (A, B, C o D) contiene una <strong>MAYOR</strong> cantidad de dinero.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/suma-monedas-8/q31.png"" width=""860"" height=""209""></p>";
+;<p>A</p>;
+;<p>B</p>;
+;<p>C</p>;
+;<p>D</p>;x
+@;"<p>Se multiplica cada cantidad por su valor y se suma. A: 2 € + 60 € + 300 € = 362 €; B: 8 € + 40 € + 100 € = 148 €; C: 16 € + 20 € + 300 € = 336 €; D: 0 € + 20 € + 350 € = 370 €. La mayor cantidad está en el saco D (370 €).</p><p>Respuesta correcta: D</p>";
+*;"<p><strong>Instrucciones:</strong> Calcule el dinero que contiene cada saco (multiplique cada cantidad por su valor y sume) y responda a lo que se pregunta. Elija, entre las opciones a), b), c) y d), la respuesta correcta.</p><p>Indique qué saco (A, B, C o D) contiene una <strong>MAYOR</strong> cantidad de dinero.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/suma-monedas-8/q32.png"" width=""860"" height=""210""></p>";
+;<p>A</p>;x
+;<p>B</p>;
+;<p>C</p>;
+;<p>D</p>;
+@;"<p>Se multiplica cada cantidad por su valor y se suma. A: 6 € + 80 € + 350 € = 436 €; B: 10 € + 100 € + 325 € = 435 €; C: 4 € + 90 € + 150 € = 244 €; D: 1 € + 0 € + 425 € = 426 €. La mayor cantidad está en el saco A (436 €).</p><p>Respuesta correcta: A</p>";
+*;"<p><strong>Instrucciones:</strong> Calcule el dinero que contiene cada saco (multiplique cada cantidad por su valor y sume) y responda a lo que se pregunta. Elija, entre las opciones a), b), c) y d), la respuesta correcta.</p><p>Indique qué saco (A, B, C o D) contiene una <strong>MAYOR</strong> cantidad de dinero.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/suma-monedas-8/q33.png"" width=""860"" height=""210""></p>";
+;<p>A</p>;
+;<p>B</p>;
+;<p>C</p>;x
+;<p>D</p>;
+@;"<p>Se multiplica cada cantidad por su valor y se suma. A: 40 € + 0 € + 1.400 € = 1.440 €; B: 50 € + 400 € + 800 € = 1.250 €; C: 10 € + 250 € + 1.200 € = 1.460 €; D: 70 € + 100 € + 0 € = 170 €. La mayor cantidad está en el saco C (1.460 €).</p><p>Respuesta correcta: C</p>";
+*;"<p><strong>Instrucciones:</strong> Calcule el dinero que contiene cada saco (multiplique cada cantidad por su valor y sume) y responda a lo que se pregunta. Elija, entre las opciones a), b), c) y d), la respuesta correcta.</p><p>Indique qué saco (A, B, C o D) contiene una <strong>MAYOR</strong> cantidad de dinero.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/suma-monedas-8/q34.png"" width=""860"" height=""209""></p>";
+;<p>A</p>;
+;<p>B</p>;x
+;<p>C</p>;
+;<p>D</p>;
+@;"<p>Se multiplica cada cantidad por su valor y se suma. A: 22,5 € + 200 € + 800 € = 1.022,5 €; B: 40 € + 175 € + 850 € = 1.065 €; C: 32,5 € + 175 € + 400 € = 607,5 €; D: 5 € + 175 € + 600 € = 780 €. La mayor cantidad está en el saco B (1.065 €).</p><p>Respuesta correcta: B</p>";
+*;"<p><strong>Instrucciones:</strong> Calcule el dinero que contiene cada saco (multiplique cada cantidad por su valor y sume) y responda a lo que se pregunta. Elija, entre las opciones a), b), c) y d), la respuesta correcta.</p><p>Indique qué saco (A, B, C o D) contiene una <strong>MAYOR</strong> cantidad de dinero.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/suma-monedas-8/q35.png"" width=""860"" height=""209""></p>";
+;<p>A</p>;
+;<p>B</p>;
+;<p>C</p>;
+;<p>D</p>;x
+@;"<p>Se multiplica cada cantidad por su valor y se suma. A: 35 € + 250 € + 900 € = 1.185 €; B: 20 € + 400 € + 200 € = 620 €; C: 35 € + 200 € + 600 € = 835 €; D: 40 € + 400 € + 800 € = 1.240 €. La mayor cantidad está en el saco D (1.240 €).</p><p>Respuesta correcta: D</p>";
+*;"<p><strong>Instrucciones:</strong> Calcule el dinero que contiene cada saco (multiplique cada cantidad por su valor y sume) y responda a lo que se pregunta. Elija, entre las opciones a), b), c) y d), la respuesta correcta.</p><p>Indique qué saco (A, B, C o D) contiene una <strong>MENOR</strong> cantidad de dinero.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/suma-monedas-8/q36.png"" width=""860"" height=""210""></p>";
+;<p>A</p>;x
+;<p>B</p>;
+;<p>C</p>;
+;<p>D</p>;
+@;"<p>Se multiplica cada cantidad por su valor y se suma. A: 2 € + 10 € + 70 € = 82 €; B: 6 € + 35 € + 90 € = 131 €; C: 18 € + 25 € + 60 € = 103 €; D: 14 € + 0 € + 70 € = 84 €. La menor cantidad está en el saco A (82 €).</p><p>Respuesta correcta: A</p>";
+*;"<p><strong>Instrucciones:</strong> Calcule el dinero que contiene cada saco (multiplique cada cantidad por su valor y sume) y responda a lo que se pregunta. Elija, entre las opciones a), b), c) y d), la respuesta correcta.</p><p>Indique qué saco (A, B, C o D) contiene una <strong>MENOR</strong> cantidad de dinero.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/suma-monedas-8/q37.png"" width=""860"" height=""210""></p>";
+;<p>A</p>;
+;<p>B</p>;x
+;<p>C</p>;
+;<p>D</p>;
+@;"<p>Se multiplica cada cantidad por su valor y se suma. A: 45 € + 25 € + 90 € = 160 €; B: 20 € + 5 € + 130 € = 155 €; C: 25 € + 30 € + 120 € = 175 €; D: 2,5 € + 75 € + 130 € = 207,5 €. La menor cantidad está en el saco B (155 €).</p><p>Respuesta correcta: B</p>";
+*;"<p><strong>Instrucciones:</strong> Calcule el dinero que contiene cada saco (multiplique cada cantidad por su valor y sume) y responda a lo que se pregunta. Elija, entre las opciones a), b), c) y d), la respuesta correcta.</p><p>Indique qué saco (A, B, C o D) contiene una <strong>MENOR</strong> cantidad de dinero.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/suma-monedas-8/q38.png"" width=""860"" height=""209""></p>";
+;<p>A</p>;
+;<p>B</p>;
+;<p>C</p>;
+;<p>D</p>;x
+@;"<p>Se multiplica cada cantidad por su valor y se suma. A: 8 € + 40 € + 400 € = 448 €; B: 0 € + 160 € + 400 € = 560 €; C: 16 € + 100 € + 100 € = 216 €; D: 8 € + 140 € + 50 € = 198 €. La menor cantidad está en el saco D (198 €).</p><p>Respuesta correcta: D</p>";
+*;"<p><strong>Instrucciones:</strong> Calcule el dinero que contiene cada saco (multiplique cada cantidad por su valor y sume) y responda a lo que se pregunta. Elija, entre las opciones a), b), c) y d), la respuesta correcta.</p><p>Indique qué saco (A, B, C o D) contiene una <strong>MENOR</strong> cantidad de dinero.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/suma-monedas-8/q39.png"" width=""860"" height=""209""></p>";
+;<p>A</p>;
+;<p>B</p>;
+;<p>C</p>;x
+;<p>D</p>;
+@;"<p>Se multiplica cada cantidad por su valor y se suma. A: 11 € + 25 € + 25 € = 61 €; B: 6 € + 37,5 € + 90 € = 133,5 €; C: 9 € + 10 € + 25 € = 44 €; D: 10 € + 25 € + 10 € = 45 €. La menor cantidad está en el saco C (44 €).</p><p>Respuesta correcta: C</p>";
+*;"<p><strong>Instrucciones:</strong> Calcule el dinero que contiene cada saco (multiplique cada cantidad por su valor y sume) y responda a lo que se pregunta. Elija, entre las opciones a), b), c) y d), la respuesta correcta.</p><p>Indique qué saco (A, B, C o D) contiene una <strong>MENOR</strong> cantidad de dinero.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/suma-monedas-8/q40.png"" width=""860"" height=""210""></p>";
+;<p>A</p>;
+;<p>B</p>;x
+;<p>C</p>;
+;<p>D</p>;
+@;"<p>Se multiplica cada cantidad por su valor y se suma. A: 3 € + 6 € + 100 € = 109 €; B: 4 € + 16 € + 80 € = 100 €; C: 0 € + 18 € + 120 € = 138 €; D: 3 € + 4 € + 180 € = 187 €. La menor cantidad está en el saco B (100 €).</p><p>Respuesta correcta: B</p>";
