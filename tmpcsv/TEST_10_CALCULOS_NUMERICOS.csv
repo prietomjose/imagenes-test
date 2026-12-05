@@ -1,0 +1,120 @@
+*;"<p>Resuelve la siguiente operación:</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/calculos-numericos-gc-10/q01.png"" width=""480"" height=""107""></p>";
+;<p>34</p>;
+;<p>30</p>;x
+;<p>26</p>;
+;<p>22</p>;
+@;"<p>Raíces: √49 = 7; √9 = 3. 3 × 9 = 27; 2² = 4. 7 + 27 − 4 = 30.</p><p>Respuesta correcta: b)</p>";
+*;"<p>Resuelve la siguiente operación:</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/calculos-numericos-gc-10/q02.png"" width=""860"" height=""82""></p>";
+;<p>680</p>;
+;<p>688</p>;x
+;<p>692</p>;
+;<p>684</p>;
+@;"<p>Paréntesis: 43 − 10 + 36 − 3 + 16 + 6 = 88. Multiplicaciones: 88 × 9 = 792; 8 × 4 = 32; 8 × 9 = 72. 792 − 32 − 72 = 688.</p><p>Respuesta correcta: b)</p>";
+*;"<p>Resuelve la siguiente operación:</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/calculos-numericos-gc-10/q03.png"" width=""860"" height=""79""></p>";
+;<p>370</p>;
+;<p>378</p>;x
+;<p>382</p>;
+;<p>374</p>;
+@;"<p>Paréntesis: 5, 4 y 5; corchete: 5 × 4 × 5 = 100. 100 × 4 = 400; 4 × 5 = 20; 6 × 7 = 42. 400 + 20 − 42 = 378.</p><p>Respuesta correcta: b)</p>";
+*;"<p>Resuelve la siguiente operación:</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/calculos-numericos-gc-10/q04.png"" width=""640"" height=""100""></p>";
+;<p>11</p>;x
+;<p>13</p>;
+;<p>17</p>;
+;<p>15</p>;
+@;"<p>Paréntesis: 13 − 10 = 3; 3 × 9 = 27. Corchete: 33 + 27 = 60. 60 : 3 = 20. 20 − 9 = 11.</p><p>Respuesta correcta: a)</p>";
+*;"<p>Resuelve la siguiente operación:</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/calculos-numericos-gc-10/q05.png"" width=""575"" height=""146""></p>";
+;<p>7</p>;
+;<p>10</p>;
+;<p>13</p>;
+;<p>16</p>;x
+@;"<p>Multiplicaciones: 3 × 2 = 6; 9 × 6 = 54. Fracción: (54 − 51) : 3 = 3 : 3 = 1. 21 − 6 + 1 = 16.</p><p>Respuesta correcta: d)</p>";
+*;"<p>Resuelve la siguiente operación:</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/calculos-numericos-gc-10/q06.png"" width=""640"" height=""159""></p>";
+;<p>4</p>;
+;<p>0</p>;
+;<p>2</p>;x
+;<p>-2</p>;
+@;"<p>Primer paréntesis: 3 × 5 + 30 = 45. Segundo paréntesis: 2 × 2 + 35 = 39. Numerador: 45 − 39 = 6. √9 = 3. 6 : 3 = 2.</p><p>Respuesta correcta: c)</p>";
+*;"<p>Resuelve la siguiente operación:</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/calculos-numericos-gc-10/q07.png"" width=""860"" height=""123""></p>";
+;<p>128</p>;
+;<p>130</p>;
+;<p>134</p>;x
+;<p>132</p>;
+@;"<p>Paréntesis: 54 + 12 − 20 = 46. 3 × 46 = 138. Fracción: (42 − 33 + 10 + 5) : 6 = 24 : 6 = 4. 138 − 4 = 134.</p><p>Respuesta correcta: c)</p>";
+*;"<p>Resuelve la siguiente operación:</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/calculos-numericos-gc-10/q08.png"" width=""860"" height=""142""></p>";
+;<p>42</p>;
+;<p>44</p>;x
+;<p>46</p>;
+;<p>48</p>;
+@;"<p>Primera fracción: 4 × 5 = 20; √16 = 4; 20 : 4 = 5. 6² = 36. Raíz: 17 + 18 + 19 + 1 + 8 + 1 = 64; √64 = 8; 2² = 4; 8 : 4 = 2. 5 + 36 − 2 + 5 = 44.</p><p>Respuesta correcta: b)</p>";
+*;"<p>Resuelve la siguiente operación:</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/calculos-numericos-gc-10/q09.png"" width=""636"" height=""161""></p>";
+;<p>5</p>;x
+;<p>7</p>;
+;<p>4</p>;
+;<p>6</p>;
+@;"<p>Primera fracción: (5 × 2 + 11) : 7 = 21 : 7 = 3. Segunda fracción: 2² × 2 + √16 = 8 + 4 = 12; 3 + 3 = 6; 12 : 6 = 2. 3 + 2 = 5.</p><p>Respuesta correcta: a)</p>";
+*;"<p>Resuelve la siguiente operación:</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/calculos-numericos-gc-10/q10.png"" width=""609"" height=""161""></p>";
+;<p>18</p>;
+;<p>21</p>;x
+;<p>27</p>;
+;<p>24</p>;
+@;"<p>Primera fracción: (4 × 4 + 32) : 6 = 48 : 6 = 8. Segunda fracción: 3² × 4 + √9 = 36 + 3 = 39; 2 + 1 = 3; 39 : 3 = 13. 8 + 13 = 21.</p><p>Respuesta correcta: b)</p>";
+*;"<p>Resuelve la siguiente operación:</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/calculos-numericos-gc-10/q11.png"" width=""699"" height=""144""></p>";
+;<p>35</p>;
+;<p>31</p>;
+;<p>27</p>;x
+;<p>23</p>;
+@;"<p>Paréntesis: 40 − 33 = 7; 15 − 7 = 8. Corchete: 7 × 8 = 56. 56 × 1/2 = 56 : 2 = 28. 28 − 1 = 27.</p><p>Respuesta correcta: c)</p>";
+*;"<p>Resuelve la siguiente operación:</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/calculos-numericos-gc-10/q12.png"" width=""575"" height=""145""></p>";
+;<p>-24</p>;
+;<p>-33</p>;
+;<p>-30</p>;x
+;<p>-27</p>;
+@;"<p>Multiplicaciones: 6 × 9 = 54; 5 × 4 = 20. Fracción: (20 − 17) : 3 = 3 : 3 = 1. 23 − 54 + 1 = −30.</p><p>Respuesta correcta: c)</p>";
+*;"<p>Resuelve la siguiente operación:</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/calculos-numericos-gc-10/q13.png"" width=""464"" height=""153""></p>";
+;<p>44</p>;x
+;<p>42</p>;
+;<p>40</p>;
+;<p>38</p>;
+@;"<p>Numerador: 8² − 2 × 5 = 64 − 10 = 54. Denominador: 5 + 1 = 6; 54 : 6 = 9. 5 × 7 = 35. 9 + 35 = 44.</p><p>Respuesta correcta: a)</p>";
+*;"<p>Resuelve la siguiente operación:</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/calculos-numericos-gc-10/q14.png"" width=""342"" height=""146""></p>";
+;<p>12</p>;
+;<p>13</p>;x
+;<p>14</p>;
+;<p>15</p>;
+@;"<p>Numerador: 87 + 11 = 98. Denominador: 27 − 13 = 14. 98 : 14 = 7. 7 + 6 = 13.</p><p>Respuesta correcta: b)</p>";
+*;"<p>Resuelve la siguiente operación:</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/calculos-numericos-gc-10/q15.png"" width=""490"" height=""107""></p>";
+;<p>259</p>;x
+;<p>255</p>;
+;<p>247</p>;
+;<p>251</p>;
+@;"<p>Potencias: 12² = 144; 5³ = 125. √25 × 2 = 5 × 2 = 10. 144 + 125 − 10 = 259.</p><p>Respuesta correcta: a)</p>";
+*;"<p>Resuelve la siguiente operación:</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/calculos-numericos-gc-10/q16.png"" width=""771"" height=""100""></p>";
+;<p>48</p>;x
+;<p>54</p>;
+;<p>45</p>;
+;<p>51</p>;
+@;"<p>Paréntesis: 21 − 15 = 6; 6 × 5 = 30. Corchete: 51 − 30 = 21. 48 : 8 = 6. 63 − 21 + 6 = 48.</p><p>Respuesta correcta: a)</p>";
+*;"<p>Resuelve la siguiente operación:</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/calculos-numericos-gc-10/q17.png"" width=""342"" height=""145""></p>";
+;<p>11</p>;
+;<p>10</p>;x
+;<p>9</p>;
+;<p>8</p>;
+@;"<p>Numerador: 17 + 7 = 24. Denominador: 55 − 47 = 8. 24 : 8 = 3. 3 + 7 = 10.</p><p>Respuesta correcta: b)</p>";
+*;"<p>Resuelve la siguiente operación:</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/calculos-numericos-gc-10/q18.png"" width=""533"" height=""107""></p>";
+;<p>36</p>;
+;<p>30</p>;
+;<p>33</p>;x
+;<p>27</p>;
+@;"<p>Raíces: √81 = 9; √100 = 10. 10 × 6 = 60; 6² = 36. 9 + 60 − 36 = 33.</p><p>Respuesta correcta: c)</p>";
+*;"<p>Resuelve la siguiente operación:</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/calculos-numericos-gc-10/q19.png"" width=""860"" height=""75""></p>";
+;<p>516</p>;
+;<p>501</p>;
+;<p>511</p>;x
+;<p>506</p>;
+@;"<p>Paréntesis: 4, 5 y 5; corchete: 4 × 5 × 5 = 100. 100 × 5 = 500; 5 × 7 = 35; 4 × 6 = 24. 500 + 35 − 24 = 511.</p><p>Respuesta correcta: c)</p>";
+*;"<p>Resuelve la siguiente operación:</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/calculos-numericos-gc-10/q20.png"" width=""860"" height=""123""></p>";
+;<p>13</p>;
+;<p>12</p>;
+;<p>11</p>;x
+;<p>10</p>;
+@;"<p>Paréntesis: 24 + 32 − 48 = 8. 2 × 8 = 16. Fracción: (51 − 40 + 14 + 5) : 6 = 30 : 6 = 5. 16 − 5 = 11.</p><p>Respuesta correcta: c)</p>";
