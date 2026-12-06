@@ -1,0 +1,90 @@
+*;<p>Una señora lleva en la cartera 300 €. Entra en una tienda de ropa y compra 3 pantalones que le cuestan 72 € cada uno y 2 camisetas a 15 € la unidad. ¿Cuánto dinero le quedará al salir?</p>;
+;<p>a) 54 €</p>;x
+;<p>b) 48 €</p>;
+;<p>c) No lleva dinero suficiente para realizar esa compra</p>;
+;<p>d) Son todas falsas</p>;
+@;"<p>Pantalones: 3 × 72 = 216 €; camisetas: 2 × 15 = 30 €. Gasta 246 € y le quedan 54 €.</p><p><strong>Respuesta correcta: a) 54 €</strong></p>";
+*;"<p>Según los dibujos, ordena de más a menos pesado los sacos puestos en la balanza:</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testS12-2r/q02.png"" width=""672"" height=""233""></p>";
+;<p>a)</p>;
+;<p>b)</p>;x
+;<p>c)</p>;
+;<p>d)</p>;
+@;"<p>En las balanzas se ve que el saco 1 pesa más que el 2 y el 3 más que el 1: 3 &gt; 1 &gt; 2, es decir, 2 &lt; 1 &lt; 3.</p><p><strong>Respuesta correcta: b)</strong></p>";
+*;<p>El coche de mi padre consume 6 litros de gasolina cada 100 km. Cuando salió de casa antes de iniciar un viaje, el depósito estaba lleno y caben 57 litros. Después de andar 750 km, ¿qué distancia podría recorrer todavía sin volver a repostar?</p>;
+;<p>a) 180 km</p>;
+;<p>b) 200 km</p>;x
+;<p>c) 230 km</p>;
+;<p>d) Ninguna de las anteriores</p>;
+@;"<p>En 750 km gasta 7,5 × 6 = 45 litros; le quedan 12 litros, que dan para 200 km.</p><p><strong>Respuesta correcta: b) 200 km</strong></p>";
+*;"<p>Señale la figura de mayor superficie entre los polígonos siguientes:</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testS12-2r/q04.png"" width=""704"" height=""126""></p>";
+;<p>a)</p>;
+;<p>b)</p>;
+;<p>c)</p>;
+;<p>d)</p>;x
+@;"<p>a) 3 × 1,5 = 4,5; b) 3 × 1,5 = 4,5; c) (4 + 2) × 1,5 / 2 = 4,5: todas igual.</p><p><strong>Respuesta correcta: d)</strong></p>";
+*;<p>Para celebrar los resultados del examen, las tres clases de Tropa van al cine. Si hay 5 alumnos por clase y han pagado en total 225 €, ¿cuánto costó cada entrada?</p>;
+;<p>a) 10 €</p>;
+;<p>b) 15 €</p>;x
+;<p>c) 5 €</p>;
+;<p>d) Ninguna de las anteriores es correcta</p>;
+@;"<p>Son 3 × 5 = 15 alumnos; 225 / 15 = 15 €.</p><p><strong>Respuesta correcta: b) 15 €</strong></p>";
+*;"<p>Es época de rebajas. Indica cuál de las siguientes prendas tendrá un precio final más alto, una vez se le aplique el descuento a la tarifa que marca la etiqueta:</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testS12-2r/q06.png"" width=""704"" height=""158""></p>";
+;<p>a)</p>;
+;<p>b)</p>;
+;<p>c)</p>;
+;<p>d)</p>;x
+@;"<p>Precios finales: A 110 × 0,8 = 88; B 225 × 0,3 = 67,5; C 97 × 0,6 = 58,2; D 190 × 0,5 = 95.</p><p><strong>Respuesta correcta: d)</strong></p>";
+*;<p>Una pieza de ¾ de kilo de solomillo de buey de Kobe cuesta 18 €. ¿Cuánto costarían 2 kilos de esa misma carne?</p>;
+;<p>a) 44,50 €</p>;
+;<p>b) 39,50 €</p>;
+;<p>c) 36,00 €</p>;
+;<p>d) 48,00 €</p>;x
+@;<p>Si ¾ kg son 18 €, ¼ kg son 6 € y 1 kg, 24 €. 2 kg: 48 €.</p><p><strong>Respuesta correcta: d) 48,00 €</strong></p>;
+*;<p>El hermano mayor de una familia se come la mitad de la tarta el día de su cumpleaños. Los siguientes dos hermanos, por orden de edad, se han comido 1/3 de la tarta que quedaba y 1/6 de tarta. ¿Qué fracción, de lo que dejó el mayor, estará disponible para el 4.º hermano, que es el de menor edad?</p>;
+;<p>a) ¼</p>;
+;<p>b) ½</p>;x
+;<p>c) 1/8</p>;
+;<p>d) 3/8</p>;
+@;"<p>El mayor deja media tarta; los dos siguientes se comen 1/3 + 1/6 = 1/2 de la tarta que quedaba, así que queda la mitad de lo que dejó el mayor.</p><p><strong>Respuesta correcta: b) ½</strong></p>";
+*;"<p>De los siguientes polígonos regulares, averigüe cuál tiene menor perímetro.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testS12-2r/q09.png"" width=""640"" height=""148""></p>";
+;<p>a)</p>;
+;<p>b)</p>;
+;<p>c)</p>;
+;<p>d)</p>;x
+@;"<p>Perímetros: a) 7 × 6 = 42; b) 9 × 5 = 45; c) 10 × 4 = 40; d) 3 × 7 = 21.</p><p><strong>Respuesta correcta: d)</strong></p>";
+*;"<p>Si la cantidad encerrada en cualquier figura geométrica indica su número de lados, halla el valor de «M»:</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testS12-2r/q10.png"" width=""448"" height=""138""></p>";
+;<p>a) 2a + b</p>;
+;<p>b) 3b − a + 2</p>;
+;<p>c) a + 2b + 1</p>;x
+;<p>d) a + b + 1</p>;
+@;<p>Cuadrado: 4a − 8 = 4 → a = 3. Pentágono: a + 3b − 1 = 5 → b = 1. Hexágono: M = 6, y a + 2b + 1 = 3 + 2 + 1 = 6: C.</p><p><strong>Respuesta correcta: c) a + 2b + 1</strong></p>;
+*;<p>Un ciclista del Tour de Francia sube un puerto de montaña de 55 km de longitud, invirtiendo para ello 4 horas. Los 65 km de bajada los completa en 2 h. ¿Cuál es la velocidad media del trayecto completo de subida y bajada?</p>;
+;<p>a) 18 km/h</p>;
+;<p>b) 20 km/h exactos</p>;x
+;<p>c) 22 km/h</p>;
+;<p>d) Ninguna de las anteriores es correcta</p>;
+@;<p>Recorre 55 + 65 = 120 km en 6 h: 20 km/h.</p><p><strong>Respuesta correcta: b) 20 km/h exactos</strong></p>;
+*;"<p>Empezando por el valor «8», halle el valor de (x + y) basándote en la relación de números:</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testS12-2r/q12.png"" width=""256"" height=""257""></p>";
+;<p>a) 98</p>;
+;<p>b) 108</p>;x
+;<p>c) 81</p>;
+;<p>d) 111</p>;
+@;<p>Desde el 8 la secuencia es ×3, ÷2: 8, 24, 12, 36, 18, 54 → y = 27, x = 81. x + y = 108.</p><p><strong>Respuesta correcta: b) 108</strong></p>;
+*;"<p>Deduce los valores de X, Y, Z para que el cuadrado sea mágico (la suma de cada fila, columna y diagonal es la misma):</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testS12-2r/q13.png"" width=""304"" height=""176""></p>";
+;<p>a) X = 8, Y = 4, Z = 1</p>;
+;<p>b) X = 6, Y = 6, Z = 2</p>;
+;<p>c) X = 7, Y = 5, Z = 1</p>;x
+;<p>d) X = 5, Y = 6, Z = 3</p>;
+@;<p>La primera fila suma 15, así que X + Y + 3 = 15, 2 + X + 6 = 15 → X = 7, Y = 5, y Z = 15 − 9 − 5 = 1.</p><p><strong>Respuesta correcta: c) X = 7, Y = 5, Z = 1</strong></p>;
+*;<p>Lanzo a rodar una moneda de 2 cm de diámetro. ¿Qué distancia recorre si da 6 vueltas completas antes de parar? Tomar π = 3.</p>;
+;<p>a) 38 cm</p>;
+;<p>b) 29 cm</p>;
+;<p>c) 36 cm</p>;x
+;<p>d) 41 cm</p>;
+@;"<p>Cada vuelta mide 2πr = 2 × 3 × 1 = 6 cm; 6 vueltas, 36 cm.</p><p><strong>Respuesta correcta: c) 36 cm</strong></p>";
+*;<p>En un examen de 20 preguntas, por cada acierto dan 3 puntos y por cada fallo (equivocada o no contestada) quitan 2. ¿Cuántas preguntas ha acertado y cuántas ha fallado un alumno que ha obtenido 15 puntos?</p>;
+;<p>a) Acierta 11 y falla 8</p>;
+;<p>b) Acierta 11 y falla 10</p>;
+;<p>c) Acierta 9 y falla 8</p>;
+;<p>d) Acierta 11 y falla 9</p>;x
+@;<p>11 aciertos y 9 fallos: 11 × 3 − 9 × 2 = 33 − 18 = 15 y 11 + 9 = 20: D.</p><p><strong>Respuesta correcta: d) Acierta 11 y falla 9</strong></p>;

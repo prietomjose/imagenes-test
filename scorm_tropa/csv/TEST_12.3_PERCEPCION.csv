@@ -1,0 +1,90 @@
+*;<p>Indique en cuál de las siguientes opciones aparece más veces repetida la letra «n»:</p>;
+;<p>a) Jaime nunca viene a casa durante las fiestas navideñas ni durante el verano.</p>;x
+;<p>b) María ningunea a todo el mundo porque cree que todos los demás son inferiores a ella.</p>;
+;<p>c) En la academia los alumnos de Tropa realizan exámenes internos los miércoles.</p>;
+;<p>d) La oposición para ingresar en Tropa es más dura que la oposición para Suboficiales.</p>;
+@;"<p>Número de «n»: A) 8; B) 6; C) 5; D) 4: A.</p><p><strong>Respuesta correcta: a) Jaime nunca viene a casa durante las fiestas navideñas ni durante el verano.</strong></p>";
+*;"<p>Indica cuántos errores se han cometido en el segundo texto al transcribir el primero:</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testS12-3r/q02.png"" width=""752"" height=""79""></p>";
+;<p>a) 10</p>;x
+;<p>b) 11</p>;
+;<p>c) 12</p>;
+;<p>d) 13</p>;
+@;<p>Linzani (2), Stefania (1), Bartecci (2), 19 (2), 06 (1) y 8103296 (2): 10 errores.</p><p><strong>Respuesta correcta: a) 10</strong></p>;
+*;"<p>¿Cuántos asteriscos pertenecen únicamente al círculo?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testS12-3r/q03.png"" width=""416"" height=""215""></p>";
+;<p>a) 5</p>;x
+;<p>b) 13</p>;
+;<p>c) Un valor distinto de los anteriores</p>;
+;<p>d) Ninguno cumple lo propuesto</p>;
+@;<p>Son los que quedan en la parte de abajo del círculo, fuera del rectángulo y del triángulo: 5.</p><p><strong>Respuesta correcta: a) 5</strong></p>;
+*;"<p>Indica qué fila debe ser eliminada para que todas las sumas horizontales den 61 como resultado (filas a–e, de arriba abajo):</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testS12-3r/q04.png"" width=""240"" height=""300""></p>";
+;<p>a) La fila e</p>;
+;<p>b) La fila d</p>;x
+;<p>c) La fila c</p>;
+;<p>d) Hay que eliminar tanto la fila a como la fila b</p>;
+@;<p>Todas las filas suman 61 salvo la d (8 + 23 + 12 + 22 = 65): la fila d.</p><p><strong>Respuesta correcta: b) La fila d</strong></p>;
+*;<p>Señala en cuál de los siguientes grupos alfanuméricos el número 3 no sigue al número 6:</p>;
+;<p>a) N36IV3U6B3K8369BD6W63</p>;
+;<p>b) N36IV3UH6BQ3B369BD6W6</p>;x
+;<p>c) N36V3UH6Q3B639BND6W6B</p>;
+;<p>d) N63V3U6BQ3B369BND66B</p>;
+@;<p>Se busca el grupo en el que no aparezca la combinación «63»: B.</p><p><strong>Respuesta correcta: b) N36IV3UH6BQ3B369BD6W6</strong></p>;
+*;"<p>Indica en cuál de las siguientes opciones aparece repetida la secuencia:</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testS12-3r/q06.png"" width=""333"" height=""50""></p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testS12-3r/q06_2.png"" width=""306"" height=""226""></p>";
+;<p>a)</p>;
+;<p>b)</p>;x
+;<p>c)</p>;
+;<p>d)</p>;
+@;<p>Basta con ir comparando cada opción con la secuencia: B.</p><p><strong>Respuesta correcta: b)</strong></p>;
+*;<p>¿En cuál de estos grupos alfanuméricos el número 7 está precedido de la letra M?</p>;
+;<p>a) CMU7MIHEYSHJDS7UMHDU</p>;
+;<p>b) KJMURE7NUYDSHDSDHUEM</p>;
+;<p>c) SDMUHREUYDSHJDU7ÑHDU</p>;
+;<p>d) LKDMUEM7UYDHJDSUM7DP</p>;x
+@;<p>Buscamos la combinación «M7»: solo aparece en la D (…UEM7… y …UM7…).</p><p><strong>Respuesta correcta: d) LKDMUEM7UYDHJDSUM7DP</strong></p>;
+*;"<p>Observe el dado y señale la afirmación correcta:</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testS12-3r/q08.png"" width=""176"" height=""176""></p>";
+;<p>a) La suma de los valores de las caras no visibles es menor de 10</p>;
+;<p>b) La diferencia entre la suma de los valores visibles y la de los no visibles es 2</p>;
+;<p>c) La suma de los valores no visibles da un resultado impar</p>;
+;<p>d) Si sumamos todos los valores no visibles y los elevamos al cuadrado, el resultado es 100</p>;x
+@;<p>Las caras de un dado suman 21. Las visibles (3 + 2 + 6) suman 11, así que las no visibles suman 10, y 10² = 100.</p><p><strong>Respuesta correcta: d) Si sumamos todos los valores no visibles y los elevamos al cuadrado, el resultado es 100</strong></p>;
+*;<p>El grupo numérico 1234 (0) 4321 puede considerarse simétrico con el 0 en el centro. Indica cuál de los siguientes guarda idéntica relación:</p>;
+;<p>a) 5578998511 (0) 1158989755</p>;
+;<p>b) 5578998511 (0) 1158998755</p>;x
+;<p>c) 5578998522 (0) 2258979855</p>;
+;<p>d) 4478998533 (0) 3318998744</p>;
+@;<p>Basta con ir comparando cada opción: B.</p><p><strong>Respuesta correcta: b) 5578998511 (0) 1158998755</strong></p>;
+*;<p>Indica en cuál de las siguientes opciones aparecen menos consonantes (las repetidas se cuentan tantas veces como aparezcan):</p>;
+;<p>a) El perro de Roque no tiene rabo.</p>;
+;<p>b) Mi abuela ya no quiere a su gata.</p>;x
+;<p>c) Devuélveme los anteojos que te dejé.</p>;
+;<p>d) Lástima que te vayas tan pronto.</p>;
+@;"<p>Consonantes: A) 12; B) 10; C) 15; D) 15: B.</p><p><strong>Respuesta correcta: b) Mi abuela ya no quiere a su gata.</strong></p>";
+*;<p>¿Qué opción es idéntica a 1K.2K.J3.C6.UY?</p>;
+;<p>a) 1H.2K.J3.C6.UY</p>;
+;<p>b) 1K.2K.J3.C6.UY</p>;x
+;<p>c) 1K.2R.J3.C6.UY</p>;
+;<p>d) 1K.2K.J3.6C.UY</p>;
+@;<p>Basta con ir comparando: B.</p><p><strong>Respuesta correcta: b) 1K.2K.J3.C6.UY</strong></p>;
+*;<p>Señale en cuál de las siguientes opciones aparece más veces repetida la letra «a»:</p>;
+;<p>a) Cada vez que voy a clase de Tropa aprendo algo nuevo.</p>;
+;<p>b) Soledad tiene cuatro amigas, pero yo solo tengo una.</p>;
+;<p>c) No quiero que vuelvas a ver ni a Yolanda, ni a Sara.</p>;
+;<p>d) En Termoquímica me han pedido calcular la variación de entropía del sistema.</p>;x
+@;"<p>Número de «a»: A) 7; B) 5; C) 8; D) 9: D.</p><p><strong>Respuesta correcta: d) En Termoquímica me han pedido calcular la variación de entropía del sistema.</strong></p>";
+*;"<p>Indica cuántas de las figuras de abajo son iguales al modelo de arriba:</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testS12-3r/q13.png"" width=""608"" height=""240""></p>";
+;<p>a) Ninguna</p>;
+;<p>b) Solo una</p>;x
+;<p>c) Dos</p>;
+;<p>d) Tres</p>;
+@;<p>Solo la cuarta de las cinco figuras es idéntica al modelo: solo una.</p><p><strong>Respuesta correcta: b) Solo una</strong></p>;
+*;"<p>Indica cuántos números están contenidos solo en el triángulo:</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testS12-3r/q14.png"" width=""295"" height=""218""></p>";
+;<p>a) Cuatro</p>;x
+;<p>b) Cinco</p>;
+;<p>c) Siete</p>;
+;<p>d) Nueve</p>;
+@;<p>Contando solo las cifras de la zona exclusiva del triángulo (sin los símbolos) quedan 4, 4, 1 y 8: cuatro.</p><p><strong>Respuesta correcta: a) Cuatro</strong></p>;
+*;"<p>Se presentan cuatro bloques de números que se han intentado transcribir en las opciones A–D (de arriba abajo en el recuadro). Indique en cuál de ellas se ha cometido un error.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testS12-3r/q15.png"" width=""528"" height=""185""></p>";
+;<p>a) A</p>;
+;<p>b) B</p>;x
+;<p>c) C</p>;
+;<p>d) D</p>;
+@;<p>En la opción B el cuarto grupo pone 8848 en lugar de 8843: B.</p><p><strong>Respuesta correcta: b) B</strong></p>;

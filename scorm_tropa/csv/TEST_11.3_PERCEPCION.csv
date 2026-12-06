@@ -1,0 +1,90 @@
+*;"<p>Indica en qué opción aparece repetida la secuencia siguiente:</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testS11-3r/q01.png"" width=""311"" height=""44""></p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testS11-3r/q01_2.png"" width=""341"" height=""208""></p>";
+;<p>a)</p>;
+;<p>b)</p>;x
+;<p>c)</p>;
+;<p>d)</p>;
+@;<p>Basta con ir comparando con el modelo: B.</p><p><strong>Respuesta correcta: b)</strong></p>;
+*;"<p>Después de observar la figura dada, señala la opción correcta:</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testS11-3r/q02.png"" width=""320"" height=""167""></p>";
+;<p>a) El segmento más largo es B</p>;
+;<p>b) Los segmentos A, B, C y D son iguales</p>;
+;<p>c) Los segmentos C y D son iguales</p>;x
+;<p>d) El segmento más largo es el C</p>;
+@;<p>A y B son iguales entre sí, y C y D también, aunque a ojo C y D parezcan mayores: C.</p><p><strong>Respuesta correcta: c) Los segmentos C y D son iguales</strong></p>;
+*;"<p>Indica cuántos errores se han cometido en el segundo texto al transcribir el primero:</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testS11-3r/q03.png"" width=""752"" height=""109""></p>";
+;<p>a) 8</p>;x
+;<p>b) 10</p>;
+;<p>c) 12</p>;
+;<p>d) 14</p>;
+@;<p>Elena (1), Vittari (1), Viale (1), 36 (2) y 624 (3): 8 errores.</p><p><strong>Respuesta correcta: a) 8</strong></p>;
+*;"<p>¿En qué grupo alfanumérico el número 8 está precedido de la letra N?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testS11-3r/q04.png"" width=""300"" height=""112""></p>";
+;<p>a)</p>;x
+;<p>b)</p>;
+;<p>c)</p>;
+;<p>d)</p>;
+@;<p>Buscamos la combinación «N8»: solo está en la A (…SUN8DP).</p><p><strong>Respuesta correcta: a)</strong></p>;
+*;<p>Indica cuántas vocales hay en la palabra «ANTICONFORMISTA».</p>;
+;<p>a) 7</p>;
+;<p>b) 8</p>;
+;<p>c) 6</p>;x
+;<p>d) 9</p>;
+@;<p>A, I, O, O, I, A: 6 vocales.</p><p><strong>Respuesta correcta: c) 6</strong></p>;
+*;"<p>Indica qué opción es idéntica a la serie propuesta, pero escrita en sentido contrario:</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testS11-3r/q06.png"" width=""647"" height=""184""></p>";
+;<p>a)</p>;
+;<p>b)</p>;x
+;<p>c)</p>;
+;<p>d)</p>;
+@;<p>Basta con ir comparando con el modelo leído de derecha a izquierda: B.</p><p><strong>Respuesta correcta: b)</strong></p>;
+*;"<p>Indica cuántas figuras son idénticas a la figura marcada con el número 1.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testS11-3r/q07.png"" width=""283"" height=""230""></p>";
+;<p>a) Dos</p>;
+;<p>b) Tres</p>;
+;<p>c) Cuatro</p>;x
+;<p>d) Cinco</p>;
+@;<p>Todas son iguales al modelo (aunque giradas) excepto la 6: cuatro.</p><p><strong>Respuesta correcta: c) Cuatro</strong></p>;
+*;"<p>Señala cuántas veces está presente el grupo 238 en el siguiente cuadro:</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testS11-3r/q08.png"" width=""746"" height=""80""></p>";
+;<p>a) 8</p>;
+;<p>b) 6</p>;x
+;<p>c) 4</p>;
+;<p>d) 10</p>;
+@;<p>Hay tres en la primera fila y otras tres en la segunda: 6.</p><p><strong>Respuesta correcta: b) 6</strong></p>;
+*;"<p>Indica cuánto suman los números que pertenecen a la elipse, pero no al rectángulo.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testS11-3r/q09.png"" width=""352"" height=""285""></p>";
+;<p>a) 4</p>;
+;<p>b) 5</p>;
+;<p>c) 17</p>;
+;<p>d) 19</p>;x
+@;<p>Cumplen la condición cinco números: los cuatro de la izquierda (1, 5, 8 y 4) y otro abajo (1). Suman 19.</p><p><strong>Respuesta correcta: d) 19</strong></p>;
+*;"<p>Indica qué copias son distintas del original:</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testS11-3r/q10.png"" width=""704"" height=""273""></p>";
+;<p>a) 1, 2 y 3</p>;
+;<p>b) 2, 4 y 5</p>;
+;<p>c) 1, 4 y 5</p>;
+;<p>d) 1, 2 y 4</p>;x
+@;"<p>Tienen fallos las copias 1, 2 y 4; la 3 y la 5 reproducen exactamente el original: D.</p><p><strong>Respuesta correcta: d) 1, 2 y 4</strong></p>";
+*;"<p>Sin tener en cuenta las puntas de flecha en C-D ni los finales de punta en E-F…</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testS11-3r/q11.png"" width=""320"" height=""148""></p>";
+;<p>a) El segmento más largo es A-B</p>;
+;<p>b) El segmento más largo es C-D</p>;
+;<p>c) El segmento más largo es E-F</p>;
+;<p>d) Los tres segmentos son idénticos</p>;x
+@;<p>Basta con imaginar líneas verticales desde los extremos de A-B: los tres son idénticos.</p><p><strong>Respuesta correcta: d) Los tres segmentos son idénticos</strong></p>;
+*;"<p>Disponemos del grupo alfanumérico de abajo. Supón que de ahí quitáramos las letras que aparecen en la palabra «DEBITO» y el grupo de números «64271». ¿Qué letras y números nos quedarían en el grupo dado?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testS11-3r/q12.png"" width=""480"" height=""54""></p>";
+;<p>a) 3589ACFGHLMNPQRSUVZ</p>;x
+;<p>b) 3589ACFGILMNPQRSUVZ</p>;
+;<p>c) 3589ACFGHLMNOQRSUVZ</p>;
+;<p>d) 3579ACFGHLMNPQRSUVZ</p>;
+@;<p>Quitando las letras de DEBITO y los números 6, 4, 2, 7 y 1 queda 3589ACFGHLMNPQRSUVZ.</p><p><strong>Respuesta correcta: a) 3589ACFGHLMNPQRSUVZ</strong></p>;
+*;"<p>A continuación se le presenta un texto extraído de un libro escrito en italiano. Una vez leído, podemos afirmar que en él hay:</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testS11-3r/q13.png"" width=""752"" height=""89""></p>";
+;<p>a) 10 letras «u»</p>;
+;<p>b) 16 letras «s»</p>;
+;<p>c) 20 letras «r»</p>;
+;<p>d) 27 letras «i»</p>;x
+@;<p>Hay 27 «i» minúsculas (12 en la primera línea, 12 en la segunda y 3 en la tercera), sin contar las dos «I» mayúsculas: D.</p><p><strong>Respuesta correcta: d) 27 letras «i»</strong></p>;
+*;"<p>¿Qué número mínimo de cerillas debemos eliminar para poder formar un trapecio?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testS11-3r/q14.png"" width=""315"" height=""158""></p>";
+;<p>a) 2</p>;x
+;<p>b) 3</p>;
+;<p>c) 4</p>;
+;<p>d) Es imposible formar un trapecio con la figura dada</p>;
+@;<p>Quitando las dos cerillas de en medio queda un trapecio: 2.</p><p><strong>Respuesta correcta: a) 2</strong></p>;
+*;<p>Considerando que el signo «+» se identifica como «−», el signo «−» como «+», el signo «×» como «:» y el signo «:» como «×», ¿en cuál de las siguientes opciones está propuesta la secuencia 14 : 8 × 12 + 3 = teniendo en cuenta las normas dadas?</p>;
+;<p>a) 14 : 8 : 12 − 3 =</p>;
+;<p>b) 14 × 8 × 12 + 3 =</p>;
+;<p>c) 14 × 8 : 12 − 3 =</p>;x
+;<p>d) 14 : 8 × 12 − 3 =</p>;
+@;<p>Aplicando las equivalencias al revés: «:» se escribe «×», «×» se escribe «:» y «+» se escribe «−»: 14 × 8 : 12 − 3 =.</p><p><strong>Respuesta correcta: c) 14 × 8 : 12 − 3 =</strong></p>;

@@ -1,0 +1,90 @@
+*;<p>Un autobús tiene cuatro veces más plazas de pie que plazas de asiento. ¿Cuál es el número de plazas de pie si el autobús tiene un total de 55 plazas?</p>;
+;<p>a) 44</p>;x
+;<p>b) 33</p>;
+;<p>c) 48</p>;
+;<p>d) 11</p>;
+@;<p>Si hay 4 de pie por cada sentado, son grupos de 5: 55 / 5 = 11 sentados y 11 × 4 = 44 de pie.</p><p><strong>Respuesta correcta: a) 44</strong></p>;
+*;<p>Una madre tiene 40 años y su hijo 10. ¿Cuántos años han de transcurrir para que la edad de la madre sea el triple de la edad del hijo?</p>;
+;<p>a) 3 años</p>;
+;<p>b) 7 años</p>;
+;<p>c) 5 años</p>;x
+;<p>d) No es posible que se dé esa situación</p>;
+@;<p>Dentro de 5 años: madre 45 e hijo 15, y 45 = 3 × 15: 5 años.</p><p><strong>Respuesta correcta: c) 5 años</strong></p>;
+*;"<p>Encuentra cuántos triángulos tienen una superficie inferior a 7,5 u²:</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testS11-2r/q03.png"" width=""480"" height=""172""></p>";
+;<p>a) Tres de ellos</p>;
+;<p>b) Dos</p>;
+;<p>c) Solo uno</p>;x
+;<p>d) Ninguno</p>;
+@;"<p>Área = base × altura / 2: 4 × 4 / 2 = 8; 6 × 2 / 2 = 6; 3 × 5 / 2 = 7,5; 4 × 4 / 2 = 8. Solo uno es inferior a 7,5: solo uno.</p><p><strong>Respuesta correcta: c) Solo uno</strong></p>";
+*;<p>Si un libro que nos costó 5,40 € lo vendemos un 15 % más caro, ¿por cuánto lo venderemos?</p>;
+;<p>a) 6 euros</p>;
+;<p>b) 7,12 euros</p>;
+;<p>c) 6,21 euros</p>;x
+;<p>d) 5,55 euros</p>;
+@;<p>El 10 % de 5,40 es 0,54 y el 5 %, 0,27: 5,40 + 0,81 = 6,21 €.</p><p><strong>Respuesta correcta: c) 6,21 euros</strong></p>;
+*;"<p>¿En cuántos de estos trapecios regulares el área es mayor de 15 u²?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testS11-2r/q05.png"" width=""368"" height=""288""></p>";
+;<p>a) En tres</p>;
+;<p>b) En dos</p>;
+;<p>c) En uno</p>;x
+;<p>d) En ninguno</p>;
+@;"<p>Área = (B + b) / 2 × h: (8 + 2) / 2 × 3 = 15; (3 + 1) / 2 × 5 = 10; (6 + 2) / 2 × 4 = 16; (8 + 4) / 2 × 1 = 6. Solo uno supera 15: en uno.</p><p><strong>Respuesta correcta: c) En uno</strong></p>";
+*;"<p>Andrés tiene 100 manzanas; da la quinta parte a María y de las que le quedan da la cuarta parte a su tío. ¿Cuántas le quedan?</p>";
+;<p>a) 40</p>;
+;<p>b) 50</p>;
+;<p>c) 60</p>;x
+;<p>d) 70</p>;
+@;"<p>Da la quinta parte (20) y le quedan 80; de ellas da la cuarta parte (20) y le quedan 60.</p><p><strong>Respuesta correcta: c) 60</strong></p>";
+*;<p>Tenemos un número X al que le sumamos 5 unidades y al hacerlo obtenemos un resultado que es igual al triple de X disminuido en 3 unidades. ¿Cuánto vale X?</p>;
+;<p>a) 6</p>;
+;<p>b) 5</p>;
+;<p>c) 4</p>;x
+;<p>d) Ningún número cumple esa condición</p>;
+@;<p>X + 5 = 3X − 3 → 2X = 8 → X = 4 (4 + 5 = 9 y 3 × 4 − 3 = 9).</p><p><strong>Respuesta correcta: c) 4</strong></p>;
+*;<p>Divide 30 por 1/2 y suma 10. ¿Cuál es el resultado que se obtiene?</p>;
+;<p>a) 25</p>;
+;<p>b) 70</p>;x
+;<p>c) 60</p>;
+;<p>d) 15</p>;
+@;"<p>Dividir entre 1/2 es multiplicar por 2: 30 × 2 = 60; 60 + 10 = 70.</p><p><strong>Respuesta correcta: b) 70</strong></p>";
+*;"<p>Le preguntamos al Sr. Pérez cuántos animales tiene en su casa. Nos respondió: «Todos son canarios, menos tres; todos son peces, menos tres; todos son tortugas, menos tres, y todos son perros, menos tres». ¿Cuántos animales tiene el Sr. Pérez?</p>";
+;<p>a) 4</p>;x
+;<p>b) 6</p>;
+;<p>c) 9</p>;
+;<p>d) 12</p>;
+@;"<p>Con 4 animales: un canario, un pez, una tortuga y un perro; en cada caso «todos menos tres»: 4.</p><p><strong>Respuesta correcta: a) 4</strong></p>";
+*;"<p>Señale el gráfico de mayor longitud, sabiendo que todos ellos están formados por tramos de circunferencia de idéntico radio:</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testS11-2r/q10.png"" width=""480"" height=""185""></p>";
+;<p>a) Gráfico a)</p>;
+;<p>b) Gráfico b)</p>;x
+;<p>c) Gráfico c)</p>;
+;<p>d) Gráfico d)</p>;
+@;<p>En a), c) y d) hay el equivalente a una circunferencia completa, mientras que en b) hay una y media: b).</p><p><strong>Respuesta correcta: b) Gráfico b)</strong></p>;
+*;"<p>¿En qué figura el área sombreada corresponde a 7/9 del total de la cuadrícula dibujada?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testS11-2r/q11.png"" width=""480"" height=""116""></p>";
+;<p>a) Figura a)</p>;
+;<p>b) Figura b)</p>;
+;<p>c) Figura c)</p>;
+;<p>d) Figura d)</p>;x
+@;<p>Basta contar los cuadros negros respecto al total de 9: solo en la d) hay 7 de 9.</p><p><strong>Respuesta correcta: d) Figura d)</strong></p>;
+*;<p>En cinco días gasté en caramelos 45, 40, 60, 75 y 30 céntimos. ¿Cuánto gasté de media?</p>;
+;<p>a) 50</p>;x
+;<p>b) 40</p>;
+;<p>c) Un valor superior a 50</p>;
+;<p>d) Un valor inferior a 40</p>;
+@;<p>45 + 40 + 60 + 75 + 30 = 250 / 5 = 50.</p><p><strong>Respuesta correcta: a) 50</strong></p>;
+*;<p>El lado de un polígono regular mide 7 m y su perímetro 35 m, por lo que se trata de un:</p>;
+;<p>a) Triángulo</p>;
+;<p>b) Cuadrado</p>;
+;<p>c) Hexágono</p>;
+;<p>d) Pentágono</p>;x
+@;<p>35 / 7 = 5 lados: pentágono.</p><p><strong>Respuesta correcta: d) Pentágono</strong></p>;
+*;<p>¿Cuánto es el 10 % del 20 % del 25 % de 100?</p>;
+;<p>a) 0,5</p>;x
+;<p>b) 3</p>;
+;<p>c) 1,5</p>;
+;<p>d) Un resultado distinto de los anteriores</p>;
+@;"<p>El 25 % de 100 es 25; el 20 % de 25 es 5, y el 10 % de 5 es 0,5.</p><p><strong>Respuesta correcta: a) 0,5</strong></p>";
+*;<p>Una fotocopiadora hace 30 copias por minuto, pero se desecha 1 de cada 10 por defectuosa. Para evitar un recalentamiento excesivo, debe parar dos minutos después de cada media hora de trabajo. ¿Cuántas copias correctas hace durante los 10 primeros minutos?</p>;
+;<p>a) 270</p>;x
+;<p>b) 275</p>;
+;<p>c) 280</p>;
+;<p>d) 285</p>;
+@;"<p>En 10 minutos hace 300 copias; desecha 1 de cada 10 (30): 300 − 30 = 270.</p><p><strong>Respuesta correcta: a) 270</strong></p>";

@@ -1,0 +1,90 @@
+*;<p>Indica cuántas vocales y consonantes tiene la palabra ORNITORRINCO (las que están repetidas se cuentan una sola vez):</p>;
+;<p>a) 4 consonantes y 2 vocales</p>;x
+;<p>b) 5 consonantes y 3 vocales</p>;
+;<p>c) 6 consonantes y 3 vocales</p>;
+;<p>d) 5 consonantes y 2 vocales</p>;
+@;"<p>Consonantes: R, N, T, C (4); vocales: O, I (2): A.</p><p><strong>Respuesta correcta: a) 4 consonantes y 2 vocales</strong></p>";
+*;"<p>Indica cuántos puntos de los que aparecen a la derecha son comunes al cuadrado y al rectángulo, pero no lo son ni al triángulo ni al círculo.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testS10-6r/q02.png"" width=""368"" height=""289""></p>";
+;<p>a) 7</p>;
+;<p>b) 8</p>;
+;<p>c) 9</p>;x
+;<p>d) No hay ninguno que cumpla esa condición</p>;
+@;<p>Los puntos que cumplen la condición son los comunes al cuadrado y al rectángulo de arriba a la derecha: 9.</p><p><strong>Respuesta correcta: c) 9</strong></p>;
+*;"<p>Indica qué copias son distintas del original:</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testS10-6r/q03.png"" width=""672"" height=""249""></p>";
+;<p>a) 1, 2, 5</p>;
+;<p>b) 2, 3, 5</p>;
+;<p>c) 3, 4, 5</p>;
+;<p>d) 2, 3, 4</p>;x
+@;"<p>Las copias 2, 3 y 4 tienen alguna letra cambiada; la 1 y la 5 son idénticas al original: D.</p><p><strong>Respuesta correcta: d) 2, 3, 4</strong></p>";
+*;<p>Basándote en la relación, calcula el valor de la interrogante: VZPRA : PVRAZ = ZIFHR : ?</p>;
+;<p>a) FRZIH</p>;
+;<p>b) FZHRI</p>;x
+;<p>c) FZRHI</p>;
+;<p>d) FRZHI</p>;
+@;<p>La V pasa a 2.º lugar, la Z al 5.º, la P al 1.º, la R al 3.º y la A al 4.º. Aplicado a ZIFHR: F, Z, H, R, I = FZHRI.</p><p><strong>Respuesta correcta: b) FZHRI</strong></p>;
+*;<p>Señala cuál reproduce exactamente la siguiente secuencia: RMRMMRMRMMRRM</p>;
+;<p>a) RMRMMRMRMRRRM</p>;
+;<p>b) RMRMMNRMRMMRM</p>;
+;<p>c) RMRMMRMRRMRMM</p>;
+;<p>d) RMRMMRMRMMRRM</p>;x
+@;<p>Comparando carácter a carácter: D.</p><p><strong>Respuesta correcta: d) RMRMMRMRMMRRM</strong></p>;
+*;"<p>Indica cuál de las opciones dadas contiene un error respecto al texto de muestra:</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testS10-6r/q06.png"" width=""672"" height=""159""></p>";
+;<p>a)</p>;
+;<p>b)</p>;
+;<p>c)</p>;x
+;<p>d)</p>;
+@;<p>En la C se ha cambiado 9865 por 9866: C.</p><p><strong>Respuesta correcta: c)</strong></p>;
+*;<p>Indica en qué palabra aparecen más vocales (las repetidas cuentan tantas veces como aparezcan):</p>;
+;<p>a) Guadalajara</p>;x
+;<p>b) Ornitorrinco</p>;
+;<p>c) Harapiento</p>;
+;<p>d) Murciélago</p>;
+@;"<p>Guadalajara tiene 6 vocales; ornitorrinco, harapiento y murciélago, 5: A.</p><p><strong>Respuesta correcta: a) Guadalajara</strong></p>";
+*;"<p>¿Cuántos puntos son comunes al hexágono y a la elipse, pero no lo son ni al trapecio ni al cuadrado?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testS10-6r/q08.png"" width=""416"" height=""267""></p>";
+;<p>a) 8</p>;
+;<p>b) 5</p>;
+;<p>c) 2</p>;
+;<p>d) No hay ninguno que cumpla esa condición</p>;x
+@;<p>No hay ningún punto que esté a la vez en el hexágono y la elipse y fuera del trapecio y del cuadrado: D.</p><p><strong>Respuesta correcta: d) No hay ninguno que cumpla esa condición</strong></p>;
+*;"<p>Indica cuántos errores se han cometido en el segundo texto al transcribir el primero:</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testS10-6r/q09.png"" width=""704"" height=""73""></p>";
+;<p>a) 10</p>;x
+;<p>b) 11</p>;
+;<p>c) 12</p>;
+;<p>d) 13</p>;
+@;<p>Tartoviello (2), Daniele (1), Dibernardi (1), 6307 (4) y 54 (2): 10 errores.</p><p><strong>Respuesta correcta: a) 10</strong></p>;
+*;<p>¿En qué opción aparece una secuencia idéntica a la dada, pero escrita en sentido contrario? 916DC8A3997FE</p>;
+;<p>a) FE7993A8CD619</p>;
+;<p>b) EF7993A8DC619</p>;
+;<p>c) EF7993A8CD619</p>;x
+;<p>d) EF7939A8CD619</p>;
+@;<p>Leída de derecha a izquierda, la serie es EF7993A8CD619: la C.</p><p><strong>Respuesta correcta: c) EF7993A8CD619</strong></p>;
+*;"<p>Indica en qué opción aparece la secuencia:</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testS10-6r/q11.png"" width=""346"" height=""54""></p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testS10-6r/q11_2.png"" width=""394"" height=""243""></p>";
+;<p>a)</p>;x
+;<p>b)</p>;
+;<p>c)</p>;
+;<p>d)</p>;
+@;<p>Basta con ir comparando el modelo con las opciones: A.</p><p><strong>Respuesta correcta: a)</strong></p>;
+*;"<p>Indica qué fracción del siguiente dibujo es cuadrada:</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testS10-6r/q12.png"" width=""208"" height=""207""></p>";
+;<p>a) 2/3</p>;x
+;<p>b) 1/3</p>;
+;<p>c) 1/2</p>;
+;<p>d) 3/5</p>;
+@;"<p>Los dos triángulos negros juntos forman un rectángulo igual a otro de los tres en que puede dividirse el dibujo; la parte cuadriculada ocupa dos de esos tres rectángulos: 2/3.</p><p><strong>Respuesta correcta: a) 2/3</strong></p>";
+*;<p>Indica en qué opción aparece la secuencia: WVVWVWWWV</p>;
+;<p>a) WVVWVWVVV</p>;
+;<p>b) WVVWVWWWV</p>;x
+;<p>c) WVVWVWVW</p>;
+;<p>d) WVWVVWWV</p>;
+@;<p>Basta con ir comparando: B.</p><p><strong>Respuesta correcta: b) WVVWVWWWV</strong></p>;
+*;"<p>Indica cuántos errores se han cometido en el segundo texto al transcribir el primero:</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testS10-6r/q14.png"" width=""685"" height=""70""></p>";
+;<p>a) 4</p>;
+;<p>b) 7</p>;
+;<p>c) 10</p>;
+;<p>d) 13</p>;x
+@;<p>Sweden (1), la coma tras Sweden (1), Cambridge (3), Street (1), la coma tras Street (1) y 124256987 (6): 13 errores.</p><p><strong>Respuesta correcta: d) 13</strong></p>;
+*;"<p>¿Qué cantidad de superficie está pintada de negro?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testS10-6r/q15.png"" width=""288"" height=""217""></p>";
+;<p>a) 1/2</p>;x
+;<p>b) 1/3</p>;
+;<p>c) 3/4</p>;
+;<p>d) 2/3</p>;
+@;"<p>Los dos triángulos negros de arriba encajan en los huecos de abajo; así queda un tercio negro, un tercio blanco y una franja central con tantos triángulos negros como blancos: 1/2.</p><p><strong>Respuesta correcta: a) 1/2</strong></p>";

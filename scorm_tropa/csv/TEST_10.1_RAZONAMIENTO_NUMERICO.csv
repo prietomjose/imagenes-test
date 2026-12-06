@@ -1,0 +1,90 @@
+*;<p>Realiza la siguiente operación: (1/8 × 18) ÷ 0,125 =</p>;
+;<p>a) 18</p>;x
+;<p>b) 9</p>;
+;<p>c) 36</p>;
+;<p>d) 4,5</p>;
+@;<p>1/8 es lo mismo que 0,125, así que se simplifican: (0,125 × 18) ÷ 0,125 = 18.</p><p><strong>Respuesta correcta: a) 18</strong></p>;
+*;<p>Si a un valor desconocido le descuento un 12 % y al resultado obtenido vuelvo a hacerle un descuento, en este caso del 25 %, ¿cuánto me quedará?</p>;
+;<p>a) El 66 % del valor inicial</p>;x
+;<p>b) Un valor superior al 37 %, pero inferior al 54 %</p>;
+;<p>c) Exactamente el 54 %</p>;
+;<p>d) No puede hacerse el ejercicio sin saber de qué cantidad disponemos inicialmente</p>;
+@;"<p>Partiendo de 100: −12 % → 88; −25 % (la cuarta parte) → 88 − 22 = 66: el 66 %.</p><p><strong>Respuesta correcta: a) El 66 % del valor inicial</strong></p>";
+*;<p>Resuelve la siguiente operación: 2/5 + 1/5 + 7/5 =</p>;
+;<p>a) 14/125</p>;
+;<p>b) 10/15</p>;
+;<p>c) 2</p>;x
+;<p>d) No da ninguno de los resultados anteriores</p>;
+@;<p>Con el mismo denominador se suman los numeradores: 10/5 = 2.</p><p><strong>Respuesta correcta: c) 2</strong></p>;
+*;"<p>Indique qué figura tiene el menor valor de X, sabiendo que su perímetro es de 17 u.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testS10-1r/q04.png"" width=""528"" height=""115""></p>";
+;<p>a) La figura a)</p>;
+;<p>b) La figura b)</p>;x
+;<p>c) La figura c)</p>;
+;<p>d) Todas las X son iguales</p>;
+@;"<p>La mitad del perímetro (8,5) es la suma de los dos lados distintos: a) 3 + X = 8,5 → X = 5,5; b) 6 + X = 8,5 → X = 2,5; c) X + X = 8,5 → X = 4,25.</p><p><strong>Respuesta correcta: b) La figura b)</strong></p>";
+*;<p>El 11 % de un determinado valor X es 7,26. Calcula cuál será el valor de X:</p>;
+;<p>a) 55</p>;
+;<p>b) 66</p>;x
+;<p>c) 77</p>;
+;<p>d) 88</p>;
+@;<p>El 11 % es el 10 % más el 1 %: de 66, 6,6 + 0,66 = 7,26 → 66.</p><p><strong>Respuesta correcta: b) 66</strong></p>;
+*;<p>Realiza la siguiente operación: (2,57 ÷ 10) × 100 =</p>;
+;<p>a) 0,257</p>;
+;<p>b) 25,7</p>;x
+;<p>c) 257</p>;
+;<p>d) 2570</p>;
+@;<p>Dividir entre 10 y multiplicar por 100 equivale a multiplicar por 10: 2,57 × 10 = 25,7.</p><p><strong>Respuesta correcta: b) 25,7</strong></p>;
+*;"<p>El perímetro del siguiente paralelogramo es de 22 u. ¿Cuál será el valor de los lados X e Y?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testS10-1r/q07.png"" width=""137"" height=""76""></p>";
+;<p>a) X = 5, Y = 7</p>;
+;<p>b) X = 4, Y = 7</p>;x
+;<p>c) X = 5, Y = 8</p>;
+;<p>d) X = 4, Y = 8</p>;
+@;<p>La mitad del perímetro es 11, así que X + Y = 11: X = 4, Y = 7.</p><p><strong>Respuesta correcta: b) X = 4, Y = 7</strong></p>;
+*;<p>Para hacer 5/7 partes de un muro hacen falta 350 ladrillos. ¿Cuántos faltan para terminarlo?</p>;
+;<p>a) 250</p>;
+;<p>b) 490</p>;
+;<p>c) 140</p>;x
+;<p>d) 85</p>;
+@;"<p>Si 5 partes son 350 ladrillos, cada parte son 70; faltan 2 partes: 140.</p><p><strong>Respuesta correcta: c) 140</strong></p>";
+*;"<p>Calcula el valor que sustituye a la interrogante:</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testS10-1r/q09.png"" width=""336"" height=""171""></p>";
+;<p>a) 7</p>;
+;<p>b) 9</p>;x
+;<p>c) 11</p>;
+;<p>d) 13</p>;
+@;<p>Se halla primero el valor central de la segunda fila (3) y después la columna central: 6 × 3 ÷ 2 = 9.</p><p><strong>Respuesta correcta: b) 9</strong></p>;
+*;<p>Las primeras cien fotocopias de un examen cuestan X céntimos de euro cada una, mientras que las copias siguientes tienen un valor de X/4 céntimos de euro cada una. ¿Cuánto le costará a una persona hacer 300 copias del examen?</p>;
+;<p>a) 125·X</p>;
+;<p>b) 150·X</p>;x
+;<p>c) 175·X</p>;
+;<p>d) 200·X</p>;
+@;<p>Las 100 primeras cuestan 100·X y las 200 restantes, 200 · X/4 = 50·X. Total: 150·X.</p><p><strong>Respuesta correcta: b) 150·X</strong></p>;
+*;<p>Doce personas quedan para salir: algunas quieren cenar, otras irse de copas y otras desean hacer las dos cosas. Si 9 quieren cenar y 7 ir de copas, ¿cuántas quieren hacer las dos cosas?</p>;
+;<p>a) 2</p>;
+;<p>b) 3</p>;
+;<p>c) 4</p>;x
+;<p>d) No puede saberse</p>;
+@;<p>9 + 7 = 16, que supera a las 12 personas: 16 − 12 = 4 quieren hacer las dos cosas.</p><p><strong>Respuesta correcta: c) 4</strong></p>;
+*;"<p>Si la superficie de los tres triángulos siguientes es de 40 m², ¿cuál tiene la menor altura?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testS10-1r/q12.png"" width=""528"" height=""132""></p>";
+;<p>a) El triángulo a)</p>;x
+;<p>b) El triángulo b)</p>;
+;<p>c) El triángulo c)</p>;
+;<p>d) Todas las alturas son iguales</p>;
+@;<p>Con la misma área, el que tiene más base tiene menos altura: el de base 10, a).</p><p><strong>Respuesta correcta: a) El triángulo a)</strong></p>;
+*;"<p>Si el área del cuadrado gris es 2 cm², ¿cuánto vale el área del cuadrado más grande?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testS10-1r/q13.png"" width=""208"" height=""208""></p>";
+;<p>a) 12</p>;
+;<p>b) 14</p>;
+;<p>c) 16</p>;x
+;<p>d) 18</p>;
+@;"<p>El cuadrado grande se divide en 4 triángulos; en uno de ellos caben dos cuadrados grises (área 4). 4 × 4 = 16.</p><p><strong>Respuesta correcta: c) 16</strong></p>";
+*;<p>Si 5 soldados, trabajando al mismo ritmo, tardan 1 hora en cavar una zanja, ¿cuánto se tardaría en cavarla si trabajaran 12 soldados?</p>;
+;<p>a) 20 minutos</p>;
+;<p>b) 25 minutos</p>;x
+;<p>c) 30 minutos</p>;
+;<p>d) 35 minutos</p>;
+@;<p>Proporción inversa: 5 × 60 / 12 = 25 minutos.</p><p><strong>Respuesta correcta: b) 25 minutos</strong></p>;
+*;<p>De los aspirantes a Tropa, el 10 % solicita la Legión, el 17 % la Brigada Paracaidista, un 23 % la Guardia Real y el resto destinos diversos. Si en una academia hay 30 alumnos que solicitan destinos diversos, ¿cuántos pedirán la Legión según la proporción dada?</p>;
+;<p>a) 3</p>;
+;<p>b) 4</p>;
+;<p>c) 5</p>;
+;<p>d) 6</p>;x
+@;<p>Los destinos diversos son el 50 % (100 − 10 − 17 − 23). Si 30 son el 50 %, en total hay 60 y el 10 % son 6.</p><p><strong>Respuesta correcta: d) 6</strong></p>;
