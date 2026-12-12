@@ -1,0 +1,90 @@
+*;<p>El 15 % de cierta cantidad es 54. Calcula esa cantidad.</p>;
+;<p>a) 300</p>;
+;<p>b) 320</p>;
+;<p>c) 340</p>;
+;<p>d) 360</p>;x
+@;<p>El 10 % de la cantidad más el 5 % (la mitad del 10 %) es 54. Probando con 360: 36 + 18 = 54 → <strong>360</strong>.</p><p><strong>Respuesta correcta: d) 360</strong></p>;
+*;<p>¿Cuánto es la cuarta parte del doble de 80?</p>;
+;<p>a) 40</p>;x
+;<p>b) 60</p>;
+;<p>c) 20</p>;
+;<p>d) 80</p>;
+@;<p>La cuarta parte del doble es la mitad: 80 : 2 = <strong>40</strong>.</p><p><strong>Respuesta correcta: a) 40</strong></p>;
+*;<p>Un artículo cuesta 17 € y te hacen un descuento del 3 %. ¿Cuánto te cuesta?</p>;
+;<p>a) 15,53 €</p>;
+;<p>b) 16,49 €</p>;x
+;<p>c) 14,21 €</p>;
+;<p>d) 13,12 €</p>;
+@;<p>El 1 % de 17 es 0,17 y el 3 %, 0,51 €: 17 − 0,51 = <strong>16,49 €</strong>.</p><p><strong>Respuesta correcta: b) 16,49 €</strong></p>;
+*;<p>En una clase de 30 alumnos, 8 practican la natación y 22 juegan al fútbol. Halla el porcentaje de alumnos que practica fútbol.</p>;
+;<p>a) Algo más del 70 %</p>;x
+;<p>b) Menos del 55 %</p>;
+;<p>c) El 63 %</p>;
+;<p>d) El 57 %</p>;
+@;<p>22 de 30: 22 × 100 : 30 = 73,3 % → <strong>algo más del 70 %</strong>.</p><p><strong>Respuesta correcta: a) Algo más del 70 %</strong></p>;
+*;<p>En un depósito de agua hay 4,5 dl. Si se consumen a diario 2/4 partes del mismo, ¿cuántos litros quedan al cabo de dos días?</p>;
+;<p>a) Queda vacío</p>;x
+;<p>b) 0,1 dl</p>;
+;<p>c) 0,3 dl</p>;
+;<p>d) 1,1 dl</p>;
+@;<p>Cada día se consume la mitad (2/4 = 1/2): en dos días se gasta 2 × 1/2 = todo. <strong>Queda vacío</strong>.</p><p><strong>Respuesta correcta: a) Queda vacío</strong></p>;
+*;<p>¿Qué número resultaría de elevar a la cuarta 2 y hacer su raíz cuadrada?</p>;
+;<p>a) 2</p>;
+;<p>b) 3</p>;
+;<p>c) 4</p>;x
+;<p>d) 6</p>;
+@;<p>2⁴ = 16 y √16 = <strong>4</strong>.</p><p><strong>Respuesta correcta: c) 4</strong></p>;
+*;<p>Si voy en bicicleta a 25 km/h, ¿cuántos kilómetros recorreré desde las 9:30 hasta las 13:30?</p>;
+;<p>a) 100</p>;x
+;<p>b) 110</p>;
+;<p>c) 120</p>;
+;<p>d) Ninguna de las anteriores</p>;
+@;<p>De 9:30 a 13:30 hay 4 horas: 4 × 25 = <strong>100 km</strong>.</p><p><strong>Respuesta correcta: a) 100</strong></p>;
+*;<p>El perímetro de un rectángulo cuya superficie es 24 cm² y uno de sus lados mide 3 cm, vale:</p>;
+;<p>a) 22 cm</p>;x
+;<p>b) 24 cm</p>;
+;<p>c) 18 cm</p>;
+;<p>d) 20 cm</p>;
+@;<p>El otro lado mide 24 : 3 = 8 cm. Perímetro: 2 × 3 + 2 × 8 = <strong>22 cm</strong>.</p><p><strong>Respuesta correcta: a) 22 cm</strong></p>;
+*;<p>Resuelve esta operación: <strong>4.012 × 0,25 =</strong></p>;
+;<p>a) 1.003</p>;x
+;<p>b) 1.012</p>;
+;<p>c) 2.003</p>;
+;<p>d) 12,012</p>;
+@;<p>Multiplicar por 0,25 es dividir entre 4: 4.012 : 4 = <strong>1.003</strong>.</p><p><strong>Respuesta correcta: a) 1.003</strong></p>;
+*;<p>¿Cuál es el resultado de dividir 1,21 entre 1.000?</p>;
+;<p>a) 0,121</p>;
+;<p>b) 0,0121</p>;
+;<p>c) 0,00121</p>;x
+;<p>d) 0,000121</p>;
+@;<p>Dividir entre 1.000 es correr la coma tres lugares a la izquierda: <strong>0,00121</strong>.</p><p><strong>Respuesta correcta: c) 0,00121</strong></p>;
+*;"<p>Indica el rombo cuya diagonal Z es mayor. El área de todos es idéntica, de valor A = 12 u.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testP23-2/q11.png"" width=""673"" height=""219""></p>";
+;<p>a) a)</p>;x
+;<p>b) b)</p>;
+;<p>c) c)</p>;
+;<p>d) En todas es igual</p>;
+@;"<p>Área del rombo = D × d : 2. Con área 12: en (a) 12 = Z × 2 : 2 → Z = 12; en (b) Z = 6; en (c) Z = 4. La mayor es la <strong>a)</strong>.</p><p><strong>Respuesta correcta: a) a)</strong></p>";
+*;<p>Un comerciante rebaja en un 20 % el precio X de un cierto producto y, posteriormente, incrementa el nuevo precio en un 20 %. Si R representa el montante de la rebaja y A el del aumento, entonces:</p>;
+;"<p>a) R &lt; A</p>";
+;"<p>b) R &gt; A</p>";x
+;<p>c) R = A</p>;
+;<p>d) R = 2A</p>;
+@;"<p>Con X = 100 €: la rebaja es R = 20 € y el precio queda en 80 €; el aumento es el 20 % de 80, A = 16 €. <strong>R &gt; A</strong>.</p><p><strong>Respuesta correcta: b) R &gt; A</strong></p>";
+*;"<p>Averigua el valor de X y, una vez obtenido, indica cuánto sumarían los cuatro valores que hay en los recuadros pequeños:</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testP23-2/q13.png"" width=""735"" height=""242""></p>";
+;<p>a) 68</p>;x
+;<p>b) 66</p>;
+;<p>c) 64</p>;
+;<p>d) 62</p>;
+@;"<p>El valor central es la suma de los vértices superiores por la suma de los inferiores: (5 + 1) × (2 + 1) = 18; (4 + 2) × (1 + 1) = 12; (0 + 4) × (3 + 2) = 20; X = (1 + 1) × (7 + 2) = 18. Suma: 18 + 12 + 20 + 18 = <strong>68</strong>.</p><p><strong>Respuesta correcta: a) 68</strong></p>";
+*;"<p>Contando tanto las líneas continuas como las discontinuas, señala el perímetro de la figura:</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testP23-2/q14.png"" width=""459"" height=""262""></p>";
+;<p>a) 22 km</p>;x
+;<p>b) 24 km</p>;
+;<p>c) 26 km</p>;
+;<p>d) Un valor distinto de los anteriores</p>;
+@;<p>La línea de puntos mide 1 km (diferencia entre 6 km abajo y 5 km arriba). Perímetro: 5 + 4 + 1 + 1 + 6 + 5 = <strong>22 km</strong>.</p><p><strong>Respuesta correcta: a) 22 km</strong></p>;
+*;"<p>El área del círculo O mostrado en la figura es 16π. Calcula cuál es el perímetro del cuadrado ABCD.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testP23-2/q15.png"" width=""260"" height=""263""></p>";
+;<p>a) 8</p>;
+;<p>b) 16</p>;
+;<p>c) 24</p>;
+;<p>d) 32</p>;x
+@;<p>πr² = 16π → r = 4. El lado del cuadrado es el diámetro, 8, y su perímetro, 4 × 8 = <strong>32</strong>.</p><p><strong>Respuesta correcta: d) 32</strong></p>;

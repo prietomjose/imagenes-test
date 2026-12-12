@@ -1,0 +1,90 @@
+*;"<p>¿Desde qué posición será más costoso izar el cubo con agua del pozo de la figura?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testP23-5/q01.png"" width=""177"" height=""331""></p>";
+;<p>a) A</p>;
+;<p>b) B</p>;
+;<p>c) C</p>;
+;<p>d) D</p>;x
+@;<p>La fuerza para sujetar el cubo es la misma en todas las posiciones, pero el trabajo es mayor cuanto más alto hay que izarlo: desde el fondo, la <strong>D</strong>.</p><p><strong>Respuesta correcta: d) D</strong></p>;
+*;"<p>Indique la opción en que el sentido de giro de los engranajes está representado correctamente y, además, el piñón «X» gira más lento que «Y».</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testP23-5/q02.png"" width=""688"" height=""196""></p>";
+;<p>a)</p>;x
+;<p>b)</p>;
+;<p>c)</p>;
+;<p>d)</p>;
+@;<p>Los piñones tangentes giran en sentidos opuestos (en los cónicos, ambos «tragan» o ambos «sueltan» dientes por el punto de contacto). En (A) X gira más lento que Y por ser de mayor diámetro: <strong>A</strong>.</p><p><strong>Respuesta correcta: a)</strong></p>;
+*;"<p>El hombre de la imagen adjunta quiere empujar un mueble para llevarlo desde la posición inicial indicada hasta la final. ¿En qué punto le será más costoso moverlo? Si en todos igual, marque D.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testP23-5/q03.png"" width=""519"" height=""177""></p>";
+;<p>a)</p>;x
+;<p>b)</p>;
+;<p>c)</p>;
+;<p>d)</p>;
+@;<p>Cuesta más iniciar el movimiento (rozamiento estático) que mantenerlo (rozamiento dinámico, menor): el punto más costoso es el de partida, la <strong>A</strong>.</p><p><strong>Respuesta correcta: a)</strong></p>;
+*;"<p>¿En qué dirección debe remar el barquero para cruzar recorriendo el trayecto más corto posible? Si es indiferente, marque D.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testP23-5/q04.png"" width=""452"" height=""198""></p>";
+;<p>a)</p>;x
+;<p>b)</p>;
+;<p>c)</p>;
+;<p>d)</p>;
+@;<p>El trayecto más corto es la perpendicular entre las orillas. Para seguirla hay que apuntar el bote algo hacia la izquierda (<strong>A</strong>) y compensar la deriva de la corriente. (Para cruzar en el menor tiempo, la proa iría perpendicular, B).</p><p><strong>Respuesta correcta: a)</strong></p>;
+*;"<p>¿Qué mecanismo será más ventajoso a la hora de levantar una carga pesada? Si todos igual, marque D.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testP23-5/q05.png"" width=""577"" height=""158""></p>";
+;<p>a)</p>;
+;<p>b)</p>;x
+;<p>c)</p>;
+;<p>d)</p>;
+@;<p>Es una prensa hidráulica: la presión se transmite igual en todo el líquido, así que el émbolo más pequeño permite levantar la carga con menos fuerza: <strong>B</strong>.</p><p><strong>Respuesta correcta: b)</strong></p>;
+*;"<p>Indique la única opción de las que se proponen cuyo sentido de giro, teniendo en cuenta el giro de ambos piñones, está representado correctamente.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testP23-5/q06.png"" width=""619"" height=""184""></p>";
+;<p>a)</p>;
+;<p>b)</p>;x
+;<p>c)</p>;
+;<p>d)</p>;
+@;<p>Los piñones tangentes exteriores giran en sentidos opuestos y un engranaje interior gira en el mismo sentido que el exterior. Solo es correcta la <strong>B</strong>.</p><p><strong>Respuesta correcta: b)</strong></p>;
+*;"<p>¿Desde qué polea será menos costoso levantar el peso que pende del otro lado? Si todas igual, marque D.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testP23-5/q07.png"" width=""525"" height=""247""></p>";
+;<p>a)</p>;
+;<p>b)</p>;
+;<p>c)</p>;
+;<p>d)</p>;x
+@;<p>Las poleas simples (fijas) no reducen el esfuerzo: en los tres casos la tensión del hilo es la misma: <strong>todas igual</strong>.</p><p><strong>Respuesta correcta: d)</strong></p>;
+*;"<p>Teniendo en cuenta que de los tres sistemas de muelles se cuelga el mismo peso, ¿cuál se estirará más? Si todos igual, marque D.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testP23-5/q08.png"" width=""405"" height=""209""></p>";
+;<p>a)</p>;
+;<p>b)</p>;x
+;<p>c)</p>;
+;<p>d)</p>;
+@;<p>Ley de Hooke: si A se estira x, B (dos muelles en serie) se estira 2x y C (dos en paralelo) x/2. Se estira más la <strong>B</strong>.</p><p><strong>Respuesta correcta: b)</strong></p>;
+*;"<p>¿Cuál debe ser el ángulo de tiro del arquero, medido respecto a la horizontal, para que logre un alcance máximo en función de las condiciones de viento existentes?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testP23-5/q09.png"" width=""239"" height=""256""></p>";
+;<p>a) = 45° si no hay viento</p>;x
+;"<p>b) &gt; 45° si hay viento de frente</p>";
+;"<p>c) &lt; 45° si hay viento a favor</p>";
+;<p>d) Son todas correctas</p>;
+@;"<p>Sin viento, el alcance máximo se logra con 45°; con viento a favor conviene un ángulo mayor y con viento de frente, menor. De las opciones, la única correcta es la <strong>A</strong>.</p><p><strong>Respuesta correcta: a) = 45° si no hay viento</strong></p>";
+*;"<p>¿Qué embarcación, de las tres que aparecen en las opciones propuestas, lleva su tripulación colocada de manera correcta? Si es indiferente una u otra, marque D.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testP23-5/q10.png"" width=""585"" height=""128""></p>";
+;<p>a)</p>;
+;<p>b)</p>;
+;<p>c)</p>;x
+;<p>d)</p>;
+@;<p>En la <strong>C</strong> la masa está mejor repartida: el centro de gravedad queda centrado y la barca navega horizontal, con menos resistencia del agua.</p><p><strong>Respuesta correcta: c)</strong></p>;
+*;"<p>La figura muestra la posición exacta de un pez bajo el agua. Visto desde encima de la superficie, ¿a qué profundidad apreciaremos su imagen? Si en ninguna de ellas, marque D.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testP23-5/q11.png"" width=""246"" height=""293""></p>";
+;<p>a) A</p>;x
+;<p>b) B</p>;
+;<p>c) C</p>;
+;<p>d) D</p>;
+@;<p>La superficie del agua actúa como un dioptrio: la profundidad aparente es menor que la real, así que el pez se ve más arriba, en la <strong>A</strong>.</p><p><strong>Respuesta correcta: a) A</strong></p>;
+*;"<p>Una persona corre con cierta velocidad mientras llueve verticalmente. La mejor manera de colocar el paraguas para mojarse lo menos posible es:</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testP23-5/q12.png"" width=""627"" height=""128""></p>";
+;<p>a)</p>;x
+;<p>b)</p>;
+;<p>c)</p>;
+;<p>d)</p>;
+@;<p>Al correr, la lluvia parece venir de frente (viento aparente): hay que inclinar el paraguas hacia delante, en el sentido de la marcha: <strong>A</strong>.</p><p><strong>Respuesta correcta: a)</strong></p>;
+*;"<p>¿Qué muro de presa es más resistente para retener el agua del embalse? Si no hay diferencia aparente, marque D.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testP23-5/q13.png"" width=""619"" height=""140""></p>";
+;<p>a)</p>;
+;<p>b)</p>;
+;<p>c)</p>;x
+;<p>d)</p>;
+@;<p>La presión del agua aumenta con la profundidad, así que la presa debe ser más gruesa en la base que arriba: <strong>C</strong>.</p><p><strong>Respuesta correcta: c)</strong></p>;
+*;"<p>En el mecanismo de la figura, cuyo movimiento está activado por el peso que pende del hilo, ¿cuántos engranajes giran en sentido horario (mirado desde arriba y desde la derecha) y cuántos en antihorario?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testP23-5/q14.png"" width=""241"" height=""188""></p>";
+;<p>a) 2 y 3, respectivamente</p>;
+;<p>b) 1 y 4, respectivamente</p>;
+;<p>c) 3 y 2, respectivamente</p>;
+;<p>d) 4 y 1, respectivamente</p>;x
+@;<p>Siguiendo el giro de cada disco a partir del peso que baja, <strong>4 giran en sentido</strong> <strong>horario y 1 en antihorario</strong>.</p><p><strong>Respuesta correcta: d) 4 y 1, respectivamente</strong></p>;
+*;"<p>¿Con qué bici subiría una rampa pronunciada con mayor comodidad? Si es indiferente, marque D.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testP23-5/q15.png"" width=""564"" height=""133""></p>";
+;<p>a)</p>;
+;<p>b)</p>;
+;<p>c)</p>;x
+;<p>d)</p>;
+@;<p>Se sube con más comodidad con la bici que tiene el plato de los pedales más pequeño que el piñón de la rueda trasera: más vueltas de pedal pero menos esfuerzo. Es la <strong>C</strong>.</p><p><strong>Respuesta correcta: c)</strong></p>;

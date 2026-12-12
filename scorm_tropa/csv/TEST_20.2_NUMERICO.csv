@@ -1,0 +1,90 @@
+*;"<p>Un corredor hace los 100 m en 10,2 s; otro, en 10,4 s; otro, en 10,6 s, y un cuarto, en 10,8 s. Halla la media de estos tiempos.</p>";
+;<p>a) 10 s</p>;
+;<p>b) 10,12 s</p>;
+;<p>c) 10,25 s</p>;
+;<p>d) 10,5 s</p>;x
+@;<p>Se suman los cuatro tiempos (42 s) y se dividen entre 4: <strong>10,5 s</strong>.</p><p><strong>Respuesta correcta: d) 10,5 s</strong></p>;
+*;<p>El X por ciento de 1.200 es 264. Halla el valor de X.</p>;
+;<p>a) 15</p>;
+;<p>b) 22</p>;x
+;<p>c) 28</p>;
+;<p>d) 34</p>;
+@;"<p>El 10 % de 1.200 es 120 y el 20 %, 240; 264 = 240 + 24, es decir, el 20 % más el 2 %: <strong>22 %</strong>.</p><p><strong>Respuesta correcta: b) 22</strong></p>";
+*;<p>Realiza la operación: <strong>(0,18 × 76) : 0,09 = ?</strong></p>;
+;<p>a) 112</p>;
+;<p>b) 134</p>;
+;<p>c) 152</p>;x
+;<p>d) 168</p>;
+@;<p>Primero 0,18 : 0,09 = 2 y luego 2 × 76 = <strong>152</strong>.</p><p><strong>Respuesta correcta: c) 152</strong></p>;
+*;<p>Resuelve: <strong>1 − (0,3)² =</strong></p>;
+;<p>a) 0,1</p>;
+;<p>b) 0,91</p>;x
+;<p>c) 0,49</p>;
+;<p>d) 0,59</p>;
+@;"<p>0,3² = 0,09; 1 − 0,09 = <strong>0,91</strong>.</p><p><strong>Respuesta correcta: b) 0,91</strong></p>";
+*;<p>Sabiendo que 50 = X % de 1.500, calcula el valor de X.</p>;
+;<p>a) 15 %</p>;
+;<p>b) 3,33 %</p>;x
+;<p>c) 6 %</p>;
+;<p>d) 1,3 %</p>;
+@;"<p>El 10 % de 1.500 es 150; 50 es la tercera parte de 150, así que X es la tercera parte del 10 %: <strong>3,33 %</strong>.</p><p><strong>Respuesta correcta: b) 3,33 %</strong></p>";
+*;<p>Calcula el 75 % de 320.</p>;
+;<p>a) 250</p>;
+;<p>b) 240</p>;x
+;<p>c) 230</p>;
+;<p>d) 220</p>;
+@;<p>El 75 % es la mitad más la mitad de la mitad: 160 + 80 = <strong>240</strong>.</p><p><strong>Respuesta correcta: b) 240</strong></p>;
+*;<p>Si 1 dólar son 25 soles y 50 soles son 10 pesos, ¿cuántos dólares son 100 pesos?</p>;
+;<p>a) 20</p>;x
+;<p>b) 14</p>;
+;<p>c) 18</p>;
+;<p>d) Un valor distinto de los anteriores</p>;
+@;<p>100 pesos son 500 soles, y 500 soles son 500 : 25 = <strong>20 dólares</strong>.</p><p><strong>Respuesta correcta: a) 20</strong></p>;
+*;<p>En un hotel, 200 soldados tienen comida para 40 días. Si se cuadruplica el número de soldados, ¿para cuántos días tendrán?</p>;
+;<p>a) 12 días</p>;
+;<p>b) 14 días</p>;
+;<p>c) 10 días</p>;x
+;<p>d) 20 días</p>;
+@;<p>Regla de tres inversa: con cuatro veces más soldados, la comida dura cuatro veces menos: 40 : 4 = <strong>10 días</strong>.</p><p><strong>Respuesta correcta: c) 10 días</strong></p>;
+*;<p>En una granja, entre gallinas y cerdos se cuentan 100 patas y 35 cabezas. ¿Cuántos cerdos hay en la granja?</p>;
+;<p>a) 15</p>;x
+;<p>b) 20</p>;
+;<p>c) 25</p>;
+;<p>d) 30</p>;
+@;<p>Probando con la (a): 15 cerdos y 20 gallinas (35 cabezas) → 15 × 4 + 20 × 2 = 60 + 40 = 100 patas: <strong>15</strong>.</p><p><strong>Respuesta correcta: a) 15</strong></p>;
+*;<p>¿Qué comisión cobra una empresa de divisas si me entregaba 147 € por 100 $ que yo entregué? (Nota: el cambio de seguridad era de un dólar = 1,5 €).</p>;
+;<p>a) 0,5 %</p>;
+;<p>b) 2 %</p>;x
+;<p>c) 3,5 %</p>;
+;<p>d) 5 %</p>;
+@;"<p>Por 100 $ me deberían dar 150 €; me dan 147, me quitan 3 €. El 1 % de 150 es 1,5, así que 3 € son el <strong>2 %</strong>.</p><p><strong>Respuesta correcta: b) 2 %</strong></p>";
+*;<p>Si 5 m equivalen a 16,4 pies y 13 m son 42,65 pies, ¿cuántos pies son 8 m?</p>;
+;<p>a) 26,25</p>;x
+;<p>b) 28,13</p>;
+;<p>c) 20,44</p>;
+;<p>d) 18,51</p>;
+@;<p>8 m es la diferencia entre 13 m y 5 m: 42,65 − 16,4 = <strong>26,25 pies</strong>.</p><p><strong>Respuesta correcta: a) 26,25</strong></p>;
+*;<p>Si un trozo de tela de 64 centímetros se reduce a 48 al lavarlo, ¿cuántos centímetros deberá tener un pantalón para que, después de lavado, se quede en 1,20 metros?</p>;
+;<p>a) 160</p>;x
+;<p>b) 170</p>;
+;<p>c) 164</p>;
+;<p>d) 158</p>;
+@;<p>De 64 a 48 se pierde la cuarta parte. A 160 cm le quitamos la cuarta parte (40) y quedan 120 cm: <strong>160</strong>.</p><p><strong>Respuesta correcta: a) 160</strong></p>;
+*;"<p>Señala qué parte de la figura está sombreada:</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testP20-2/q13.png"" width=""253"" height=""253""></p>";
+;<p>a) 1/2</p>;
+;<p>b) 3/4</p>;
+;<p>c) 5/8</p>;x
+;<p>d) 6/7</p>;
+@;<p>Hay 5 trapecios sombreados de 8 y lo mismo ocurre con los triángulos (5 de 8): está sombreado <strong>5/8</strong>.</p><p><strong>Respuesta correcta: c) 5/8</strong></p>;
+*;"<p>En la figura se muestra un rombo. Si AB mide 6 cm y CD mide 8 cm, entonces el perímetro del rombo es:</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testP20-2/q14.png"" width=""366"" height=""260""></p>";
+;<p>a) 16</p>;
+;<p>b) 7,5</p>;
+;<p>c) 20</p>;x
+;<p>d) 11</p>;
+@;<p>Las diagonales se cortan por la mitad y en ángulo recto: catetos 3 y 4, así que cada lado mide 5 cm (triángulo 3-4-5). Perímetro: 4 × 5 = <strong>20 cm</strong>.</p><p><strong>Respuesta correcta: c) 20</strong></p>;
+*;"<p>Un estacionamiento, visto desde arriba, tiene la forma de una cruz formada por rectángulos, como se muestra en la figura. ¿Cuál es su área?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testP20-2/q15.png"" width=""344"" height=""325""></p>";
+;<p>a) 64</p>;x
+;<p>b) 34</p>;
+;<p>c) 46</p>;
+;<p>d) 58</p>;
+@;<p>Brazo horizontal: 10 × 4 = 40 m². Arriba y abajo quedan dos rectángulos de 3 × 4 = 12 m²: 40 + 12 + 12 = <strong>64 m²</strong>.</p><p><strong>Respuesta correcta: a) 64</strong></p>;

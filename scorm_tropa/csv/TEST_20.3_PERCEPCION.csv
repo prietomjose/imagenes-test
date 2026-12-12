@@ -1,0 +1,90 @@
+*;"<p>Señala qué figura sobra:</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testP20-3/q01.png"" width=""777"" height=""246""></p>";
+;<p>a)</p>;
+;<p>b)</p>;
+;<p>c)</p>;x
+;<p>d)</p>;
+@;<p>En la C están cambiados de lugar el rectángulo de la tercera fila y el rombo de la segunda: es la que sobra.</p><p><strong>Respuesta correcta: c)</strong></p>;
+*;<p>En el siguiente grupo de números, ¿cuántos números 7 existen? <strong>16581349214907840305963709482345702384570293845111702931456111734562142734</strong> <strong>57</strong></p>;
+;<p>a) 7</p>;
+;<p>b) 8</p>;x
+;<p>c) 9</p>;
+;<p>d) 10</p>;
+@;<p>Basta con ir contando: hay <strong>8</strong> sietes.</p><p><strong>Respuesta correcta: b) 8</strong></p>;
+*;<p>Señala la palabra que tiene <u>más letras</u> coincidentes con el <u>mes del año</u> cuyo nombre tiene menos letras:</p>;
+;<p>a) BRISA</p>;
+;<p>b) ENEBRO</p>;
+;<p>c) YOYÓ</p>;x
+;<p>d) COZ</p>;
+@;"<p>El mes con menos letras es MAYO. En BRISA, ENEBRO y COZ coincide solo una letra; en <strong>YOYÓ</strong>, las cuatro.</p><p><strong>Respuesta correcta: c) YOYÓ</strong></p>";
+*;<p>Señala la opción que contiene más números primos:</p>;
+;<p>a) 2, 3, 4, 6, 7, 10</p>;
+;<p>b) 1, 2, 3, 5, 7, 11</p>;x
+;<p>c) 5, 7, 8, 12, 17, 20</p>;
+;<p>d) 7, 11, 13, 18, 22, 28</p>;
+@;"<p>Un número es primo si solo es divisible por sí mismo y por la unidad. En (a) no lo son el 4, el 6 y el 10; en (c), el 8, el 12 y el 20; en (d), el 18, el 22 y el 28. En (b) lo son todos menos el 1: <strong>B</strong>.</p><p><strong>Respuesta correcta: b) 1, 2, 3, 5, 7, 11</strong></p>";
+*;"<p>Señala qué figura es igual al modelo:</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testP20-3/q05.png"" width=""777"" height=""184""></p>";
+;<p>a)</p>;
+;<p>b)</p>;
+;<p>c)</p>;
+;<p>d)</p>;x
+@;<p>Hay que girar el modelo 180°: <strong>D</strong>.</p><p><strong>Respuesta correcta: d)</strong></p>;
+*;<p>¿Qué opción tiene <u>más letras</u> coincidentes con el <u>día de la semana</u> cuyo nombre tiene menos letras?</p>;
+;<p>a) CARTA</p>;
+;<p>b) LUNA</p>;x
+;<p>c) HUEVO</p>;
+;<p>d) CIEN</p>;
+@;"<p>El día con menos letras es LUNES: en CARTA no coincide ninguna; en <strong>LUNA</strong>, 3 (L, U, N); en HUEVO y CIEN, 2.</p><p><strong>Respuesta correcta: b) LUNA</strong></p>";
+*;"<p>Señala qué figura es igual al modelo:</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testP20-3/q07.png"" width=""741"" height=""169""></p>";
+;<p>a)</p>;
+;<p>b)</p>;
+;<p>c)</p>;
+;<p>d)</p>;x
+@;<p>Hay que girar el modelo 180°: <strong>D</strong>.</p><p><strong>Respuesta correcta: d)</strong></p>;
+*;<p>¿Qué opción tiene más letras colocadas de forma consecutiva en el orden alfabético?</p>;
+;<p>a) ZXWAB</p>;
+;<p>b) PKLMN</p>;x
+;<p>c) MJKCA</p>;
+;<p>d) TUVÑM</p>;
+@;"<p>(a) 2: AB; (b) 4: <strong>KLMN</strong>; (c) 2: JK; (d) 3: TUV.</p><p><strong>Respuesta correcta: b) PKLMN</strong></p>";
+*;<p>Señala la opción que contiene <u>más letras</u> coincidentes con la palabra «CAMINO» (tenga en cuenta que las letras repetidas se cuentan una sola vez).</p>;
+;<p>a) CANA</p>;
+;<p>b) MACACO</p>;
+;<p>c) MICO</p>;
+;<p>d) MECANO</p>;x
+@;"<p>(a) 3: CAN; (b) 4: MACO; (c) 4: MICO; (d) 5: <strong>MCANO</strong> (MECANO).</p><p><strong>Respuesta correcta: d) MECANO</strong></p>";
+*;<p>¿Qué opción tiene <u>más vocales</u>? (Las repetidas se cuentan una sola vez).</p>;
+;<p>a) CALCOMANÍA</p>;
+;<p>b) BISUTERÍA</p>;x
+;<p>c) CARCAMALES</p>;
+;<p>d) EMBARAZADA</p>;
+@;"<p>(a) 3: AOI; (b) 4: <strong>IUEA</strong> (BISUTERÍA); (c) 2: AE; (d) 2: EA.</p><p><strong>Respuesta correcta: b) BISUTERÍA</strong></p>";
+*;<p>¿Qué opción tiene <u>menos consonantes</u>? (Las repetidas se cuentan una sola vez).</p>;
+;<p>a) BOMBÓN</p>;
+;<p>b) BICOCA</p>;x
+;<p>c) BUCEAR</p>;
+;<p>d) MOMENTO</p>;
+@;"<p>(a) 3: BMN; (b) 2: <strong>BC</strong> (BICOCA); (c) 3: BCR; (d) 3: MNT.</p><p><strong>Respuesta correcta: b) BICOCA</strong></p>";
+*;"<p>A un cuadrado de 2 cm de lado se le trazan las diagonales. En el centro del cuadrado se traza un círculo de radio 1 cm. En el lado superior del cuadrado se apoya un semicírculo cuyo diámetro es igual al lado del cuadrado. ¿Cuál es el dibujo descrito?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testP20-3/q12.png"" width=""741"" height=""196""></p>";
+;<p>a)</p>;
+;<p>b)</p>;
+;<p>c)</p>;x
+;<p>d)</p>;
+@;<p>Las diagonales van de vértice a vértice opuesto, así que solo valen la C y la D. Además, el círculo tiene radio 1 cm, es decir, 2 cm de diámetro, como el lado del cuadrado: <strong>C</strong>.</p><p><strong>Respuesta correcta: c)</strong></p>;
+*;"<p>Indica cuántas diferencias hay entre las dos imágenes siguientes:</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testP20-3/q13.png"" width=""741"" height=""260""></p>";
+;<p>a) Menos de 3</p>;
+;<p>b) Entre 3 y 5, ambos inclusive</p>;
+;<p>c) Entre 6 y 8, ambos inclusive</p>;x
+;<p>d) Más de 8</p>;
+@;<p>Hay 6 diferencias: la mano, la parte inferior de la capa, las líneas del pelo, el botón superior de la camisa, las pecas y el botón del puño de la chaqueta: <strong>entre 6 y 8</strong>.</p><p><strong>Respuesta correcta: c) Entre 6 y 8, ambos inclusive</strong></p>;
+*;"<p>Sin tener en cuenta los ojos de los gatos, señala cuántas diferencias hay entre las imágenes:</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testP20-3/q14.png"" width=""496"" height=""371""></p>";
+;<p>a) No hay ninguna</p>;
+;<p>b) Solo una</p>;
+;<p>c) Dos</p>;
+;<p>d) Más de dos</p>;x
+@;<p>Hay al menos tres: la ceja izquierda y las dos patas: <strong>más de dos</strong>.</p><p><strong>Respuesta correcta: d) Más de dos</strong></p>;
+*;"<p>¿Cuántas diferencias hay entre las dos imágenes?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testP20-3/q15.png"" width=""815"" height=""254""></p>";
+;<p>a) No hay ninguna</p>;x
+;<p>b) Solo una</p>;
+;<p>c) Dos</p>;
+;<p>d) Más de dos</p>;
+@;<p><strong>No hay</strong> diferencias entre las dos imágenes.</p><p><strong>Respuesta correcta: a) No hay ninguna</strong></p>;

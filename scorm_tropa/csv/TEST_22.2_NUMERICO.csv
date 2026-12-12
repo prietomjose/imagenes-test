@@ -1,0 +1,90 @@
+*;<p>Calcula el valor de X: <strong>0,2 = X % de 8</strong></p>;
+;<p>a) 7,5</p>;
+;<p>b) 1,25</p>;
+;<p>c) 2,5</p>;x
+;<p>d) 5</p>;
+@;<p>X = 0,2 × 100 : 8 = <strong>2,5 %</strong>. Comprobación: el 2,5 % de 8 es 8 × 0,025 = 0,2.</p><p><strong>Respuesta correcta: c) 2,5</strong></p>;
+*;<p>¿Quién recorre más distancia: un coche que va a 60 km/h durante 40 minutos u otro que va a 40 km/h durante 60 minutos?</p>;
+;<p>a) El primero</p>;
+;<p>b) El segundo</p>;
+;<p>c) Los dos igual</p>;x
+;<p>d) No puede saberse</p>;
+@;<p>El primero: 60 km/h × 2/3 h = 40 km. El segundo: 40 km/h × 1 h = 40 km. Recorren <strong>lo</strong> <strong>mismo</strong>.</p><p><strong>Respuesta correcta: c) Los dos igual</strong></p>;
+*;<p>En una residencia viven 150 estudiantes y, de ellos, el 50 % son chicos. De ese 50 %, el 20 % tiene 19 años o más. ¿Qué porcentaje habrá en total de chicos menores de 19 años?</p>;
+;<p>a) 10 %</p>;
+;<p>b) 20 %</p>;
+;<p>c) 30 %</p>;
+;<p>d) 40 %</p>;x
+@;"<p>Son chicos el 50 %; de ellos, el 80 % tiene menos de 19 años: 0,5 × 0,8 = 0,4 → <strong>40 %</strong>.</p><p><strong>Respuesta correcta: d) 40 %</strong></p>";
+*;<p>Si 1 € equivale a 1,5 dólares y un dólar equivale a 10 pesos, ¿cuántos pesos me entregarán en una oficina de cambio si entrego 100 €, pero me cobran una comisión del 10 %?</p>;
+;<p>a) 1.600</p>;
+;<p>b) 1.500</p>;
+;<p>c) 1.350</p>;x
+;<p>d) 1.260</p>;
+@;<p>Con la comisión entrego en realidad 90 €: 90 × 1,5 = 135 dólares × 10 = <strong>1.350 pesos</strong>.</p><p><strong>Respuesta correcta: c) 1.350</strong></p>;
+*;<p>Si de mi colección de moscas pierdo 2, es decir, el 4 % del total, ¿cuántas moscas tenía?</p>;
+;<p>a) 40</p>;
+;<p>b) 50</p>;x
+;<p>c) 55</p>;
+;<p>d) 60</p>;
+@;<p>Si 2 moscas son el 4 %, el 1 % es 0,5 y el 100 % son <strong>50</strong>.</p><p><strong>Respuesta correcta: b) 50</strong></p>;
+*;<p>¿Cuántos segundos son dos horas y 5 minutos?</p>;
+;<p>a) 7.000</p>;
+;<p>b) 7.500</p>;x
+;<p>c) 6.500</p>;
+;<p>d) 6.000</p>;
+@;<p>2 h 5 min = 125 min × 60 = <strong>7.500 s</strong>.</p><p><strong>Respuesta correcta: b) 7.500</strong></p>;
+*;<p>Si un euro equivale a 200 escudos y un franco equivale a cinco escudos, ¿cuántos francos me darán por un euro?</p>;
+;<p>a) 50</p>;
+;<p>b) 40</p>;x
+;<p>c) 30</p>;
+;<p>d) 20</p>;
+@;<p>1 € = 200 escudos y 1 franco = 5 escudos: 200 : 5 = <strong>40 francos</strong>.</p><p><strong>Respuesta correcta: b) 40</strong></p>;
+*;"<p>¿Cuál es el resultado de sumar 1 día y 20 horas; 3 días y 4 horas; 4 días y 24 horas?</p>";
+;<p>a) 9 días</p>;
+;<p>b) Entre 9 y 10 días</p>;
+;<p>c) 10 días</p>;x
+;<p>d) 11 días</p>;
+@;"<p>Días: 1 + 3 + 4 = 8; horas: 20 + 4 + 24 = 48 h = 2 días. Total: <strong>10 días</strong>.</p><p><strong>Respuesta correcta: c) 10 días</strong></p>";
+*;<p>Antonio lleva en el bolsillo monedas de uno y dos euros. ¿Cuántas monedas de dos euros llevará si tiene 12 monedas y un total de 17 €?</p>;
+;<p>a) 4</p>;
+;<p>b) 5</p>;x
+;<p>c) 6</p>;
+;<p>d) 7</p>;
+@;"<p>Si todas fueran de 1 € tendría 12 €; cada moneda de 2 € añade 1 €: 17 − 12 = <strong>5</strong> monedas de 2 €.</p><p><strong>Respuesta correcta: b) 5</strong></p>";
+*;<p>Un padre tiene ahora el cuádruple de la edad de su hijo, pero dentro de 18 años solo tendrá el doble. ¿Cuántos años tiene hoy el padre?</p>;
+;<p>a) 32</p>;
+;<p>b) 40</p>;
+;<p>c) 36</p>;x
+;<p>d) No es posible que pueda darse este caso</p>;
+@;<p>P = 4h y P + 18 = 2(h + 18) → 4h + 18 = 2h + 36 → h = 9 y P = <strong>36</strong> años (dentro de 18 años: 54 y 27).</p><p><strong>Respuesta correcta: c) 36</strong></p>;
+*;<p>¿Cuántos kilómetros son 2.300 m + 10 Dm + 100.000 mm?</p>;
+;<p>a) 2,5 km</p>;x
+;<p>b) 2,4 km</p>;
+;<p>c) 2,7 km</p>;
+;<p>d) Un valor distinto de los anteriores</p>;
+@;<p>2.300 m + 100 m (10 Dm) + 100 m (100.000 mm) = 2.500 m = <strong>2,5 km</strong>.</p><p><strong>Respuesta correcta: a) 2,5 km</strong></p>;
+*;"<p>Al sumar el perímetro de las cuatro figuras siguientes (polígonos regulares), el valor obtenido es:</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testP22-2/q12.png"" width=""576"" height=""144""></p>";
+;<p>a) 61</p>;x
+;<p>b) 48</p>;
+;<p>c) Mayor de 61</p>;
+;<p>d) Intermedio entre 48 y 61</p>;
+@;"<p>Cuadrado 4 × 4 = 16; pentágono 3 × 5 = 15; hexágono 2,5 × 6 = 15; triángulo 5 × 3 = 15. Total: <strong>61</strong>.</p><p><strong>Respuesta correcta: a) 61</strong></p>";
+*;"<p>Halla el área del trapecio, sabiendo que la base mayor es el doble que el lado conocido, la menor mide 10 mm menos que el lado conocido y su altura es igual a la base menor.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testP22-2/q13.png"" width=""353"" height=""141""></p>";
+;<p>a) 28 cm²</p>;x
+;<p>b) Más de 30 cm²</p>;
+;<p>c) 22 cm²</p>;
+;<p>d) Menos de 20 cm²</p>;
+@;<p>Lado conocido 5 cm: base mayor 10 cm, base menor 5 − 1 = 4 cm y altura 4 cm. Área = (10 + 4) : 2 × 4 = <strong>28 cm²</strong>.</p><p><strong>Respuesta correcta: a) 28 cm²</strong></p>;
+*;"<p>En una biblioteca el 50 % de los libros vienen en inglés y, del resto, la quinta parte viene en un idioma distinto al castellano. ¿Cuál de las figuras siguientes refleja los libros que hay en la biblioteca escritos en castellano?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testP22-2/q14.png"" width=""584"" height=""184""></p>";
+;<p>a)</p>;
+;<p>b)</p>;x
+;<p>c)</p>;
+;<p>d)</p>;
+@;"<p>En inglés el 50 %; del otro 50 %, la quinta parte (10 %) está en otro idioma, así que en castellano está el <strong>40 %</strong> = 2/5 del círculo: la figura <strong>B</strong>.</p><p><strong>Respuesta correcta: b)</strong></p>";
+*;"<p>Halla el área de la figura sombreada sabiendo que ABCD es un cuadrado y que tanto AB como CD son diámetros.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testP22-2/q15.png"" width=""264"" height=""264""></p>";
+;<p>a) 164π</p>;
+;<p>b) 12 − 4π</p>;
+;<p>c) 16 − 4π</p>;x
+;<p>d) 12 + 4π</p>;
+@;<p>Cuadrado de 4 × 4 = 16 m². Las dos semicircunferencias de diámetro 4 (radio 2) forman un círculo: π · 2² = 4π. Área sombreada: <strong>16 − 4π</strong>.</p><p><strong>Respuesta correcta: c) 16 − 4π</strong></p>;

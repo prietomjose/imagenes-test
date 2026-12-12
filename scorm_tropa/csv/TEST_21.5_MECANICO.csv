@@ -1,0 +1,90 @@
+*;"<p>¿Qué camión de los que se muestran circulando por un suelo inclinado volcará más fácilmente?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testP21-5/q01.png"" width=""435"" height=""263""></p>";
+;<p>a) El A</p>;
+;<p>b) El B</p>;x
+;<p>c) El C</p>;
+;<p>d) Todos igual</p>;
+@;<p>Volcará antes el que tenga el centro de gravedad más alto. Si la carga está repartida de forma homogénea, el centro de gravedad está en el centro de cada caja: el más alto es el del camión <strong>B</strong>.</p><p><strong>Respuesta correcta: b) El B</strong></p>;
+*;"<p>¿Qué viga, de las que aparecen en la figura adjunta, podrá soportar mayor peso?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testP21-5/q02.png"" width=""737"" height=""218""></p>";
+;<p>a)</p>;
+;<p>b)</p>;
+;<p>c)</p>;
+;<p>d)</p>;x
+@;<p>Basta con mirar el triángulo que forman la viga, el muro y el cable: el de mayor área es el que soporta más peso, el <strong>D</strong>.</p><p><strong>Respuesta correcta: d)</strong></p>;
+*;"<p>¿Qué esquiador tendrá mayores opciones de finalizar su prueba de slalom sin caerse? Si ambos igual, marque C. Si no puede saberse con seguridad, marque D.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testP21-5/q03.png"" width=""646"" height=""223""></p>";
+;<p>a)</p>;
+;<p>b)</p>;x
+;<p>c)</p>;
+;<p>d)</p>;
+@;<p>Tiene más opciones el que adopta la posición más estable, la de agachado, porque baja su centro de gravedad: <strong>B</strong>.</p><p><strong>Respuesta correcta: b)</strong></p>;
+*;"<p>Si la lámpara representada en la figura se desprende en la posición indicada debido a un terremoto, ¿hacia dónde saldrá despedida? Marque D si no puede saberse.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testP21-5/q04.png"" width=""375"" height=""337""></p>";
+;<p>a)</p>;
+;<p>b)</p>;
+;<p>c)</p>;
+;<p>d)</p>;x
+@;"<p>La lámpara sale con la velocidad que lleve en el instante en que se rompe el cable, y no se dice en qué instante ocurre: si oscila hacia la izquierda sería A; hacia su máxima amplitud, C, y en la elongación máxima caería en vertical. <strong>No puede</strong> <strong>saberse</strong>.</p><p><strong>Respuesta correcta: d)</strong></p>";
+*;"<p>Si la rueda dentada A gira en sentido horario, ¿en qué sentido girará D?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testP21-5/q05.png"" width=""490"" height=""318""></p>";
+;<p>a) En el mismo que B</p>;
+;<p>b) En el mismo que E</p>;
+;<p>c) El sistema no puede funcionar</p>;x
+;<p>d) Ninguna de las respuestas anteriores es correcta</p>;
+@;<p>Dos engranajes tangentes giran siempre en sentidos opuestos. Los engranajes inferiores forman una cadena cerrada con un número impar de ruedas, así que se bloquean: <strong>el sistema no puede funcionar</strong>.</p><p><strong>Respuesta correcta: c) El sistema no puede funcionar</strong></p>;
+*;"<p>Si la rueda pequeña A gira en sentido antihorario, ¿en qué sentido gira la pequeña D?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testP21-5/q06.png"" width=""523"" height=""303""></p>";
+;<p>a) En el mismo que B</p>;
+;<p>b) En sentido horario</p>;x
+;<p>c) El sistema no puede funcionar</p>;
+;<p>d) En sentido antihorario</p>;
+@;"<p>A, dentro de B, gira en su mismo sentido (antihorario); C, tangente a B por fuera, gira al revés (horario), y D, dentro de C, gira como C: en <strong>sentido horario</strong>.</p><p><strong>Respuesta correcta: b) En sentido horario</strong></p>";
+*;"<p>¿Con qué sistema es más fácil alzar el peso P?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testP21-5/q07.png"" width=""711"" height=""280""></p>";
+;<p>a) Con A</p>;
+;<p>b) Con B</p>;
+;<p>c) Con C</p>;x
+;<p>d) Con los tres igual</p>;
+@;<p>Cuantas más poleas móviles, menos esfuerzo: en A cada hilo soporta P/2, en B (polea fija) P y en <strong>C</strong>, con dos poleas móviles, P/4.</p><p><strong>Respuesta correcta: c) Con C</strong></p>;
+*;"<p>¿Cuál de las cajas rectangulares que aparecen en la figura, colgadas del techo con un hilo, estará en equilibrio? Si no puede saberse, marque D.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testP21-5/q08.png"" width=""635"" height=""300""></p>";
+;<p>a)</p>;x
+;<p>b)</p>;
+;<p>c)</p>;
+;<p>d)</p>;
+@;<p>Una caja colgada está en equilibrio cuando su centro de gravedad (el cruce de las diagonales) queda en la vertical del hilo. Solo ocurre en la <strong>A</strong>, donde la diagonal que sale del punto de enganche es vertical.</p><p><strong>Respuesta correcta: a)</strong></p>;
+*;"<p>¿Cuál de los objetos colocados sobre los platos de la balanza es más pesado? Si ambos igual, marque C. Si no puede saberse, marque D.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testP21-5/q09.png"" width=""440"" height=""298""></p>";
+;<p>a)</p>;
+;<p>b)</p>;
+;<p>c)</p>;x
+;<p>d)</p>;
+@;<p>Los brazos de la balanza son iguales y está equilibrada: los dos cuerpos pesan <strong>lo</strong> <strong>mismo</strong> (B es más denso, porque pesa lo mismo con menos volumen).</p><p><strong>Respuesta correcta: c)</strong></p>;
+*;"<p>Indique la mejor opción para que el tornillo se enrosque en la tuerca lo más rápido posible. Marque D si ninguna manera es más ventajosa que el resto.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testP21-5/q10.png"" width=""812"" height=""169""></p>";
+;<p>a)</p>;
+;<p>b)</p>;
+;<p>c)</p>;x
+;<p>d)</p>;
+@;<p>En la <strong>C</strong>, el tornillo gira en sentido horario visto desde su cabeza y la tuerca gira en sentido horario vista desde su lado, de modo que ambos movimientos se suman para enroscar.</p><p><strong>Respuesta correcta: c)</strong></p>;
+*;"<p>Si la niña de la izquierda está en una posición más baja, ¿qué puede hacer el niño de la derecha para que el balancín se venza hacia su lado?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testP21-5/q11.png"" width=""541"" height=""252""></p>";
+;<p>a) Ponerse de pie</p>;
+;<p>b) Echarse hacia delante</p>;
+;<p>c) Moverse hacia atrás</p>;x
+;<p>d) Quedarse estático</p>;
+@;<p>Como su peso no cambia, el niño de la derecha debe <strong>echarse hacia atrás</strong> para aumentar la distancia al eje y, con ello, el par (fuerza × distancia).</p><p><strong>Respuesta correcta: c) Moverse hacia atrás</strong></p>;
+*;"<p>Si los objetos representados no están en movimiento, señale cuál representa la situación real. Si son todas falsas, marque D.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testP21-5/q12.png"" width=""818"" height=""191""></p>";
+;<p>a)</p>;x
+;<p>b)</p>;
+;<p>c)</p>;
+;<p>d)</p>;
+@;<p>En reposo, el centro de gravedad del peso que cuelga debe quedar alineado con el punto de suspensión: el hilo queda vertical, como en la <strong>A</strong>.</p><p><strong>Respuesta correcta: a)</strong></p>;
+*;"<p>Si la rueda A da 30 vueltas, ¿cuántas dará la rueda B? (Tenga en cuenta que la rueda A tiene 15 dientes y la rueda B, 10).</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testP21-5/q13.png"" width=""365"" height=""238""></p>";
+;<p>a) 40</p>;
+;<p>b) 45</p>;x
+;<p>c) 50</p>;
+;<p>d) 55</p>;
+@;<p>Mientras A da 2 vueltas (30 dientes), B da 3 vueltas (30 dientes). Si A da 30 vueltas, B da 30 × 1,5 = <strong>45</strong>.</p><p><strong>Respuesta correcta: b) 45</strong></p>;
+*;"<p>Dados los equilibrios que se presentan en las imágenes adjuntas y sabiendo que la bola oscura pesa 1 kg, ¿cuánto pesan las bolas designadas por «x» e «y»?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testP21-5/q14.png"" width=""430"" height=""397""></p>";
+;"<p>a) x = 2 kg; y = 3 kg</p>";x
+;"<p>b) x = 3 kg; y = 1 kg</p>";
+;"<p>c) x = 3 kg; y = 2 kg</p>";
+;<p>d) No puede saberse</p>;
+@;"<p>De la balanza central: 1 + x = y. De la de abajo: 2x = 1 + y = 2 + x → x = 2 kg; y = 1 + 2 = 3 kg: <strong>x = 2 kg; y = 3 kg</strong>.</p><p><strong>Respuesta correcta: a) x = 2 kg; y = 3 kg</strong></p>";
+*;"<p>Si la rueda dentada A gira en sentido antihorario, ¿en qué sentido gira el engranaje B?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/testP21-5/q15.png"" width=""544"" height=""241""></p>";
+;<p>a) Es imposible que B gire</p>;
+;<p>b) En sentido horario</p>;
+;<p>c) En sentido antihorario</p>;x
+;<p>d) En sentido opuesto al que gira A</p>;
+@;"<p>A en sentido antihorario sube la parte izquierda de la primera palanca y la bola cae a la derecha; la palanca central gira en sentido antihorario, la siguiente al revés (horario), y sus palas empujan la polea superior en sentido antihorario. B, unido por correa abierta, gira igual: <strong>antihorario</strong>.</p><p><strong>Respuesta correcta: c) En sentido antihorario</strong></p>";
