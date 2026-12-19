@@ -37,9 +37,9 @@
 "*";"<p>¿Qué figura sigue a la serie?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-12b/q07.png"" alt=""Pregunta 7""></p>";;"Examen 12-B"
 ;"A";
 ;"B";
-;"C";"x"
-;"D";
-"@";"<p>El círculo de arriba alterna negro y blanco (●, ○, ●, ○ → ●) y el de abajo al revés (○, ●, ○, ● → ○). Además, a partir de la 3.ª casilla aparece una figura negra más que alterna de lado (derecha en la 3.ª, izquierda en la 4.ª), así que en la 5.ª el triángulo negro está a la derecha. Resultado: C.</p>"
+;"C";
+;"D";"x"
+"@";"<p>El círculo de arriba alterna negro y blanco (●, ○, ●, ○ → ●) y el de abajo al revés (○, ●, ○, ● → ○). Las figuras de los lados siguen un ciclo de 4 casillas: 1.ª dos triángulos blancos, 2.ª triángulo y círculo blanco, 3.ª triángulo y círculo negro, 4.ª triángulo negro y triángulo blanco. En la 5.ª casilla el ciclo vuelve a empezar y se repite la 1.ª: triángulo blanco a la izquierda, ● arriba, ○ abajo y triángulo blanco a la derecha. Resultado: D.</p>"
 "*";"<p>Resuelve la siguiente ecuación matemática: 21 + 113 + y = 18 + 2 − y</p>";;"Examen 12-B"
 ;"65";
 ;"−56";
