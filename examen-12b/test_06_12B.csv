@@ -1,0 +1,480 @@
+"*";"<p>Hierba es a Campo como Arena es a …</p>";;"Examen 12-B"
+;"Llanura";
+;"Dehesa";
+;"Desierto";"x"
+;"Estepa";
+"@";"<p>La hierba es lo que cubre el campo; la arena es lo que cubre el DESIERTO.</p>"
+"*";"<p>¿Cuál es la figura resultante de la suma de las siguientes?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-12b/q02.png"" alt=""Pregunta 2""></p>";;"Examen 12-B"
+;"A";"x"
+;"B";
+;"C";
+;"D";
+"@";"<p>Al superponer los dos cuadrados se conservan todos los trazos de ambos en su misma posición. La figura A es la única que los contiene todos sin añadir, quitar ni desplazar ninguna línea; en las demás falta un trazo, sobra alguno o está movido. La primera figura aporta la línea de la esquina inferior izquierda y la segunda la de la esquina superior derecha.</p>"
+"*";"<p>¿Qué figura sigue a la serie?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-12b/q03.png"" alt=""Pregunta 3""></p>";;"Examen 12-B"
+;"A";"x"
+;"B";
+;"C";
+;"D";
+"@";"<p>El triángulo central alterna blanco y negro (blanco, negro, blanco, negro…), así que en la 5.ª casilla es blanco. Las parejas de figuras de los lados cambian de posición siguiendo un ciclo de tres casillas (en las esquinas, arriba, abajo); la 5.ª repite la disposición de la 2.ª: parejas arriba. A la derecha siguen los triángulos que aparecieron en la 4.ª. Resultado: A.</p>"
+"*";"<p>Resuelve el siguiente cálculo numérico: 2z + 24 − 12 = 20</p>";;"Examen 12-B"
+;"8";
+;"2";
+;"6";
+;"4";"x"
+"@";"<p>2z + 12 = 20 → 2z = 8 → z = 4.</p>"
+"*";"<p>¿Cuál de las siguientes palabras no pertenece al conjunto?</p>";;"Examen 12-B"
+;"Autopista";
+;"Carretera";
+;"Autovía";
+;"Arcén";"x"
+"@";"<p>Autopista, carretera y autovía son tipos de vías; el ARCÉN es solo una parte lateral de la vía.</p>"
+"*";"<p>¿Qué figura es diferente al resto?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-12b/q06.png"" alt=""Pregunta 6""></p>";;"Examen 12-B"
+;"A";"x"
+;"B";
+;"C";
+;"D";
+"@";"<p>Las demás figuras son la misma figura en distintas posiciones (solo giradas). La A no se puede obtener girándolas: es su imagen en espejo (los elementos quedan en el lado contrario), por eso es la diferente.</p>"
+"*";"<p>¿Qué figura sigue a la serie?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-12b/q07.png"" alt=""Pregunta 7""></p>";;"Examen 12-B"
+;"A";
+;"B";
+;"C";"x"
+;"D";
+"@";"<p>El círculo de arriba alterna negro y blanco (●, ○, ●, ○ → ●) y el de abajo al revés (○, ●, ○, ● → ○). Además, a partir de la 3.ª casilla aparece una figura negra más que alterna de lado (derecha en la 3.ª, izquierda en la 4.ª), así que en la 5.ª el triángulo negro está a la derecha. Resultado: C.</p>"
+"*";"<p>Resuelve la siguiente ecuación matemática: 21 + 113 + y = 18 + 2 − y</p>";;"Examen 12-B"
+;"65";
+;"−56";
+;"59";
+;"−57";"x"
+"@";"<p>134 + y = 20 − y → 2y = 20 − 134 = −114 → y = −57.</p>"
+"*";"<p>Indique qué palabra significa lo contrario que Limpio:</p>";;"Examen 12-B"
+;"Desordenado";
+;"Desaseado";"x"
+;"Negruzco";
+;"Pegajoso";
+"@";"<p>Lo contrario de LIMPIO es DESASEADO, falto de aseo, sucio.</p>"
+"*";"<p>¿Cuál es la figura que resulta de aplicar la/s orden/es?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-12b/q10.png"" alt=""Pregunta 10""></p>";;"Examen 12-B"
+;"A";"x"
+;"B";
+;"C";
+;"D";
+"@";"<p>La figura inicial está inclinada hacia abajo a la derecha, con el borde oscuro arriba a la izquierda. Al girarla 45º en sentido contrario a las agujas del reloj queda casi horizontal, subiendo hacia la derecha, con el borde oscuro en el extremo izquierdo: figura A.</p>"
+"*";"<p>¿Cuál es la figura que resulta de aplicar la/s orden/es?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-12b/q11.png"" alt=""Pregunta 11""></p>";;"Examen 12-B"
+;"A";
+;"B";"x"
+;"C";
+;"D";
+"@";"<p>«Sustituye toda la figura por un círculo»: los dos rectángulos se reemplazan por un único círculo. «Haga las figuras más grandes»: ese círculo aumenta de tamaño. Resultado: un círculo grande, la B.</p>"
+"*";"<p>El servicio de vigilancia de un parque empresarial dura un total de 8,5 horas. Se han detectado 2 incidentes cada hora. ¿Cuántos incidentes se han detectado a lo largo de todo el servicio?</p>";;"Examen 12-B"
+;"17 incidentes";"x"
+;"22 incidentes";
+;"16 incidentes";
+;"20 incidentes";
+"@";"<p>8,5 horas × 2 incidentes por hora = 17 incidentes.</p>"
+"*";"<p>Indique qué palabra significa lo mismo que Sabio:</p>";;"Examen 12-B"
+;"Ilustre";
+;"Culto";"x"
+;"Aplicado";
+;"Eminente";
+"@";"<p>SABIO es quien tiene profundos conocimientos; su sinónimo es CULTO.</p>"
+"*";"<p>¿Qué figura es diferente al resto?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-12b/q14.png"" alt=""Pregunta 14""></p>";;"Examen 12-B"
+;"A";"x"
+;"B";
+;"C";
+;"D";
+"@";"<p>Las figuras B, C y D son el mismo trazo con su punto en distintas posiciones (solo giradas): recorriéndolas desde el punto, la curva gira siempre en el mismo sentido. En la A la curva gira en el sentido contrario: es la imagen en espejo, por eso es la diferente.</p>"
+"*";"<p>¿Qué figura sigue a la serie?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-12b/q15.png"" alt=""Pregunta 15""></p>";;"Examen 12-B"
+;"A";
+;"B";"x"
+;"C";
+;"D";
+"@";"<p>Las figuras siguen el orden triángulo, cuadrado, círculo y vuelven a empezar, y el número alterna 2, 1, 2, 1… Tras un triángulo (1) toca el cuadrado, y son 2: dos cuadrados, la B.</p>"
+"*";"<p>Un ferry transporta 15 coches cada hora durante las 10 horas de trabajo de cada día. Por transportar cada coche en el ferry se cobra una cantidad de 50 €. Durante los 2 últimos días ha tenido lugar un temporal que ha impedido al ferry salir del puerto. ¿Cuántos € se han dejado de cobrar durante los 2 días que ha durado el temporal?</p>";;"Examen 12-B"
+;"7.500 €";
+;"15.000 €";"x"
+;"8.500 €";
+;"12.000 €";
+"@";"<p>Coches por día: 15 × 10 = 150. Por día: 150 × 50 = 7.500 €. En 2 días: 15.000 €.</p>"
+"*";"<p>¿Cuál de las siguientes palabras no pertenece al conjunto?</p>";;"Examen 12-B"
+;"Siempre";
+;"Más";"x"
+;"Jamás";
+;"Nunca";
+"@";"<p>Siempre, jamás y nunca son adverbios de tiempo; MÁS es un adverbio de cantidad.</p>"
+"*";"<p>¿Cuál es la figura que resulta de aplicar la/s orden/es?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-12b/q18.png"" alt=""Pregunta 18""></p>";;"Examen 12-B"
+;"A";"x"
+;"B";
+;"C";
+;"D";
+"@";"<p>Un volteo horizontal seguido de uno vertical equivale a girar la figura 180º: queda cabeza abajo y el brazo extendido, que apuntaba a la derecha, pasa a apuntar a la izquierda. Figura A (la D solo está volteada en vertical).</p>"
+"*";"<p>¿Qué figura sigue a la serie?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-12b/q19.png"" alt=""Pregunta 19""></p>";;"Examen 12-B"
+;"A";
+;"B";
+;"C";
+;"D";"x"
+"@";"<p>En cada fila, la tercera casilla tiene tres figuras iguales a la de la primera casilla, colocadas con la misma disposición (vertical u horizontal) que las tres de la segunda. Fila 3: triángulo blanco y tres círculos en vertical → tres triángulos blancos en vertical: D.</p>"
+"*";"<p>Eva es profesora en una academia. Imparte clase a 5 grupos diferentes de alumnos. 3 de los grupos tienen 24 alumnos cada uno, y los otros 2 grupos restantes tienen 18 alumnos cada uno. La última semana Eva ha realizado 2 exámenes a cada uno de sus alumnos. ¿Cuántos exámenes tendrá que corregir?</p>";;"Examen 12-B"
+;"216 exámenes";"x"
+;"108 exámenes";
+;"232 exámenes";
+;"144 exámenes";
+"@";"<p>Alumnos: 3 × 24 + 2 × 18 = 72 + 36 = 108. Exámenes: 108 × 2 = 216.</p>"
+"*";"<p>Cabo es a Geografía como Planta es a …</p>";;"Examen 12-B"
+;"Botánica";"x"
+;"Biología";
+;"Biodinámica";
+;"Biosfera";
+"@";"<p>El cabo es objeto de estudio de la geografía; la planta lo es de la BOTÁNICA.</p>"
+"*";"<p>¿Qué figura es diferente al resto?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-12b/q22.png"" alt=""Pregunta 22""></p>";;"Examen 12-B"
+;"A";
+;"B";
+;"C";
+;"D";"x"
+"@";"<p>Las demás figuras son la misma figura en distintas posiciones (solo giradas). La D no se puede obtener girándolas: es su imagen en espejo (los elementos quedan en el lado contrario), por eso es la diferente.</p>"
+"*";"<p>¿Cuál es la figura que resulta de aplicar la/s orden/es?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-12b/q23.png"" alt=""Pregunta 23""></p>";;"Examen 12-B"
+;"A";
+;"B";"x"
+;"C";
+;"D";
+"@";"<p>«Haga las figuras más grandes»: el círculo crece. «Sustituye toda la figura por un cuadrado»: todo se reemplaza por un único cuadrado blanco, de tamaño normal, como en el resto de órdenes de sustitución del examen. Resultado: B.</p>"
+"*";"<p>Resuelve la siguiente ecuación matemática: 89 + x − 250 + x = −71 − 10   ¿x = ?</p>";;"Examen 12-B"
+;"50";
+;"40";"x"
+;"30";
+;"20";
+"@";"<p>2x − 161 = −81 → 2x = 80 → x = 40.</p>"
+"*";"<p>Indique qué palabra significa lo mismo que Aturdido:</p>";;"Examen 12-B"
+;"Confundido";"x"
+;"Perjudicado";
+;"Cobarde";
+;"Aburrido";
+"@";"<p>ATURDIDO es quien está desconcertado, sin saber qué hacer: CONFUNDIDO.</p>"
+"*";"<p>¿Cuál es la figura que resulta de aplicar la/s orden/es?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-12b/q26.png"" alt=""Pregunta 26""></p>";;"Examen 12-B"
+;"A";
+;"B";"x"
+;"C";
+;"D";
+"@";"<p>El volteo vertical pone la casa boca abajo (la torre apunta hacia abajo, a la derecha). Después, el giro de 45º en sentido contrario a las agujas del reloj sube el lado derecho: la torre queda arriba a la derecha, apuntando en diagonal hacia abajo. Figura B (la A solo tiene el volteo, sin el giro).</p>"
+"*";"<p>¿Qué figura sigue a la serie?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-12b/q27.png"" alt=""Pregunta 27""></p>";;"Examen 12-B"
+;"A";
+;"B";"x"
+;"C";
+;"D";
+"@";"<p>En cada fila de casillas, la segunda es la primera con la fila central invertida (las figuras de los extremos pasan al centro y al revés), y la tercera es la primera con las filas central e inferior intercambiadas. Fila 3: ◇□◇ / □○□ / ○△○ → tercera casilla ◇□◇ / ○△○ / □○□: figura B.</p>"
+"*";"<p>En una academia deciden dividir a sus alumnos en 4 grupos para facilitar las clases. Los alumnos van a la academia los lunes, martes, miércoles y jueves, asistiendo cada día un grupo diferente. Los lunes van a clase 1/4 de los alumnos que van los martes, los miércoles asisten a clase el triple de los que van el lunes, y los jueves van 16 alumnos más de los que van los lunes. Si los martes asisten a clase 48 alumnos, ¿cuántos alumnos acuden en total a la semana?</p>";;"Examen 12-B"
+;"157 alumnos";
+;"124 alumnos";"x"
+;"145 alumnos";
+;"138 alumnos";
+"@";"<p>Martes 48; lunes 48 ÷ 4 = 12; miércoles 3 × 12 = 36; jueves 12 + 16 = 28. Total: 48 + 12 + 36 + 28 = 124 alumnos.</p>"
+"*";"<p>¿Cuál de las siguientes palabras no pertenece al conjunto?</p>";;"Examen 12-B"
+;"Leopardo";
+;"Jaguar";
+;"León";"x"
+;"Guepardo";
+"@";"<p>Leopardo, jaguar y guepardo son felinos con el pelaje moteado; el LEÓN tiene el pelaje liso.</p>"
+"*";"<p>¿Cuál es la figura que resulta de aplicar la/s orden/es?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-12b/q30.png"" alt=""Pregunta 30""></p>";;"Examen 12-B"
+;"A";
+;"B";
+;"C";"x"
+;"D";
+"@";"<p>Volteo vertical + volteo horizontal equivalen a girar 180º. Sumados al giro de 90º en sentido contrario a las agujas del reloj, el resultado es un giro de 90º en el sentido de las agujas del reloj: los pinceles, que apuntaban hacia arriba, apuntan a la derecha. Es la tercera opción, C. (En el original la cuarta opción también aparece rotulada como «C»; debería ser D.)</p>"
+"*";"<p>¿Cuál es la figura que resulta de aplicar la/s orden/es?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-12b/q31.png"" alt=""Pregunta 31""></p>";;"Examen 12-B"
+;"A";
+;"B";
+;"C";"x"
+;"D";
+"@";"<p>Fila de abajo: «multiplique por dos» → dos triángulos. Fila de arriba: «añada las figuras resultantes de la otra fila» → al círculo se le añaden esos dos triángulos. Resultado: arriba círculo y dos triángulos, abajo dos triángulos: C.</p>"
+"*";"<p>Resuelve la siguiente ecuación matemática: 117x² − 69x² = 180 + 43x²</p>";;"Examen 12-B"
+;"±9";
+;"±6";"x"
+;"±3";
+;"±7";
+"@";"<p>48x² = 180 + 43x² → 5x² = 180 → x² = 36 → x = ±6.</p>"
+"*";"<p>Indique qué palabra significa lo contrario que Clandestino:</p>";;"Examen 12-B"
+;"Legal";"x"
+;"Seguro";
+;"Fiable";
+;"Virgen";
+"@";"<p>CLANDESTINO es lo que se hace en secreto, generalmente por ser ilegal; su contrario es LEGAL.</p>"
+"*";"<p>¿Qué figura es diferente al resto?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-12b/q34.png"" alt=""Pregunta 34""></p>";;"Examen 12-B"
+;"A";
+;"B";"x"
+;"C";
+;"D";
+"@";"<p>Las demás figuras son la misma figura en distintas posiciones (solo giradas). La B no se puede obtener girándolas: es su imagen en espejo (los elementos quedan en el lado contrario), por eso es la diferente.</p>"
+"*";"<p>¿Qué figura sigue a la serie?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-12b/q35.png"" alt=""Pregunta 35""></p>";;"Examen 12-B"
+;"A";
+;"B";
+;"C";"x"
+;"D";
+"@";"<p>Las figuras distintas de los círculos siguen el orden triángulo, estrella, cuadrado, triángulo… y alternan blanco y negro y su posición (esquinas izquierdas y centro derecha, o esquinas derechas y centro izquierda). En la 5.ª toca estrella, blanca, en la posición de la 1.ª y la 3.ª: C.</p>"
+"*";"<p>En una residencia viven 450 personas. La media de edad es de 26 años. El 20% de los residentes es menor de 26 años y el resto es mayor. De los residentes mayores de 26, 2/3 son menores de 32 años y el resto es mayor. ¿Cuántas personas mayores de 32 años viven en la residencia?</p>";;"Examen 12-B"
+;"120 personas";"x"
+;"135 personas";
+;"130 personas";
+;"125 personas";
+"@";"<p>Menores de 26: 20% de 450 = 90. Mayores de 26: 360. Mayores de 32: 1/3 de 360 = 120 personas.</p>"
+"*";"<p>Indique qué palabra significa lo mismo que Escaso:</p>";;"Examen 12-B"
+;"Ausente";
+;"Débil";
+;"Parco";"x"
+;"Pequeño";
+"@";"<p>ESCASO es poco abundante; su sinónimo es PARCO.</p>"
+"*";"<p>¿Cuál es la figura que resulta de aplicar la/s orden/es?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-12b/q38.png"" alt=""Pregunta 38""></p>";;"Examen 12-B"
+;"A";
+;"B";
+;"C";
+;"D";"x"
+"@";"<p>Volteo horizontal + volteo vertical equivalen a girar 180º; con el giro de 45º en el sentido de las agujas del reloj, el total es un giro de 135º en sentido contrario a las agujas del reloj (sin espejo). Esa posición es la D (la B solo está girada 180º, le falta el último giro).</p>"
+"*";"<p>¿Qué figura sigue a la serie?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-12b/q39.png"" alt=""Pregunta 39""></p>";;"Examen 12-B"
+;"A";"x"
+;"B";
+;"C";
+;"D";
+"@";"<p>En cada fila, el círculo toma los tres estados (medio, blanco, negro) sin repetir: en la fila 3 falta el BLANCO. Los cuadrados y los rombos cambian de relleno siguiendo el orden blanco → negro → mitad en cada posición; así, la casilla que falta tiene los cuadrados negro, blanco y mitad, y los rombos negro arriba y mitad abajo: figura A.</p>"
+"*";"<p>Resuelve la siguiente ecuación matemática:</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-12b/q40.png"" alt=""Pregunta 40""></p>";;"Examen 12-B"
+;"±9";
+;"±6";"x"
+;"±5";
+;"±7";
+"@";"<p>29z² − 10z² = 252 + 12z² → 19z² − 12z² = 252 → 7z² = 252 → z² = 36 → z = ±6.</p>"
+"*";"<p>Virus es a Enfermedad como Contagio es a …</p>";;"Examen 12-B"
+;"Cáncer";
+;"Gripe";
+;"Fiebre";
+;"Epidemia";"x"
+"@";"<p>El virus causa la enfermedad; el contagio extendido causa la EPIDEMIA.</p>"
+"*";"<p>¿Cuál es la figura resultante de la suma de las siguientes?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-12b/q42.png"" alt=""Pregunta 42""></p>";;"Examen 12-B"
+;"A";
+;"B";
+;"C";"x"
+;"D";
+"@";"<p>Al superponer los dos cuadrados se conservan todos los trazos de ambos en su misma posición. La figura C es la única que los contiene todos sin añadir, quitar ni desplazar ninguna línea; en las demás falta un trazo, sobra alguno o está movido.</p>"
+"*";"<p>¿Cuál es la figura que resulta de aplicar la/s orden/es?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-12b/q43.png"" alt=""Pregunta 43""></p>";;"Examen 12-B"
+;"A";
+;"B";
+;"C";
+;"D";"x"
+"@";"<p>Fila de arriba: «sustituye toda la figura por un cuadrado» → los cinco círculos se reemplazan por un único cuadrado blanco. Fila de abajo: «cambie el color» → el trapecio pasa a negro, con el mismo tamaño. Resultado: la D (en la B el trapecio es más pequeño).</p>"
+"*";"<p>Resuelve la siguiente ecuación matemática:</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-12b/q44.png"" alt=""Pregunta 44""></p>";;"Examen 12-B"
+;"±10";
+;"±8";"x"
+;"±12";
+;"±9";
+"@";"<p>24z² = 384 + 17z² + z² → 24z² − 18z² = 384 → 6z² = 384 → z² = 64 → z = ±8.</p>"
+"*";"<p>Blanco es a Negro como Amanecer es a …</p>";;"Examen 12-B"
+;"Oscurecer";
+;"Atardecer";
+;"Noche";
+;"Anochecer";"x"
+"@";"<p>Blanco y negro son opuestos; lo opuesto de amanecer es ANOCHECER.</p>"
+"*";"<p>¿Qué figura es diferente al resto?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-12b/q46.png"" alt=""Pregunta 46""></p>";;"Examen 12-B"
+;"A";
+;"B";
+;"C";
+;"D";"x"
+"@";"<p>Las demás figuras son la misma figura en distintas posiciones (solo giradas). La D no se puede obtener girándolas: es su imagen en espejo (los elementos quedan en el lado contrario), por eso es la diferente.</p>"
+"*";"<p>¿Qué figura sigue a la serie?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-12b/q47.png"" alt=""Pregunta 47""></p>";;"Examen 12-B"
+;"A";
+;"B";
+;"C";
+;"D";"x"
+"@";"<p>En cada fila, de una casilla a la siguiente cada esquina gana una línea más y aparece una nueva esquina con una línea (la flecha indica hacia dónde se desplaza). Fila 3: arriba a la derecha 1 → 2 → 3 líneas; abajo a la izquierda 2 → 3 → 4 líneas. La casilla que falta tiene 3 líneas arriba a la derecha y 4 abajo a la izquierda: D.</p>"
+"*";"<p>Una tienda de uniformes ha vendido en el día de ayer una chaqueta, un pantalón, dos camisas y un par de botas. El precio de cada chaqueta es el triple que el de una camisa, el del pantalón es un 50% del precio de cada chaqueta, y el de una camisa es un 80% de lo que cuestan un par de botas. Si el precio de un par de botas es 20 €, ¿cuánto dinero ha ganado la tienda en el día de ayer?</p>";;"Examen 12-B"
+;"138 €";
+;"142 €";
+;"156 €";
+;"124 €";"x"
+"@";"<p>Botas 20 €; camisa 80% de 20 = 16 €; chaqueta 3 × 16 = 48 €; pantalón 50% de 48 = 24 €. Total: 48 + 24 + 2 × 16 + 20 = 124 €.</p>"
+"*";"<p>Trivial es a Extraordinario como Indiferencia es a …</p>";;"Examen 12-B"
+;"Pasión";"x"
+;"Respeto";
+;"Mención";
+;"Referencia";
+"@";"<p>Trivial y extraordinario son opuestos; lo opuesto de indiferencia es PASIÓN.</p>"
+"*";"<p>¿Cuál es la figura que resulta de aplicar la/s orden/es?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-12b/q50.png"" alt=""Pregunta 50""></p>";;"Examen 12-B"
+;"A";
+;"B";
+;"C";
+;"D";"x"
+"@";"<p>Volteo vertical, giro de 45º a la derecha y volteo horizontal: los dos volteos equivalen a un giro de 180º, y el giro de 45º cambia de sentido al pasar por el volteo; el resultado es la imagen girada 135º en el sentido de las agujas del reloj (sin espejo). Esa posición es la D (la C solo tiene los dos volteos).</p>"
+"*";"<p>¿Cuál es la figura que resulta de aplicar la/s orden/es?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-12b/q51.png"" alt=""Pregunta 51""></p>";;"Examen 12-B"
+;"A";
+;"B";
+;"C";
+;"D";"x"
+"@";"<p>Fila de arriba: «multiplique por dos» → dos rombos negros. Fila de abajo: «sustituye toda la figura por un cuadrado» → los dos triángulos blancos se reemplazan por un único cuadrado blanco. Resultado: D.</p>"
+"*";"<p>Resuelve el siguiente cálculo numérico:</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-12b/q52.png"" alt=""Pregunta 52""></p>";;"Examen 12-B"
+;"66";
+;"54";
+;"38";
+;"42";"x"
+"@";"<p>(23 + 13) / 12 = 3; (9 × 12) / 2 = 54; √81 = 9. Resultado: 3 − 54 + 9 = −42. AVISO: el resultado exacto es −42 y ninguna opción lo recoge; la más próxima es d) 42 (falta el signo menos en el original).</p>"
+"*";"<p>Indique qué palabra significa lo contrario que Burdo:</p>";;"Examen 12-B"
+;"Serio";
+;"Educado";"x"
+;"Hacendoso";
+;"Responsable";
+"@";"<p>BURDO es tosco, grosero; su contrario es EDUCADO.</p>"
+"*";"<p>¿Qué figura es diferente al resto?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-12b/q54.png"" alt=""Pregunta 54""></p>";;"Examen 12-B"
+;"A";
+;"B";
+;"C";"x"
+;"D";
+"@";"<p>Las demás figuras son la misma figura en distintas posiciones (solo giradas). La C no se puede obtener girándolas: es su imagen en espejo (los elementos quedan en el lado contrario), por eso es la diferente.</p>"
+"*";"<p>¿Qué figura sigue a la serie?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-12b/q55.png"" alt=""Pregunta 55""></p>";;"Examen 12-B"
+;"A";
+;"B";"x"
+;"C";
+;"D";
+"@";"<p>A la izquierda se alternan dos parejas: punto negro sobre círculo blanco (abajo) y círculo blanco sobre punto negro (arriba); la 5.ª repite la de la 1.ª y la 3.ª. El punto negro de la derecha recorre centro, abajo, arriba, centro…, así que en la 5.ª está abajo. Resultado: B.</p>"
+"*";"<p>Resuelve el siguiente cálculo numérico:</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-12b/q56.png"" alt=""Pregunta 56""></p>";;"Examen 12-B"
+;"5";
+;"8";
+;"2";"x"
+;"11";
+"@";"<p>(6 × 4 + 15) − (4 × 5 + 7) = 39 − 27 = 12. √36 = 6. 12 / 6 = 2.</p>"
+"*";"<p>Indique qué palabra significa lo mismo que Pertinaz:</p>";;"Examen 12-B"
+;"Momentáneo";
+;"Desfasado";
+;"Prolongado";"x"
+;"Remoto";
+"@";"<p>PERTINAZ es lo muy duradero o persistente; su sinónimo es PROLONGADO.</p>"
+"*";"<p>¿Cuál es la figura que resulta de aplicar la/s orden/es?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-12b/q58.png"" alt=""Pregunta 58""></p>";;"Examen 12-B"
+;"A";
+;"B";
+;"C";"x"
+;"D";
+"@";"<p>Giro de 45º a la izquierda y de 90º a la derecha: en total, 45º en el sentido de las agujas del reloj. Después, volteo horizontal (imagen en espejo). La figura que corresponde a ese resultado es la C.</p>"
+"*";"<p>¿Cuál es la figura que resulta de aplicar la/s orden/es?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-12b/q59.png"" alt=""Pregunta 59""></p>";;"Examen 12-B"
+;"A";
+;"B";
+;"C";"x"
+;"D";
+"@";"<p>Fila de arriba: «cambie el color» → la elipse negra pasa a blanca. Fila de abajo: «haga las figuras más grandes» → los dos círculos blancos crecen, sin cambiar de color. Resultado: C.</p>"
+"*";"<p>En un hospital trabajan 350 empleados. De estos empleados el 38% son médicos, el 42% son enfermeros y el resto son auxiliares. Durante la última semana y debido a una enfermedad no han ido a trabajar el 20% de los empleados que ocupan puestos de auxiliares. ¿Cuántos auxiliares no han ido a trabajar durante la última semana?</p>";;"Examen 12-B"
+;"12 auxiliares";
+;"15 auxiliares";
+;"14 auxiliares";"x"
+;"13 auxiliares";
+"@";"<p>Auxiliares: 100% − 38% − 42% = 20% de 350 = 70. No han ido: 20% de 70 = 14.</p>"
+"*";"<p>Indique qué palabra significa lo mismo que Sublime:</p>";;"Examen 12-B"
+;"Señorial";
+;"Sutil";
+;"Soberbio";"x"
+;"Solemne";
+"@";"<p>SUBLIME es lo excelso, de extraordinario valor; la RAE recoge SOBERBIO también con el sentido de «alto, excelente, admirable».</p>"
+"*";"<p>¿Cuál es la figura resultante de la suma de las siguientes?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-12b/q62.png"" alt=""Pregunta 62""></p>";;"Examen 12-B"
+;"A";"x"
+;"B";
+;"C";
+;"D";
+"@";"<p>Al superponer los dos cuadrados se conservan todos los trazos de ambos en su misma posición. La figura A es la única que los contiene todos sin añadir, quitar ni desplazar ninguna línea; en las demás falta un trazo, sobra alguno o está movido.</p>"
+"*";"<p>¿Cuál es el sinónimo de Trabe?</p>";;"Examen 12-B"
+;"Travesía";
+;"Tracería";
+;"Viga";"x"
+;"Recorrido";
+"@";"<p>TRABE es una viga, un madero largo y grueso que sirve para sostener el techo.</p>"
+"*";"<p>Resuelve el siguiente cálculo numérico:</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-12b/q64.png"" alt=""Pregunta 64""></p>";;"Examen 12-B"
+;"51";
+;"55";"x"
+;"53";
+;"57";
+"@";"<p>26 + 28 − 30 + 2 × 12 = 48. (13 + 19 + 42 − 18) / 8 = 56 / 8 = 7. Total: 48 + 7 = 55.</p>"
+"*";"<p>¿Cuál de las siguientes palabras no pertenece al conjunto?</p>";;"Examen 12-B"
+;"Lana";
+;"Seda";
+;"Cuero";"x"
+;"Algodón";
+"@";"<p>Lana, seda y algodón son fibras textiles con las que se hacen hilos y tejidos; el CUERO es piel curtida.</p>"
+"*";"<p>¿Qué figura es diferente al resto?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-12b/q66.png"" alt=""Pregunta 66""></p>";;"Examen 12-B"
+;"A";"x"
+;"B";
+;"C";
+;"D";
+"@";"<p>Las demás figuras son la misma figura en distintas posiciones (solo giradas). La A no se puede obtener girándolas: es su imagen en espejo (los elementos quedan en el lado contrario), por eso es la diferente.</p>"
+"*";"<p>¿Cuál es la figura que resulta de aplicar la/s orden/es?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-12b/q67.png"" alt=""Pregunta 67""></p>";;"Examen 12-B"
+;"A";"x"
+;"B";
+;"C";
+;"D";
+"@";"<p>Fila de abajo: «más pequeñas» y después «más grandes» → los dos círculos quedan como al principio. Fila de arriba: «añada las figuras resultantes de la fila siguiente» (los dos círculos) y «haga las figuras más pequeñas» → rombo y dos círculos, todos pequeños. Resultado: A.</p>"
+"*";"<p>Resuelve la siguiente ecuación matemática:</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-12b/q68.png"" alt=""Pregunta 68""></p>";;"Examen 12-B"
+;"±7";
+;"±13";
+;"11";"x"
+;"9";
+"@";"<p>y·x·y se lee y·y = y²: y² − 14y² = 484 − 17y² → −13y² + 17y² = 484 → 4y² = 484 → y² = 121 → y = ±11. La opción c) pone «11» sin el ± del original.</p>"
+"*";"<p>Indique qué palabra significa lo contrario que Vituperar:</p>";;"Examen 12-B"
+;"Potenciar";
+;"Elogiar";"x"
+;"Idealizar";
+;"Superar";
+"@";"<p>VITUPERAR es criticar con dureza; su contrario es ELOGIAR.</p>"
+"*";"<p>¿Cuál es la figura que resulta de aplicar la/s orden/es?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-12b/q70.png"" alt=""Pregunta 70""></p>";;"Examen 12-B"
+;"A";
+;"B";"x"
+;"C";
+;"D";
+"@";"<p>Giro de 45º a la derecha, volteo horizontal y giro de 45º a la izquierda equivalen a voltear la figura y girarla 90º en sentido contrario a las agujas del reloj. La cara frontal, dividida en horizontal, queda dividida en vertical, y el lateral rayado (que tras el volteo está a la izquierda) pasa abajo: figura B.</p>"
+"*";"<p>¿Cuál es la figura que resulta de aplicar la/s orden/es?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-12b/q71.png"" alt=""Pregunta 71""></p>";;"Examen 12-B"
+;"A";
+;"B";
+;"C";
+;"D";"x"
+"@";"<p>Fila de abajo: «multiplique por dos» (seis rombos negros) y «sustituye toda la figura por un cuadrado» → un cuadrado negro. Fila de arriba: «sustituye por un cuadrado» (un cuadrado blanco, del color de los triángulos) y «añada las figuras resultantes de la otra fila» (el cuadrado negro). Resultado: arriba cuadrado blanco y negro, abajo cuadrado negro: D.</p>"
+"*";"<p>En un barrio se han colocado 230 farolas, de entre las cuales un 20% tienen 4 focos, y el resto tienen 2 y 3 focos distribuidos de la siguiente forma: 1/8 del resto tienen 3 focos y el resto 2. Durante la última semana se han roto 58 focos entre todas las farolas. Cada uno de los focos posee una potencia eléctrica de 1.000 vatios. ¿Cuántos vatios en total tienen los focos que no se han roto?</p>";;"Examen 12-B"
+;"575.000 vatios";
+;"531.000 vatios";
+;"517.000 vatios";"x"
+;"553.000 vatios";
+"@";"<p>Farolas de 4 focos: 20% de 230 = 46 → 184 focos. Resto: 184 farolas; 1/8 = 23 de 3 focos → 69 focos; 161 de 2 focos → 322 focos. Total: 184 + 69 + 322 = 575 focos. Sin romper: 575 − 58 = 517 → 517.000 vatios.</p>"
+"*";"<p>Indique qué palabra significa lo mismo que Prolífico:</p>";;"Examen 12-B"
+;"Impulsor";
+;"Breve";
+;"Obstinado";
+;"Fecundo";"x"
+"@";"<p>PROLÍFICO es quien produce mucho; su sinónimo es FECUNDO.</p>"
+"*";"<p>¿Cuál es la figura resultante de la suma de las siguientes?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-12b/q74.png"" alt=""Pregunta 74""></p>";;"Examen 12-B"
+;"A";
+;"B";"x"
+;"C";
+;"D";
+"@";"<p>Primero se superponen los dos cuadrados (se conservan todas las líneas de ambos) y después el resultado se gira 90º en el sentido de las agujas del reloj. La B es la única que muestra todos los trazos en esa posición.</p>"
+"*";"<p>¿Qué figura sigue a la serie?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-12b/q75.png"" alt=""Pregunta 75""></p>";;"Examen 12-B"
+;"A";
+;"B";"x"
+;"C";
+;"D";
+"@";"<p>En cada casilla una figura más pasa de negra a blanca (2, 3, 4, 5 → 6 blancas), y las figuras de la columna derecha alternan su forma (círculo/cuadrado). La 5.ª casilla queda ▲○○ / ▲□□ / ●□○: figura B.</p>"
+"*";"<p>A una costa han llegado varias lanchas con personas durante el día de ayer. Cada una de las lanchas contiene un 5% de las personas que llegaron durante todo el día. De las personas de cada una de las lanchas 2/5 son adultos, 2/6 son menores de 6 años y el resto son adolescentes. La mitad de los adultos son mujeres, todos los menores de 6 años son niñas y 1/4 de los adolescentes son chicas. Si durante el día de ayer llegaron a la costa 1.500 personas, ¿qué % del total de personas que llegaron ayer en cada lancha eran del sexo masculino?</p>";;"Examen 12-B"
+;"40%";"x"
+;"60%";
+;"50%";
+;"30%";
+"@";"<p>Cada lancha: 5% de 1.500 = 75 personas. Adultos 2/5 = 30 (15 hombres); menores de 6, 2/6 = 25 (todas niñas); adolescentes 75 − 30 − 25 = 20 (3/4 chicos = 15). Varones: 15 + 15 = 30 de 75 = 40%.</p>"
+"*";"<p>¿Cuál de las siguientes palabras no pertenece al conjunto?</p>";;"Examen 12-B"
+;"Lámina";
+;"Pared";"x"
+;"Folio";
+;"Tabla";
+"@";"<p>Lámina, folio y tabla son piezas planas y delgadas que se pueden coger y mover; la PARED es una construcción fija.</p>"
+"*";"<p>¿Cuál es la figura que resulta de aplicar la/s orden/es?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-12b/q78.png"" alt=""Pregunta 78""></p>";;"Examen 12-B"
+;"A";
+;"B";"x"
+;"C";
+;"D";
+"@";"<p>Volteo vertical, giro de 45º y de 90º a la izquierda y volteo horizontal: los dos volteos se combinan con los giros y el resultado equivale a girar la figura 45º en sentido contrario a las agujas del reloj (sin espejo). El jinete queda arriba con la lanza hacia la izquierda: figura B.</p>"
+"*";"<p>¿Cuál es la figura que resulta de aplicar la/s orden/es?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-12b/q79.png"" alt=""Pregunta 79""></p>";;"Examen 12-B"
+;"A";"x"
+;"B";
+;"C";
+;"D";
+"@";"<p>Fila 1: «más pequeña» y «cambie el color» → cilindro pequeño y oscuro. Fila 2: «multiplique por dos» y «gira 180º» → dos pentágonos invertidos. Fila 3: «sustituye por un cuadrado» (cuadrado blanco) y «añada las figuras de la fila anterior» (los dos pentágonos). Resultado: A.</p>"
+"*";"<p>¿Qué definición se ajusta MEJOR a DÍADA?</p>";;"Examen 12-B"
+;"Situación embarazosa, conflicto del cual no se sabe cómo salir.";
+;"Pareja de dos seres o cosas estrecha y especialmente vinculados entre sí.";"x"
+;"Adorno femenino en forma de aro abierto, que sujeta el pelo hacia atrás.";
+;"Conversación entre dos personas que alternativamente manifiestan sus ideas.";
+"@";"<p>DÍADA es la pareja de dos seres o cosas estrecha y especialmente vinculados entre sí (RAE). La a) es «dilema», la c) «diadema» y la d) «diálogo».</p>"
