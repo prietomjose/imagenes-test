@@ -391,9 +391,9 @@
 "*";"<p>¿Qué palabra NO es sinónimo de Vestigio?</p>";;
 ;"Rastro";
 ;"Huella";
-;"Veta";
-;"Partícula";"x"
-"@";"<p>Vestigio es la señal o memoria que queda de algo pasado: rastro, huella. Veta (vena, filón) se acepta en algunos diccionarios como señal o indicio. PARTÍCULA (parte pequeña de materia) no es sinónimo.</p>"
+;"Veta";"x"
+;"Partícula";
+"@";"<p>Vestigio es la señal o memoria que queda de algo pasado: rastro, huella. También se usa para la parte pequeña que queda de algo (una partícula o resto). VETA, en cambio, es una franja o lista de distinto color en la madera o la piedra, o un filón de mineral: no significa vestigio.</p>"
 "*";"<p>¿Qué figura es diferente al resto?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-15s/q67.png""></p>";;
 ;"A";
 ;"B";
