@@ -199,9 +199,9 @@
 "*";"<p>¿Cuál es la figura que resulta de aplicar la/s orden/es?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-13b/q34.png"" alt=""Pregunta 34""></p>";;"Examen 13-B"
 ;"A";
 ;"B";
-;"C";"x"
-;"D";
-"@";"<p>Volteo vertical + 90º y 45º en el sentido del reloj equivale a voltear la figura de izquierda a derecha y girarla 45º en sentido contrario al reloj. Las cerezas quedan arriba y la hoja abajo a la izquierda, como en la C.</p>"
+;"C";
+;"D";"x"
+"@";"Volteo vertical (arriba ↔ abajo): las cerezas pasan arriba y la hoja abajo a la izquierda. Giro de 90º en el sentido del reloj: la hoja queda a la izquierda y las cerezas a la derecha. Giro de 45º en el sentido del reloj: la hoja queda arriba, tumbada, y las cerezas abajo a la derecha. Es la D."
 "*";"<p>¿Qué figura sigue a la serie?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-13b/q35.png"" alt=""Pregunta 35""></p>";;"Examen 13-B"
 ;"A";"x"
 ;"B";
