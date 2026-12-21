@@ -5,11 +5,11 @@
 ;"Máquina para limpiar de nieve los caminos";
 "@";"<p>Según la RAE, quirite es el ciudadano de la antigua Roma (de Quirino, nombre de Rómulo divinizado). No confundir con «quirúrgico» (relativo a la cirugía).</p>"
 "*";"<p>¿Cuál es la figura resultante de la suma de las siguientes?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-15s/q02.png""></p>";;
-;"A";"x"
+;"A";
 ;"B";
-;"C";
+;"C";"x"
 ;"D";
-"@";"<p>Sumar es superponer las dos figuras tal cual, sin mover, quitar ni añadir ningún trazo (ver imagen). La primera figura tiene un trazo horizontal corto que sale del lado derecho; la segunda, una diagonal desde la esquina inferior izquierda hasta el centro. En la suma los dos trazos siguen separados y con su longitud. En la B el trazo horizontal se alarga, en la C se unen y en la D se cruzan. Es la A.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-15s/e02.png""></p>"
+"@";"<p>Sumar es superponer las dos figuras tal cual, sin mover, quitar ni añadir ningún trazo (ver imagen). La primera figura tiene un trazo horizontal corto que sale del lado derecho; la segunda, una diagonal que sube desde la esquina inferior izquierda. En la suma, la diagonal llega justo hasta el extremo izquierdo del trazo horizontal y los dos forman una sola línea quebrada, sin alargarse ni cruzarse. Es lo que muestra la C. La A deja los trazos separados, la B alarga el horizontal hasta cruzar la diagonal y en la D se cruzan. Es la C.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-15s/e02.png""></p>"
 "*";"<p>Siguiendo el orden o regla implícita en el recuadro, ¿qué figura pondría en el lugar de la interrogación?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-15s/q03.png""></p>";;
 ;"A";
 ;"B";
@@ -119,11 +119,11 @@
 ;"D";
 "@";"<p>Sumar es superponer las dos figuras tal cual, sin mover, quitar ni añadir ningún trazo (ver imagen). La primera figura tiene el trazo diagonal de arriba a la izquierda, dos verticales y la diagonal corta de abajo; la segunda, la diagonal larga que sale del lado derecho, la horizontal y el trazo hacia abajo. La B es la única que tiene todos esos trazos y ninguno más. Es la B.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-15s/e20.png""></p>"
 "*";"<p>Siguiendo el orden o regla implícita en el recuadro, ¿qué figura pondría en el lugar de la interrogación?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-15s/q21.png""></p>";;
-;"A";"x"
+;"A";
 ;"B";
-;"C";
+;"C";"x"
 ;"D";
-"@";"<p>La primera fila es la segunda girada 45º: cada figura de arriba es la de abajo de su misma columna inclinada 45º. Aplicándolo a la columna de la interrogación sale la A.</p>"
+"@";"<p>Cada figura de arriba es la de abajo de su misma columna girada 45º, y además las rayitas cambian de posición: si abajo están en los vértices, arriba quedan paralelas a los lados, y al revés (columna 2: abajo cuadrado con rayitas en las esquinas, arriba rombo con rayitas paralelas a los lados). En la columna 1, abajo hay un rombo con rayitas en los vértices; girado 45º es un cuadrado, y las rayitas pasan a ser paralelas a sus lados, separadas: la C.</p>"
 "*";"<p>Indique qué palabra significa lo contrario que Perpetuo:</p>";;
 ;"Efímero";"x"
 ;"Novedoso";
@@ -193,9 +193,9 @@
 "*";"<p>Siguiendo el orden o regla implícita en el recuadro, ¿qué figura pondría en el lugar de la interrogación?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-15s/q33.png""></p>";;
 ;"A";
 ;"B";
-;"C";"x"
-;"D";
-"@";"<p>Cada figura de la segunda fila es la de la primera volteada de arriba abajo; además se intercambia el número de bolas (2 ↔ 1) y los colores blanco y negro. Aplicándolo a la columna de la interrogación sale la C.</p>"
+;"C";
+;"D";"x"
+"@";"<p>Cada figura de abajo es la de arriba de su misma columna volteada de arriba abajo, con las bolas cambiadas: si arriba hay 2 bolas negras, abajo hay 1 blanca, y si arriba hay 1, abajo hay 2 del otro color (columna 4: arriba una T invertida con 1 bola blanca, abajo una T con 2 bolas negras). En la columna 3, arriba hay un círculo con una T invertida y 1 bola negra; abajo va el círculo con la T al derecho y 2 bolas blancas arriba: la D. La A tiene las bolas negras.</p>"
 "*";"<p>Indique qué palabra significa lo mismo que Escaso:</p>";;
 ;"Ausente";
 ;"Débil";
