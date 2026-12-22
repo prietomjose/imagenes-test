@@ -1,0 +1,480 @@
+"*";"<p>Indique qué palabra significa lo contrario que FATIGA.</p>";;
+;"Aburrimiento";
+;"Descanso";"x"
+;"Libertad";
+;"Actividad";
+"@";"<p>La fatiga es el cansancio que produce el esfuerzo. Su contrario es el descanso, el estado en que se recuperan las fuerzas. La actividad es justo lo que provoca la fatiga, no su contrario.</p>"
+"*";"<p>Indique qué palabra significa lo mismo que VERGÜENZA.</p>";;
+;"Nerviosismo";
+;"Disgusto";
+;"Rubor";"x"
+;"Inseguridad";
+"@";"<p>El rubor es el color rojo que sube a la cara por vergüenza, y por extensión la propia vergüenza (RAE). Nerviosismo, disgusto o inseguridad pueden acompañarla, pero no significan lo mismo.</p>"
+"*";"<p>Según la siguiente tabla, diga el porcentaje de vecinos que representa la «Planta 2» del «Portal B», respecto del total de vecinos del «Portal B».</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-16b/q03.png""></p>";;
+;"Entre 10 % y 20 %";
+;"Entre 21 % y 30 %";
+;"Entre 31 % y 40 %";
+;"Entre 41 % y 50 %";"x"
+"@";"<p>En el Portal B viven 19 vecinos en total y 9 de ellos en la Planta 2. 9 / 19 = 0,47, es decir, un 47 %, que está entre el 41 % y el 50 %.</p>"
+"*";"<p>Resuelve la siguiente ecuación matemática: 2z + 87 − 31 = 96. z = ?</p>";;
+;"24";
+;"26";
+;"20";"x"
+;"22";
+"@";"<p>87 − 31 = 56, así que 2z + 56 = 96. Entonces 2z = 96 − 56 = 40 y z = 40 / 2 = 20.</p>"
+"*";"<p>¿Cuál es la figura resultante de la suma de las siguientes?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-16b/q05.png""></p>";;
+;"A";
+;"B";
+;"C";"x"
+;"D";
+"@";"<p>Sumar es superponer las dos figuras sin mover ni quitar trazos (ver imagen). La primera aporta el trazo horizontal y la segunda la diagonal que va de la esquina inferior izquierda a la superior derecha. La C es la única que tiene a la vez esos dos trazos y ninguno más.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-16b/e05.png""></p>"
+"*";"<p>¿Cuál es la figura que resulta de aplicar la/s orden/es?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-16b/q06.png""></p>";;
+;"A";
+;"B";
+;"C";
+;"D";"x"
+"@";"<p>La orden es girar la figura 90º en el sentido de las agujas del reloj: lo que estaba arriba pasa a la derecha, lo de la derecha abajo, y así sucesivamente (ver imagen). La figura girada coincide exactamente con la D.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-16b/e06.png""></p>"
+"*";"<p>¿Qué figura sigue a la serie?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-16b/q07.png""></p>";;
+;"A";
+;"B";
+;"C";
+;"D";"x"
+"@";"<p>Los cuadrados se van desplazando de izquierda a centro y de centro a derecha en cada paso, y siempre siguen siendo blancos. Aplicando un paso más, quedan en la posición de la D, también en blanco.</p>"
+"*";"<p>Indique qué palabra significa lo mismo que LIMPIO.</p>";;
+;"Cuidado";
+;"Preparado";
+;"Pulcro";"x"
+;"Adornado";
+"@";"<p>Pulcro significa aseado, limpio y cuidadoso en el aspecto. Cuidado, preparado o adornado no implican limpieza.</p>"
+"*";"<p>Indique qué palabra significa lo mismo que RÁPIDO.</p>";;
+;"Activo";
+;"Veloz";"x"
+;"Inmediato";
+;"Urgente";
+"@";"<p>Veloz es lo que se mueve con rapidez, exactamente lo mismo que rápido. Inmediato es lo que sucede sin espera, y urgente lo que corre prisa; no son sinónimos.</p>"
+"*";"<p>¿Cuál de las piezas es la única que ENCAJA con los orificios de la pletina de la izquierda?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-16b/q10.png""></p>";;
+;"A";
+;"B";"x"
+;"C";
+;"D";
+"@";"<p>La pieza encaja si cada uno de sus pivotes cae sobre un orificio de la pletina y los tramos que los unen siguen las líneas de orificios (se puede girar, pero no voltear). Los orificios blancos de la pletina forman un recorrido con un tramo vertical largo cerrado arriba y abajo por tramos horizontales. La B reproduce esa forma: su tramo vertical de cinco pivotes y sus dos horizontales caen exactamente sobre los orificios. A la A, la C y la D les sobran o les faltan tramos respecto al recorrido de la pletina.</p>"
+"*";"<p>¿Cuál es la figura que resulta de aplicar la/s orden/es?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-16b/q11.png""></p>";;
+;"A";
+;"B";
+;"C";"x"
+;"D";
+"@";"<p>Se aplican las órdenes en su orden (ver imagen): primero un volteo vertical (lo de arriba pasa abajo) y después un giro de 90º en sentido contrario a las agujas del reloj. La figura resultante coincide con la C.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-16b/e11.png""></p>"
+"*";"<p>¿Cuál de las piezas es la única que ENCAJA con los orificios de la pletina de la izquierda?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-16b/q12.png""></p>";;
+;"A";
+;"B";
+;"C";"x"
+;"D";
+"@";"<p>La pieza encaja si cada uno de sus pivotes cae sobre un orificio de la pletina y los tramos que los unen siguen las líneas de orificios (se puede girar, pero no voltear). Los orificios de la pletina forman una E tumbada (como una Ш): una línea con tres dientes, de los que el central es más corto. La C es la única pieza con tres pivotes en peine y el del centro más corto, que es justo esa forma girada 90º.</p>"
+"*";"<p>Teniendo en cuenta la información de la clave y las operaciones, ¿cuál es el valor del interrogante?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-16b/q13.png""></p>";;
+;"1";
+;"2";"x"
+;"3";
+;"4";
+"@";"<p>De las operaciones de la clave se sacan los valores: □ = 2, ○ = 3, ■ = 5 y el pentágono = 1. Sustituyendo esos valores en la operación final, el interrogante vale 2.</p>"
+"*";"<p>¿Cuál es la figura resultante de la suma de las siguientes?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-16b/q14.png""></p>";;
+;"A";"x"
+;"B";
+;"C";
+;"D";
+"@";"<p>Al superponer las dos figuras (ver imagen) se mantienen todos los trazos: de la primera, las dos verticales y la horizontal de abajo; de la segunda, las barras horizontales de arriba y el trazo corto de abajo a la izquierda. La A es la única que reúne todos esos trazos sin añadir ninguno.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-16b/e14.png""></p>"
+"*";"<p>Teniendo en cuenta la información de la clave y las operaciones, ¿cuál es el valor del interrogante?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-16b/q15.png""></p>";;
+;"6";"x"
+;"7";
+;"8";
+;"9";
+"@";"<p>Las operaciones de la clave dan ● = 9, el pentágono = 4, □ = 1, ■ = 2 y ○ = 5. Sustituyéndolos en la operación del interrogante se obtiene 6.</p>"
+"*";"<p>Teniendo en cuenta la información de la clave y las operaciones, ¿cuál es el valor del interrogante?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-16b/q16.png""></p>";;
+;"3";
+;"4";
+;"5";"x"
+;"6";
+"@";"<p>De la clave se deduce □ = 4, ● = 1, ○ = 3 y ▲ = 8 (con □ = 5, ▲ saldría 10, que tiene dos cifras y no sirve). Con esos valores el interrogante vale 5.</p>"
+"*";"<p>Fíjese en los siguientes datos. ¿Cuántos libros de Literatura hay más que de Arte?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-16b/q17.png""></p>";;
+;"9.500";
+;"9.700";
+;"10.250";
+;"10.500";"x"
+"@";"<p>Libros de Literatura: 12 × 4 × 250 = 12.000. Libros de Arte: 10 × 2 × 75 = 1.500. Diferencia: 12.000 − 1.500 = 10.500.</p>"
+"*";"<p>¿Qué opción (A, B, C o D) debe sustituir al interrogante para completar la serie?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-16b/q18.png""></p>";;
+;"A";"x"
+;"B";
+;"C";
+;"D";
+"@";"<p>En las posiciones impares la barra gira alrededor de la bola: izquierda, abajo, derecha, arriba, izquierda… y le toca estar abajo. La bola alterna negra y gris, así que ahora es gris. La A es la bola gris con la barra debajo.</p>"
+"*";"<p>¿Cuál de las piezas de la derecha (A, B, C o D) completa el puzle al combinarla con las piezas de la izquierda?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-16b/q19.png""></p>";;
+;"A";
+;"B";"x"
+;"C";
+;"D";
+"@";"<p>En un puzle, donde una pieza vecina tiene un saliente la que falta necesita un entrante en ese lado, y al revés; los lados que dan al borde tienen que ser rectos. Las piezas de la columna izquierda tienen salientes en punta de flecha hacia la derecha y las de la fila de abajo salientes redondos hacia arriba. La pieza que falta necesita un entrante en flecha y un entrante redondo en esos lados, y un saliente en flecha que encaje con la pieza suelta vecina. La B es la única con esa combinación.</p>"
+"*";"<p>Indique qué saco (A, B, C o D) contiene una MAYOR cantidad de dinero.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-16b/q20.png""></p>";;
+;"A";
+;"B";
+;"C";
+;"D";"x"
+"@";"<p>Valor de cada saco: A = 94 €, B = 93 €, C = 96 € y D = 102 €. El que más dinero tiene es el D.</p>"
+"*";"<p>¿Qué figura pondría en el lugar sombreado?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-16b/q21.png""></p>";;
+;"A";
+;"B";
+;"C";
+;"D";"x"
+"@";"<p>Cada pareja está formada por una figura y su imagen en espejo, de izquierda a derecha, con el color invertido. En la pareja del círculo, el negro con la barra abajo a la izquierda pasa a blanco con la barra abajo a la derecha. Lo mismo con el cuadrado da un cuadrado blanco con la barra abajo a la derecha: la D.</p>"
+"*";"<p>¿Qué figura sigue a la serie?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-16b/q22.png""></p>";;
+;"A";"x"
+;"B";
+;"C";
+;"D";
+"@";"<p>Las figuras se alternan de dos en dos: la 1.ª y la 3.ª son iguales, y la 2.ª y la 4.ª también. La 5.ª, por tanto, tiene que repetir la 1.ª, que es la A.</p>"
+"*";"<p>¿Cuál de los cubos (A, B, C o D) se corresponde con el desarrollo de la izquierda?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-16b/q23.png""></p>";;
+;"A";
+;"B";
+;"C";
+;"D";"x"
+"@";"<p>Al plegar el desarrollo, las caras que están separadas por otra en una misma fila quedan opuestas y nunca se ven juntas; además, el giro de cada número tiene que coincidir con el que tendría al plegar. En el desarrollo, el 6 y el 2 (separados por el 5) son opuestos, igual que el 5 y el 3, y el 1 y el 4. En la D se ven el 4 de frente, el 2 arriba y el 3 a la derecha, que son caras contiguas, y al plegar el 4 queda tumbado con el 2 derecho arriba, como en el dibujo.</p>"
+"*";"<p>¿Cuál es la figura resultante de la suma de las siguientes?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-16b/q24.png""></p>";;
+;"A";
+;"B";
+;"C";
+;"D";"x"
+"@";"<p>Al superponer las dos figuras (ver imagen) se conservan todos los trazos: de la primera, el trazo corto de la izquierda, la vertical del centro y el trazo inclinado de la derecha; de la segunda, las dos horizontales y la diagonal. La D reúne exactamente esos trazos. La A añade una vertical en la parte de abajo que no está en ninguna de las dos figuras.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-16b/e24.png""></p>"
+"*";"<p>¿Qué opción (A, B, C o D) debe sustituir al interrogante para completar la serie?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-16b/q25.png""></p>";;
+;"A";
+;"B";
+;"C";
+;"D";"x"
+"@";"<p>La casilla gris recorre el borde del cuadro por parejas de posiciones seguidas: abajo-izquierda y centro-izquierda; abajo-centro y abajo-izquierda; arriba-izquierda y arriba-centro; centro-izquierda y arriba-izquierda; arriba-derecha. Cada pareja empieza una posición antes o tres después que la anterior, así que al interrogante le toca arriba en el centro: la D.</p>"
+"*";"<p>Indique qué saco (A, B, C o D) contiene una MAYOR cantidad de dinero.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-16b/q26.png""></p>";;
+;"A";
+;"B";"x"
+;"C";
+;"D";
+"@";"<p>Valor de cada saco: A = 40 × 0,2 + 60 × 0,5 + 30 = 68 €; B = 0 + 25 + 50 = 75 €; C = 4 + 15 + 50 = 69 €; D = 8 + 20 + 40 = 68 €. El de más dinero es el B.</p>"
+"*";"<p>Una gasolinera permite a sus clientes acumular un 4 % de sus compras en concepto de descuento. ¿Cuánto ha tenido que gastar un cliente para acumular un descuento de 8 €?</p>";;
+;"100 €";
+;"200 €";"x"
+;"300 €";
+;"400 €";
+"@";"<p>Si 8 € es el 4 % de lo gastado, lo gastado es 8 / 0,04 = 200 €. Comprobación: el 4 % de 200 € son 8 €.</p>"
+"*";"<p>¿Cuál de las piezas de la derecha (A, B, C o D) completa el puzle al combinarla con las piezas de la izquierda?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-16b/q28.png""></p>";;
+;"A";
+;"B";
+;"C";
+;"D";"x"
+"@";"<p>En un puzle, donde una pieza vecina tiene un saliente la que falta necesita un entrante en ese lado, y al revés; los lados que dan al borde tienen que ser rectos. Las piezas que rodean el hueco le marcan entrantes redondos donde ellas tienen saliente y salientes donde ellas tienen entrante. La D es la única que tiene los entrantes y salientes en los lados que piden sus vecinas y el lado recto hacia el borde.</p>"
+"*";"<p>¿Qué figura pondría en el lugar sombreado?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-16b/q29.png""></p>";;
+;"A";
+;"B";
+;"C";
+;"D";"x"
+"@";"<p>En la figura, cada fila alterna una varilla con remate en T y otra sin él (fila de las bolas negras: sin, con, sin, con; segunda fila: con, sin, con, sin). En la fila de arriba la primera varilla, horizontal y con bola negra a la derecha, lleva remate en T, así que la casilla sombreada lleva la misma varilla sin remate: horizontal, con la bola negra a la derecha. Es la D.</p>"
+"*";"<p>Una camioneta transporta 37 cajas. 20 de ellas están cerradas, de las cuales 9 están etiquetadas. Sabemos que en total 14 cajas no están etiquetadas. ¿Cuántas cajas abiertas y no etiquetadas transporta?</p>";;
+;"2";
+;"3";"x"
+;"4";
+;"5";
+"@";"<p>Cerradas sin etiqueta: 20 − 9 = 11. Como en total hay 14 sin etiqueta, las abiertas sin etiqueta son 14 − 11 = 3.</p>"
+"*";"<p>Indique qué palabra significa lo contrario que LOCUAZ.</p>";;
+;"Taciturno";"x"
+;"Avaro";
+;"Procaz";
+;"Cortés";
+"@";"<p>Locuaz es quien habla mucho. Taciturno es el callado, el que habla poco: su contrario. Procaz significa desvergonzado.</p>"
+"*";"<p>¿Qué figura pondría en el lugar sombreado?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-16b/q32.png""></p>";;
+;"A";
+;"B";
+;"C";
+;"D";"x"
+"@";"<p>En la primera columna el círculo pequeño baja un escalón en cada fila: arriba, en el centro y abajo. En la casilla sombreada tiene que estar en la posición más baja, como en la D.</p>"
+"*";"<p>Indique qué palabra significa lo mismo que SABIO.</p>";;
+;"Ilustre";
+;"Culto";"x"
+;"Aplicado";
+;"Eminente";
+"@";"<p>Sabio es quien tiene muchos conocimientos, igual que culto. Ilustre y eminente hablan de fama o importancia, y aplicado de esfuerzo, no de saber.</p>"
+"*";"<p>¿Cuál de las piezas es la única que ENCAJA con los orificios de la pletina de la izquierda?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-16b/q34.png""></p>";;
+;"A";
+;"B";
+;"C";
+;"D";"x"
+"@";"<p>La pieza encaja si cada uno de sus pivotes cae sobre un orificio de la pletina y los tramos que los unen siguen las líneas de orificios (se puede girar, pero no voltear). La D es la única pieza cuya forma coincide con la de los orificios de la pletina: sus pivotes caen todos sobre orificios y sus tramos siguen las líneas de la pletina.</p>"
+"*";"<p>Indique qué palabra significa lo contrario que PRODIGAR.</p>";;
+;"Escatimar";"x"
+;"Enmalecer";
+;"Vacilar";
+;"Respetar";
+"@";"<p>Prodigar es dar algo con abundancia, sin medida. Escatimar es dar lo menos posible: su contrario.</p>"
+"*";"<p>Indique qué saco (A, B, C o D) contiene una MAYOR cantidad de dinero.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-16b/q36.png""></p>";;
+;"A";
+;"B";
+;"C";
+;"D";"x"
+"@";"<p>Valor de cada saco: A = 450 €, B = 404,50 €, C = 440 € y D = 460 €. El D es el de mayor cantidad.</p>"
+"*";"<p>¿Cuál de las piezas de la derecha (A, B, C o D) completa el puzle al combinarla con las piezas de la izquierda?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-16b/q37.png""></p>";;
+;"A";
+;"B";"x"
+;"C";
+;"D";
+"@";"<p>En un puzle, donde una pieza vecina tiene un saliente la que falta necesita un entrante en ese lado, y al revés; los lados que dan al borde tienen que ser rectos. La pieza que falta tiene que recibir los salientes de sus vecinas con entrantes y llevar saliente donde las vecinas tienen entrante. La B es la única que tiene esa combinación de entrantes y salientes en los lados correctos.</p>"
+"*";"<p>¿Qué figura pondría en el lugar de la interrogación?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-16b/q38.png""></p>";;
+;"A";
+;"B";
+;"C";"x"
+;"D";
+"@";"<p>En cada fila las figuras pierden un lado de una casilla a la siguiente. En la segunda fila, de derecha a izquierda, se pasa de 3 a 2 y de 2 a 1 trazo, así que en el hueco va un trazo doblado «/‾»: la C.</p>"
+"*";"<p>¿Qué definición se ajusta mejor a INOCUO?</p>";;
+;"Que no deja pasar los líquidos";
+;"Que no tiene olor";
+;"Que no puede disolverse";
+;"Que no hace daño";"x"
+"@";"<p>Inocuo es lo que no hace daño. Lo que no deja pasar líquidos es impermeable; lo que no tiene olor, inodoro, y lo que no se disuelve, insoluble.</p>"
+"*";"<p>En un tanque había 250 L de agua y posteriormente se añadió un 30 % más de agua. Si el tanque tiene una capacidad máxima de 475 litros, ¿cuántos litros más caben en el tanque?</p>";;
+;"75";
+;"100";
+;"125";
+;"150";"x"
+"@";"<p>El 30 % de 250 L son 75 L, así que el tanque tiene 250 + 75 = 325 L. Caben 475 − 325 = 150 L más.</p>"
+"*";"<p>¿Cuál de los cubos (A, B, C o D) se corresponde con el desarrollo de la izquierda?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-16b/q41.png""></p>";;
+;"A";"x"
+;"B";
+;"C";
+;"D";
+"@";"<p>Al plegar el desarrollo, las caras que están separadas por otra en una misma fila quedan opuestas y nunca se ven juntas; además, el giro de cada número tiene que coincidir con el que tendría al plegar. En el desarrollo el 6 y el 5 son opuestos (los separa el 2), igual que el 1 y el 2, y el 3 y el 4. En la A se ven el 6, el 4 y el 1, que son contiguos, y al plegar el 6 queda girado y el 1 cabeza abajo en el lateral, como en el dibujo. En la B y la C el 3 lateral tendría que verse girado, y en la D el 4 de arriba tendría que estar derecho.</p>"
+"*";"<p>Indique qué palabra significa lo contrario que DESABRIDO.</p>";;
+;"Acotado";
+;"Insulso";
+;"Sujeto";
+;"Sabroso";"x"
+"@";"<p>Desabrido es lo que no tiene sabor o lo tiene malo. Su contrario es sabroso. Insulso significa lo mismo que desabrido, no lo contrario.</p>"
+"*";"<p>Teniendo en cuenta la información de la clave y las operaciones, ¿cuál es el valor del interrogante?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-16b/q43.png""></p>";;
+;"5";
+;"6";
+;"7";"x"
+;"9";
+"@";"<p>La clave da ■ = 4, ○ = 5, ● = 6 y △ = 3. Sustituyendo en la operación final, el interrogante vale 7.</p>"
+"*";"<p>Observe la siguiente imagen e indique qué afirmación la describe de manera MÁS precisa.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-16b/q44.png""></p>";;
+;"El menor círculo blanco está tan cerca del menor cuadrado gris como del mayor triángulo negro.";
+;"El mayor círculo blanco está tan cerca del mayor triángulo negro como del mayor cuadrado gris.";"x"
+;"El menor círculo blanco está tan cerca del mayor cuadrado gris como del mayor triángulo negro.";
+;"El mayor círculo blanco está tan cerca del mayor cuadrado gris como del menor triángulo negro.";
+"@";"<p>El círculo blanco grande está en el centro, justo entre el cuadrado gris grande (a su izquierda) y el triángulo negro grande (a su derecha), a la misma distancia de los dos. El círculo blanco pequeño está mucho más lejos del triángulo grande que del cuadrado, y el triángulo negro pequeño está lejos del círculo grande.</p>"
+"*";"<p>RÍGIDO es a DÚCTIL como PERMEABLE es a…</p>";;
+;"Protegido";
+;"Blindado";
+;"Hermético";"x"
+;"Reforzado";
+"@";"<p>Rígido y dúctil son contrarios (lo que no se deforma y lo que se deforma con facilidad). El contrario de permeable, lo que deja pasar líquidos o gases, es hermético, lo que no deja pasar nada.</p>"
+"*";"<p>Observe la siguiente imagen e indique qué afirmación la describe de manera MÁS precisa.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-16b/q46.png""></p>";;
+;"La taza de café está más cerca del bolígrafo que la libreta, aunque está aún más cerca de la cámara de fotos.";
+;"La cámara de fotos está más lejos del bolígrafo que de la libreta, aunque está aún más lejos de la taza de café.";"x"
+;"El bolígrafo está tan cerca de la taza de café como la libreta, aunque está aún más cerca de la cámara de fotos.";
+;"La libreta está más lejos de la taza de café que el bolígrafo, aunque está aún mucho más lejos de la cámara de fotos.";
+"@";"<p>De izquierda a derecha el orden es cámara, libreta, bolígrafo y taza. La cámara está más lejos del bolígrafo que de la libreta, que tiene al lado, y todavía más lejos de la taza, que está en el otro extremo. Las demás frases fallan: la taza está lejísimos de la cámara, y la libreta está junto a la cámara.</p>"
+"*";"<p>Si del total de incendios que afectaron al estrato arbustivo, el 80 % fueron moderados y mínimos, ¿qué cantidad de incendios de los que afectaron a este estrato fueron severos?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-16b/q47.png""></p>";;
+;"6000";"x"
+;"8000";
+;"4000";
+;"5000";
+"@";"<p>Los moderados y mínimos del estrato arbustivo suman 24.000 y son el 80 % del total, así que el total es 24.000 / 0,8 = 30.000. Los severos son el 20 % restante: 30.000 − 24.000 = 6.000.</p>"
+"*";"<p>¿Cuál de las piezas de la derecha (A, B, C o D) completa el puzle al combinarla con las piezas de la izquierda?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-16b/q48.png""></p>";;
+;"A";
+;"B";
+;"C";"x"
+;"D";
+"@";"<p>En un puzle, donde una pieza vecina tiene un saliente la que falta necesita un entrante en ese lado, y al revés; los lados que dan al borde tienen que ser rectos. El hueco está junto a la columna con salientes redondos y bajo la pieza suelta. La C tiene un entrante en el lado que recibe esos salientes y un saliente donde la vecina tiene entrante, así que es la única que completa el puzle.</p>"
+"*";"<p>¿Qué opción (A, B, C o D) debe sustituir al interrogante para completar la serie?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-16b/q49.png""></p>";;
+;"A";
+;"B";"x"
+;"C";
+;"D";
+"@";"<p>De derecha a izquierda, las figuras ganan un lado cada vez: triángulo (3), rombo (4), pentágono (5), hexágono (6) y heptágono (7). Además alternan negro con punto blanco y blanco con punto negro. Al interrogante le toca un octógono blanco con punto negro: la B.</p>"
+"*";"<p>¿Cuál es la figura que resulta de aplicar la/s orden/es?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-16b/q50.png""></p>";;
+;"A";"x"
+;"B";
+;"C";
+;"D";
+"@";"<p>Se aplica cada orden a la parte de la figura que indica: arriba queda un cuadrado blanco con dos triángulos blancos y abajo dos triángulos blancos. La A es la única opción con exactamente esas figuras en esas posiciones.</p>"
+"*";"<p>Observe la siguiente imagen e indique qué afirmación la describe de manera MÁS precisa.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-16b/q51.png""></p>";;
+;"El conjunto B tiene más figuras blancas que el conjunto A, pero menos figuras negras que el conjunto restante.";
+;"El conjunto A tiene tantos cuadrados como el conjunto B, pero tiene menos círculos negros que el conjunto C.";
+;"El conjunto C tiene el mismo número de cuadrados que el conjunto B, aunque menos círculos que el A.";
+;"El conjunto B tiene más figuras grises que el A y que el C, pero las mismas negras que este último.";"x"
+"@";"<p>El conjunto B tiene más figuras grises (los tres triángulos y las figuras grises) que el A (un triángulo) y el C (un círculo). Y tiene 2 figuras negras (un cuadrado y un círculo), las mismas que el C (dos cuadrados). Las demás fallan: por ejemplo, el A tiene 3 cuadrados y el B solo 2.</p>"
+"*";"<p>Fíjese en la tabla. ¿En qué trimestre se realizaron menos fotocopias? Calcule el valor de los interrogantes cuando sea necesario.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-16b/q52.png""></p>";;
+;"Trimestre 1";
+;"Trimestre 2";
+;"Trimestre 3";"x"
+;"Trimestre 4";
+"@";"<p>Completando la tabla con los totales de cada fila y columna: Trimestre 1 = 850, Trimestre 2 = 900, Trimestre 3 = 800 y Trimestre 4 = 1.100. El de menos fotocopias es el Trimestre 3.</p>"
+"*";"<p>Una patrulla tiene que realizar su vigilancia entre los puntos kilométricos 138 y 251 de una autovía. Si cada día realiza tres veces el recorrido de ida y de vuelta entre los dos puntos, ¿cuántos km recorre al día?</p>";;
+;"113 km";
+;"226 km";
+;"339 km";
+;"678 km";"x"
+"@";"<p>Entre los dos puntos hay 251 − 138 = 113 km. Ida y vuelta son 226 km, y tres veces, 226 × 3 = 678 km.</p>"
+"*";"<p>¿Qué opción (A, B, C o D) debe sustituir al interrogante para completar la serie?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-16b/q54.png""></p>";;
+;"A";"x"
+;"B";
+;"C";
+;"D";
+"@";"<p>La bola blanca avanza por el borde de la rueda en el sentido de las agujas del reloj: de las 4 a las 5, las 6, las 7, las 9, las 11 y las 12. Le toca ahora justo después de las 12, y el hueco de la rueda (el sector que falta) queda junto a ella, a su derecha. Es la A.</p>"
+"*";"<p>¿Cuál de los cubos (A, B, C o D) se corresponde con el desarrollo de la izquierda?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-16b/q55.png""></p>";;
+;"A";
+;"B";
+;"C";"x"
+;"D";
+"@";"<p>Al plegar el desarrollo, las caras que están separadas por otra en una misma fila quedan opuestas y nunca se ven juntas; además, el giro de cada número tiene que coincidir con el que tendría al plegar. En el desarrollo, el 1 y el 2 son opuestos (los separa el 5), el 5 y el 3 también, y el 6 y el 4. Eso descarta la D (el 4 y el 6 juntos). En la C se ven el 2 de frente, el 4 arriba y el 5 a la derecha, que son caras contiguas y quedan así colocadas al plegar.</p>"
+"*";"<p>¿Qué definición se ajusta mejor a PRESUMIR?</p>";;
+;"Suponer o considerar algo por los indicios o señales que se tienen.";"x"
+;"Renovación de algo que había perdido su actividad.";
+;"Acto de hacerse cargo de una deuda ajena, de acuerdo con el acreedor.";
+;"Repetir abreviadamente lo esencial de un asunto o materia.";
+"@";"<p>Presumir es sospechar o suponer algo a partir de indicios. La B es reactivación, la C asunción de deuda y la D resumir.</p>"
+"*";"<p>Observe la siguiente imagen e indique qué afirmación la describe de manera MÁS precisa.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-16b/q57.png""></p>";;
+;"Tan solo entre las figuras blancas se pueden encontrar figuras idénticas.";
+;"El número de figuras blancas duplica a la suma de las restantes.";
+;"Las figuras negras difieren en su tamaño, aunque no los cuadrados.";"x"
+;"El número de figuras con más de tres lados es inferior al número de círculos.";
+"@";"<p>Las figuras negras son dos cuadriláteros del mismo tamaño y un círculo pequeño: varían de tamaño salvo los cuadrados, como dice la C. La A falla porque los dos cuadriláteros negros también son iguales; la B, porque hay 4 blancas y 5 del resto; y la D, porque hay 4 figuras de cuatro lados y solo 3 círculos.</p>"
+"*";"<p>¿Qué figura pondría en el lugar de la interrogación?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-16b/q58.png""></p>";;
+;"A";
+;"B";
+;"C";"x"
+;"D";
+"@";"<p>En cada fila las figuras tienen rayas horizontales, verticales y diagonales, sin repetir. En la fila del interrogante ya están las horizontales y las diagonales, así que faltan las verticales: la C.</p>"
+"*";"<p>Indique qué palabra significa lo contrario que LUNÁTICO.</p>";;
+;"Apenado";
+;"Impasible";
+;"Cuerdo";"x"
+;"Cínico";
+"@";"<p>Lunático es quien padece locura a intervalos o tiene cambios bruscos de humor. Su contrario es cuerdo, el que está en su juicio.</p>"
+"*";"<p>Indique qué saco (A, B, C o D) contiene una MAYOR cantidad de dinero.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-16b/q60.png""></p>";;
+;"A";
+;"B";
+;"C";"x"
+;"D";
+"@";"<p>Valor de cada saco: A = 470 €, B = 465 €, C = 480 € y D = 460 €. El de mayor cantidad es el C.</p>"
+"*";"<p>¿Qué definición se ajusta mejor a CINISMO?</p>";;
+;"Disimulo con que se hace o se dice algo con alguna tardanza voluntaria.";
+;"Desvergüenza en el mentir o en la práctica de acciones deshonrosas.";"x"
+;"Comportamiento educado y correcto en las situaciones sociales.";
+;"Sencillez, veracidad, modo de expresarse libre de fingimiento.";
+"@";"<p>El cinismo es la desvergüenza al mentir o al defender acciones deshonrosas (RAE). La C es la cortesía y la D la sinceridad, casi lo contrario.</p>"
+"*";"<p>¿Cuál es la figura que resulta de aplicar la/s orden/es?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-16b/q62.png""></p>";;
+;"A";
+;"B";"x"
+;"C";
+;"D";
+"@";"<p>Aplicando las órdenes, arriba queda un único cuadrado y abajo dos círculos y un cuadrado. La B es la única opción con esa composición.</p>"
+"*";"<p>¿Cuál de los cubos (A, B, C o D) se corresponde con el desarrollo de la izquierda?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-16b/q63.png""></p>";;
+;"A";
+;"B";"x"
+;"C";
+;"D";
+"@";"<p>Al plegar el desarrollo, las caras que están separadas por otra en una misma fila quedan opuestas y nunca se ven juntas; además, el giro de cada número tiene que coincidir con el que tendría al plegar. En el desarrollo, el 2 y el 3 son opuestos (los separa el 6), y también el 6 y el 4, y el 1 y el 5. En la B se ven el 4 de frente (tumbado), el 5 arriba y el 3 a la derecha cabeza abajo, que es como quedan al plegar. La C tiene el 6 arriba cabeza abajo y la D el 4 derecho, que no corresponden.</p>"
+"*";"<p>¿Cuál es la figura que resulta de aplicar la/s orden/es?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-16b/q64.png""></p>";;
+;"A";
+;"B";"x"
+;"C";
+;"D";
+"@";"<p>Se aplican las órdenes en su orden (ver imagen): giro de 45º en el sentido de las agujas del reloj, volteo horizontal (izquierda y derecha se intercambian) y giro de 90º en el sentido de las agujas del reloj. El resultado coincide con la B.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-16b/e64.png""></p>"
+"*";"<p>¿Qué definición se ajusta mejor a LUSTRO?</p>";;
+;"Estampa o grabado que adorna un libro.";
+;"Objeto brillante, limpio.";
+;"Aparato que mide la intensidad lumínica.";
+;"Periodo de cinco años.";"x"
+"@";"<p>Un lustro es un periodo de cinco años. No confundir con lustre, que es el brillo.</p>"
+"*";"<p>Resuelve el siguiente cálculo numérico:</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-16b/q66.png""></p>";;
+;"74";
+;"76";"x"
+;"78";
+;"72";
+"@";"<p>Primero la multiplicación y la división: 21 × 8 = 168 y 168 / 4 = 42. Después: 31 + 42 + 3 = 76.</p>"
+"*";"<p>¿Qué definición se ajusta mejor a INSOLENTE?</p>";;
+;"Orgulloso, soberbio, desvergonzado.";"x"
+;"Alelado, escaso de razón.";
+;"Insensible, que no siente dolor.";
+;"Con escaso talento y sin vocación.";
+"@";"<p>Insolente es quien falta al respeto con orgullo y descaro: orgulloso, soberbio, desvergonzado.</p>"
+"*";"<p>¿Qué figura sigue a la serie?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-16b/q68.png""></p>";;
+;"A";
+;"B";
+;"C";
+;"D";"x"
+"@";"<p>El dibujo central alterna reloj de arena y círculo en cuartos: le toca el círculo en cuartos. El punto del borde gira alternando 45º en sentido contrario al reloj y 90º en el sentido del reloj; tras estar a las 3 retrocede y queda arriba a la derecha. La D tiene el círculo en cuartos con el punto en esa posición.</p>"
+"*";"<p>Teniendo en cuenta la información y las operaciones, ¿cuál es el valor del interrogante?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-16b/q69.png""></p>";;
+;"0";
+;"1";
+;"2";"x"
+;"3";
+"@";"<p>De la clave: ○ = 1, □ = 7, ● = 5 y ■ = 9. Sustituyendo en la operación final, el interrogante vale 2.</p>"
+"*";"<p>Resuelve la siguiente ecuación matemática: −4x + 15 + 75 − 4x = −290 + 420</p>";;
+;"4";
+;"−5";"x"
+;"−4";
+;"5";
+"@";"<p>Agrupando: −8x + 90 = 130. Entonces −8x = 40 y x = −5.</p>"
+"*";"<p>¿Cuál de las figuras A, B, C o D puede estar formada por las partes del recuadro de la izquierda?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-16b/q71.png""></p>";;
+;"A";"x"
+;"B";
+;"C";
+;"D";
+"@";"<p>Las partes son tres: un ángulo con una bola en un extremo, una pieza estrecha en forma de triángulo alargado y una barra con un pequeño cuadrado (banderita). La A es la única que contiene las tres, sin trozos de más ni de menos.</p>"
+"*";"<p>Teniendo en cuenta la información, ¿cuál es el valor del interrogante?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-16b/q72.png""></p>";;
+;"3";
+;"4";"x"
+;"5";
+;"6";
+"@";"<p>De la clave: □ = 2, el pentágono = 3 y ○ = 1. Sustituyendo en la operación final, el interrogante vale 4.</p>"
+"*";"<p>Resuelve la siguiente ecuación: 384 + 59z² = 74z² − 9z²</p>";;
+;"12";
+;"6";
+;"14";
+;"8";"x"
+"@";"<p>74z² − 9z² = 65z², así que 384 + 59z² = 65z². Entonces 384 = 6z², z² = 64 y z = 8.</p>"
+"*";"<p>Indique qué palabra significa lo mismo que LEGAL.</p>";;
+;"Procedente";
+;"Lícito";"x"
+;"Derecho";
+;"Jurídico";
+"@";"<p>Legal es lo que está permitido por la ley, igual que lícito. Jurídico es lo relativo al derecho, no lo permitido.</p>"
+"*";"<p>¿Cuál es la figura que resulta de aplicar la/s orden/es?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-16b/q75.png""></p>";;
+;"A";
+;"B";"x"
+;"C";
+;"D";
+"@";"<p>Se aplican las órdenes en su orden (ver imagen): giro de 90º en sentido contrario al reloj, volteo horizontal, volteo vertical y giro de 45º en sentido contrario al reloj. En conjunto equivale a girar 45º en el sentido del reloj, y el resultado coincide con la B.</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-16b/e75.png""></p>"
+"*";"<p>Según el gráfico de todos los heridos (leves y graves) que hubo en accidentes de tráfico, ¿qué porcentaje de heridos leves hubo durante el crepúsculo?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-16b/q76.png""></p>";;
+;"Entre 0 % y 5 %";
+;"Entre 6 % y 10 %";"x"
+;"Entre 11 % y 15 %";
+;"Entre 16 % y 20 %";
+"@";"<p>Durante el crepúsculo hubo 500 heridos leves de un total de 6.000 heridos. 500 / 6.000 = 0,083, es decir, un 8,3 %, que está entre el 6 % y el 10 %.</p>"
+"*";"<p>¿Cuál de las piezas de la derecha (A, B, C o D) completa el puzle al combinarla con las piezas de la izquierda?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-16b/q77.png""></p>";;
+;"A";
+;"B";
+;"C";
+;"D";"x"
+"@";"<p>En un puzle, donde una pieza vecina tiene un saliente la que falta necesita un entrante en ese lado, y al revés; los lados que dan al borde tienen que ser rectos. Las piezas de la columna izquierda tienen salientes en punta de flecha hacia la derecha y las de abajo salientes redondos hacia arriba. La pieza que falta necesita entrantes en esos lados y el saliente en flecha que encaja en la pieza suelta. La D es la única que cumple las tres condiciones.</p>"
+"*";"<p>¿Cuál de las piezas es la única que ENCAJA con los orificios de la pletina de la izquierda?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-16b/q78.png""></p>";;
+;"A";
+;"B";
+;"C";"x"
+;"D";
+"@";"<p>La pieza encaja si cada uno de sus pivotes cae sobre un orificio de la pletina y los tramos que los unen siguen las líneas de orificios (se puede girar, pero no voltear). Los orificios de la pletina forman una diagonal larga y un tramo corto que sale de su extremo. La C, girada, coincide: su tramo recto largo cae sobre la diagonal de orificios y el tramo corto sobre el que sale de su extremo. Las demás tienen tramos que caen fuera de los orificios.</p>"
+"*";"<p>¿Cuál de las piezas de la derecha (A, B, C o D) completa el puzle al combinarla con las piezas de la izquierda?</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-16b/q79.png""></p>";;
+;"A";
+;"B";"x"
+;"C";
+;"D";
+"@";"<p>En un puzle, donde una pieza vecina tiene un saliente la que falta necesita un entrante en ese lado, y al revés; los lados que dan al borde tienen que ser rectos. El hueco libre recibe los salientes redondos de las piezas de su izquierda y de abajo, así que necesita entrantes en esos lados, y un saliente redondo hacia la pieza que tiene el entrante. La B es la única con esa combinación.</p>"
+"*";"<p>Resuelve el siguiente cálculo numérico:</p><p><img src=""https://raw.githubusercontent.com/prietomjose/imagenes-test/main/examen-16b/q80.png""></p>";;
+;"82";"x"
+;"80";
+;"86";
+;"88";
+"@";"<p>Paréntesis: 6 × 7 + 8 × 2 − 3 × 9 = 42 + 16 − 27 = 31, y 3 × 31 = 93. Fracción: (40 − 26 + 13 + 17) / 4 = 44 / 4 = 11. Resultado: 93 − 11 = 82.</p>"
